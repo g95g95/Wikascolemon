@@ -1,20 +1,47 @@
-# ▶ A CHE PUNTO SIAMO (29/11/2026, primo pomeriggio)
+# ▶ A CHE PUNTO SIAMO (29/11/2026, sera)
 
-ROM: `pokemon-piceno.gba` del commit `ed8b3b5a29` di `pokemon-piceno` (compilazione 46266821637), **quella mandata agli amici il 29/11** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop, con LEGGIMI.txt): **undici prove su
-undici**, `controlli.py` e `raggiungibili.py` puliti. Jacopo: «oggi voglio mandare la prima demo agli amici».
+ROM: `pokemon-piceno.gba` del commit `5053602435` di `pokemon-piceno` (compilazione 46312308637): **dodici prove su
+dodici** (la dodicesima è `prova_lega.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
+quella di prima**, `ed8b3b5a29` (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop): nel gioco normale non è
+cambiato niente, lo stadio non si raggiunge.
 
-## ▶ DA QUI SI RIPARTE: LA LEGA ALLO STADIO, PASSO 1 (Jacopo, 29/11: «facciamo questo quando riavvio»)
+## ▶ LA LEGA ALLO STADIO: PASSO 1 FATTO, SI RIPARTE DAL PASSO 2
 
-Tutto sta in `Trama/moodboard_lega_stadio.html` (decisioni di Jacopo e proposte mie, marcate) e in `Trama/bibbia.md`.
-In breve: un superquattro per settore, giro in senso orario (Curti distinti Erba, Celani tribuna est Normale e
-Folletto, Castelli curva sud Roccia e Terra, Fioravanti tribuna ovest Fuoco e Lotta), poi il campo e lo stadio
-degli anni 70 con Rozzi, che apre col Picchio e battuto lo dà in premio. In Curva Nord non si passa. **Si costruisce e si
-prova a sé**, come la lotta di Iban e Teo (`partita_iban_teo.py`). Passi: 1) mappe e giro con squadre provvisorie
-e una prova automatica; 2) squadre vere e squadra di prova di Oliver; 3) battute, figure, musica. **Non
-cominciato: alla prossima sessione si parte dal passo 1**, senza altre domande a Jacopo. Aperto solo dove sta
-lo stadio dentro Ascoli (rimandato da lui). Le squadre della moodboard sono una proposta mia, da usare nel passo 2.
-Prima di cominciare: nel repo della wiki ci sono modifiche del 29/11 non committate (piano, `Trama/`, sorgente
-della demo web) e stanno arrivando i pareri degli amici sulla demo, che hanno la precedenza se Jacopo li porta.
+Decisioni e proposte in `Trama/moodboard_lega_stadio.html` e `Trama/bibbia.md`. Passi: 1) mappe e giro con squadre
+provvisorie e una prova automatica; 2) squadre vere e squadra di prova di Oliver; 3) battute, figure, musica.
+
+**Passo 1, fatto il 29/11 sera (commit `5053602435`)**
+- [x] **Sei mappe nuove, non collegate al resto:** `Stadio` (all'aperto: il campo con le righe e la ringhiera in
+  mezzo, il viale attorno, i cinque settori con la targa), i quattro interni (`Stadio_Distinti`, `_TribunaEst`,
+  `_CurvaSud`, `_TribunaOvest`) e `StadioAnni70`.
+- [x] **Il giro:** ai Distinti si entra subito; davanti a Tribuna Est, Curva Sud e Tribuna Ovest e nel cancello del
+  campo (a ovest, sulla riga di metà campo) c'è uno steward che sparisce quando il settore prima è battuto. In Curva
+  Nord non si passa (steward fisso, porta chiusa). Sul dischetto di centrocampo lo schermo sbianca e si è negli
+  anni 70: Rozzi apre col Picchio, battuto lo dà (livello 55) e si torna allo stadio di oggi, col dischetto spento.
+- [x] **`prova_lega.py`:** fa tutto il percorso, compreso che ogni passo resti chiuso finché non tocca a lui.
+- Viste a schermo: l'ingresso, il campo col dischetto, la stanza dei Distinti, «CAMPIONE ROZZI ti sfida!». Il resto
+  l'ho visto solo nei disegni delle mappe.
+
+**Tutto questo è provvisorio e mio, da guardare**
+- Squadre da due Pokémon (Curti Segaccio 46 e Umito 48; Celani Bree 48 e Felignoto 50; Castelli Travertorre 50 e
+  Gradinata 52; Fioravanti Lu Pà 52 e Ascolana 54; Rozzi Picchio 55 e Capultrà 58). Senza Spettri, perché la prova
+  usa Azione: al passo 2, con Anisetta e Spettornado della moodboard, la prova va cambiata.
+- Figure e sprite presi da Hoenn (Rozzi è il Gentiluomo, gli altri Fosco, Norman, Drake, Rodolfo); steward = il vigile.
+- Le battute di tutti (Rozzi e il barista in dialetto), la pianta dello stadio, i disegni di settori, campo e
+  ringhiera, le quattro stanze (una sola a zig-zag fra le transenne, specchiata e con pavimenti diversi), le musiche.
+- **Un barista all'ingresso che cura e fissa la ripartenza:** messo per poterla provare. Se fra un settore e
+  l'altro ci si cura è la domanda 2 della moodboard, ancora di Jacopo.
+- Dopo Rozzi non succede altro (niente albo d'oro né titoli): domanda 5 della moodboard.
+- Gli anni 70 hanno gli stessi colori di oggi: la tavolozza da pellicola e la gente sui gradoni sono da fare.
+- Il settore a est e a ovest ha la porta verso sud come gli altri (nel motore le porte si prendono da sotto).
+
+**Passo 2, da qui**
+1. `partita_lega.py`, come `partita_iban_teo.py`: una ROM col suo salvataggio, Oliver all'ingresso con una squadra
+   al livello giusto, per farla giocare a Jacopo. Finché non c'è, la Lega la vede solo la prova.
+2. Le squadre vere dei cinque: serve da Jacopo il sì alla proposta della moodboard (o i suoi Pokémon) e a che
+   livello finisce il gioco. Molti stadi finali non hanno ancora lo sprite.
+3. Restano aperte le domande 2, 5 e 7 della moodboard e dove sta lo stadio dentro Ascoli (a Borgo Chiaro c'è già
+   l'edificio, chiuso). I pareri degli amici sulla demo, quando arrivano, hanno la precedenza.
 
 ## ▶ GIRO DEL 29/11 (chiesto da Jacopo: «un altro giro, il più approfondito possibile, poi un bel rilascio»)
 
