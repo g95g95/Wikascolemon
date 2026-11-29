@@ -1,16 +1,19 @@
-# ▶ A CHE PUNTO SIAMO (29/11/2026, sera)
+# ▶ A CHE PUNTO SIAMO (29/11/2026, notte)
 
-ROM: `pokemon-piceno.gba` del commit `5053602435` di `pokemon-piceno` (compilazione 46312308637): **dodici prove su
+ROM: `pokemon-piceno.gba` del commit `88220cfd50` di `pokemon-piceno` (compilazione 46314082040): **dodici prove su
 dodici** (la dodicesima è `prova_lega.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
-quella di prima**, `ed8b3b5a29` (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop): nel gioco normale non è
-cambiato niente, lo stadio non si raggiunge.
+`ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop): nel gioco normale non è cambiato niente, lo
+stadio non si raggiunge.
 
-## ▶ LA LEGA ALLO STADIO: PASSO 1 FATTO, SI RIPARTE DAL PASSO 2
+## ▶ LA LEGA ALLO STADIO: PASSI 1 E 2 FATTI, SI RIPARTE DAL PASSO 3
 
-Decisioni e proposte in `Trama/moodboard_lega_stadio.html` e `Trama/bibbia.md`. Passi: 1) mappe e giro con squadre
-provvisorie e una prova automatica; 2) squadre vere e squadra di prova di Oliver; 3) battute, figure, musica.
+Decisioni e proposte in `Trama/moodboard_lega_stadio.html` e `Trama/bibbia.md`. Passi: 1) mappe e giro con una prova
+automatica; 2) squadre vere e squadra di prova di Oliver; 3) battute, figure, musica.
 
-**Passo 1, fatto il 29/11 sera (commit `5053602435`)**
+**Per giocarla:** aprire `pokemon-piceno/prova-lega.gba` con mGBA (salvataggio `prova-lega.sav` accanto). Oliver è
+all'ingresso dello stadio con sei Pokémon al 52. Si rifà con `python tools/piceno/partita_lega.py` a ogni ROM nuova.
+
+**Passo 1 (commit `5053602435`)**
 - [x] **Sei mappe nuove, non collegate al resto:** `Stadio` (all'aperto: il campo con le righe e la ringhiera in
   mezzo, il viale attorno, i cinque settori con la targa), i quattro interni (`Stadio_Distinti`, `_TribunaEst`,
   `_CurvaSud`, `_TribunaOvest`) e `StadioAnni70`.
@@ -19,13 +22,22 @@ provvisorie e una prova automatica; 2) squadre vere e squadra di prova di Oliver
   Nord non si passa (steward fisso, porta chiusa). Sul dischetto di centrocampo lo schermo sbianca e si è negli
   anni 70: Rozzi apre col Picchio, battuto lo dà (livello 55) e si torna allo stadio di oggi, col dischetto spento.
 - [x] **`prova_lega.py`:** fa tutto il percorso, compreso che ogni passo resti chiuso finché non tocca a lui.
-- Viste a schermo: l'ingresso, il campo col dischetto, la stanza dei Distinti, «CAMPIONE ROZZI ti sfida!». Il resto
-  l'ho visto solo nei disegni delle mappe.
 
-**Tutto questo è provvisorio e mio, da guardare**
-- Squadre da due Pokémon (Curti Segaccio 46 e Umito 48; Celani Bree 48 e Felignoto 50; Castelli Travertorre 50 e
-  Gradinata 52; Fioravanti Lu Pà 52 e Ascolana 54; Rozzi Picchio 55 e Capultrà 58). Senza Spettri, perché la prova
-  usa Azione: al passo 2, con Anisetta e Spettornado della moodboard, la prova va cambiata.
+**Passo 2 (commit `88220cfd50`; Jacopo, 29/11: «sì alla proposta della moodboard e ai livelli»)**
+- [x] **Le squadre della moodboard:** Curti Segaccio 46, Anisetta 46, Cerqua 47, Superiore 47, Umito 48; Celani Bree
+  48, Banconio 48, Bovfint 49, Chioccidoro 49, Felignoto 50; Castelli Travertorre 50, Pontecurvo 50, Accumoli 51,
+  Arquata 51, Gradinata 52; Fioravanti Lu Pà 52, Carpentrap 52, Amatrice 53, Canala 53, Ascolana 54; Rozzi Picchio 55,
+  Sandrago 56, Spettornado 56, Salvatorre 57, Dehor 57, Capultrà 58. **Come i livelli si dividono dentro ogni squadra
+  è mio.** Usano le mosse che imparano di livello, senza strumenti.
+- [x] **`partita_lega.py` e la squadra di prova di Oliver (mia):** Vescovasil, Scoglierax, Maranzino, Bracignale,
+  Sibillupo, Gionata, tutti al 52, con le ultime quattro mosse di livello. Zaino quello di inizio partita.
+- La prova ora usa Scontro: con Braciere si fermava su Amatrice (Fuocardore).
+- Viste a schermo: l'ingresso, il campo col dischetto, la stanza dei Distinti, «CAMPIONE ROZZI ti sfida!». **Non
+  viste:** le lotte con le squadre vere (le conduce la prova, truccate), la squadra di Oliver nel menu, gli sprite
+  dei Pokémon della Lega: quasi nessuno ha ancora lo sprite vero. Nessuno l'ha ancora giocata davvero: se il 52 basta
+  o no lo dice la partita di Jacopo.
+
+**Ancora provvisorio e mio, da guardare**
 - Figure e sprite presi da Hoenn (Rozzi è il Gentiluomo, gli altri Fosco, Norman, Drake, Rodolfo); steward = il vigile.
 - Le battute di tutti (Rozzi e il barista in dialetto), la pianta dello stadio, i disegni di settori, campo e
   ringhiera, le quattro stanze (una sola a zig-zag fra le transenne, specchiata e con pavimenti diversi), le musiche.
@@ -35,12 +47,11 @@ provvisorie e una prova automatica; 2) squadre vere e squadra di prova di Oliver
 - Gli anni 70 hanno gli stessi colori di oggi: la tavolozza da pellicola e la gente sui gradoni sono da fare.
 - Il settore a est e a ovest ha la porta verso sud come gli altri (nel motore le porte si prendono da sotto).
 
-**Passo 2, da qui**
-1. `partita_lega.py`, come `partita_iban_teo.py`: una ROM col suo salvataggio, Oliver all'ingresso con una squadra
-   al livello giusto, per farla giocare a Jacopo. Finché non c'è, la Lega la vede solo la prova.
-2. Le squadre vere dei cinque: serve da Jacopo il sì alla proposta della moodboard (o i suoi Pokémon) e a che
-   livello finisce il gioco. Molti stadi finali non hanno ancora lo sprite.
-3. Restano aperte le domande 2, 5 e 7 della moodboard e dove sta lo stadio dentro Ascoli (a Borgo Chiaro c'è già
+**Passo 3, da qui**
+1. Quello che esce dalla partita di Jacopo (difficoltà, livello della squadra di prova, cosa non torna).
+2. Battute vere dei cinque (il carattere dei quattro lo scrive Jacopo), figure in lotta e sprite sulla mappa, musica.
+3. L'aspetto: interni coi gradoni e i seggiolini, gli anni 70 ricolorati e con la gente, il campo di oggi vuoto.
+4. Restano aperte le domande 2, 5 e 7 della moodboard e dove sta lo stadio dentro Ascoli (a Borgo Chiaro c'è già
    l'edificio, chiuso). I pareri degli amici sulla demo, quando arrivano, hanno la precedenza.
 
 ## ▶ GIRO DEL 29/11 (chiesto da Jacopo: «un altro giro, il più approfondito possibile, poi un bel rilascio»)
