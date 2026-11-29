@@ -19,8 +19,17 @@ wiki. Le voci marcate **[proposta]** sono scelte mie da confermare; il resto vie
 **Sibilla** esce dalla lista dei capipalestra (erano 9 per 8 posti) e diventa figura leggendaria
 dei Sibillini, in relazione con Pretalien (#150) e con "il picchio". [proposta]
 
-**Lega** (Arquata/Forca di Presta → Vettore): Curti, Celani, Castelli, Fioravanti; campione Rozzi.
-Nomi di gioco da decidere quando si arriverà lì.
+**Lega: allo stadio** (Jacopo, 29/11/2026; la proposta Arquata/Vettore è superata). Un superquattro per settore:
+Curti ai distinti, Celani in tribuna est, Castelli in curva sud, il quarto, Fioravanti (confermato), in
+tribuna ovest. Battuti tutti si apre il campo: al centro si viene portati nello stadio degli anni 70, dove si
+affronta Costantino Rozzi. I settori si fanno in giro, in senso orario; la Lega si
+costruisce e si prova a sé, come la lotta di Iban e Teo; dove sta lo stadio dentro Ascoli si decide dopo.
+Tipi (Jacopo, 29/11): Curti Erba, Celani
+Normale e Folletto, Castelli Roccia e Terra, Fioravanti Fuoco e Lotta; Rozzi ha una squadra varia e apre col Picchio, che è anche
+il premio che dà a Oliver dopo la sconfitta.
+In Curva Nord non si passa. I nomi per ora restano questi («nel caso poi li cambiamo»).
+Moodboard e domande aperte in `Trama/moodboard_lega_stadio.html`.
+Sempre il 29/11: uno dei piani di Renato è l'abolizione di Offida.
 
 ## 2. Cast e nomi di gioco
 

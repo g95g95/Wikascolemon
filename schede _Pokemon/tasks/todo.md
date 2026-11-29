@@ -1,41 +1,140 @@
-# ▶ A CHE PUNTO SIAMO (28/11/2026, notte)
+# ▶ A CHE PUNTO SIAMO (29/11/2026, primo pomeriggio)
 
-ROM: `pokemon-piceno.gba` del commit `237810e827` di `pokemon-piceno`, otto prove su otto. Il dettaglio di
-ieri e di oggi è ai punti 7-11 qui sotto; l'elenco verso la demo è il punto 11.
+ROM: `pokemon-piceno.gba` del commit `ed8b3b5a29` di `pokemon-piceno` (compilazione 46266821637), **quella mandata agli amici il 29/11** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop, con LEGGIMI.txt): **undici prove su
+undici**, `controlli.py` e `raggiungibili.py` puliti. Jacopo: «oggi voglio mandare la prima demo agli amici».
 
-## ▶ PROSSIMI PASSI (scritti il 28/11 notte, chiesti da Jacopo: breve, medio, lungo termine)
+## ▶ DA QUI SI RIPARTE: LA LEGA ALLO STADIO, PASSO 1 (Jacopo, 29/11: «facciamo questo quando riavvio»)
 
-**Lo stato, detto chiaro.** Lo spicchio (dal treno alla seconda medaglia, 15 zone) ha un aspetto suo e si
-gioca in italiano; i 33 Pokémon che ci si incontrano hanno lo sprite. I punti deboli sono tre: (1) in due
-giorni è cambiato quasi tutto l'aspetto e **nessuno ha giocato la ROM di oggi**: io la provo a pezzi con
-l'emulatore, non vedo se «si sente» bene; (2) molte scelte di oggi sono mie (dove stanno case, campi, erba,
-i nomi nuovi delle mosse, i disegni): vanno guardate; (3) sotto la superficie le lotte sono ancora povere:
-62 abilità e 68 mosse senza effetto, 220 descrizioni tagliate, pochi allenatori, trama sottile.
+Tutto sta in `Trama/moodboard_lega_stadio.html` (decisioni di Jacopo e proposte mie, marcate) e in `Trama/bibbia.md`.
+In breve: un superquattro per settore, giro in senso orario (Curti distinti Erba, Celani tribuna est Normale e
+Folletto, Castelli curva sud Roccia e Terra, Fioravanti tribuna ovest Fuoco e Lotta), poi il campo e lo stadio
+degli anni 70 con Rozzi, che apre col Picchio e battuto lo dà in premio. In Curva Nord non si passa. **Si costruisce e si
+prova a sé**, come la lotta di Iban e Teo (`partita_iban_teo.py`). Passi: 1) mappe e giro con squadre provvisorie
+e una prova automatica; 2) squadre vere e squadra di prova di Oliver; 3) battute, figure, musica. **Non
+cominciato: alla prossima sessione si parte dal passo 1**, senza altre domande a Jacopo. Aperto solo dove sta
+lo stadio dentro Ascoli (rimandato da lui). Le squadre della moodboard sono una proposta mia, da usare nel passo 2.
+Prima di cominciare: nel repo della wiki ci sono modifiche del 29/11 non committate (piano, `Trama/`, sorgente
+della demo web) e stanno arrivando i pareri degli amici sulla demo, che hanno la precedenza se Jacopo li porta.
 
-**Breve termine: la demo per gli amici (le prossime una o due sessioni)**
-1. **Jacopo gioca la ROM di oggi** dal treno alla seconda medaglia e segna quello che non va. È il passo
-   che sblocca tutto il resto: prima di aggiungere, vedere cosa c'è.
-2. Correggere quello che esce dalla partita.
-3. Finire il gruppo B rimasto: dare una fine alla ferrovia a est, cartelli diversi (fermate, piazze, confini),
-   riguardare gli interni uno per uno come il treno, bordi delle città (mura, case a schiera), il porto.
-4. Testi che un amico legge subito: le 220 descrizioni di mosse tagliate a metà frase, una frase vera alle 62
-   abilità, i resti d'inglese.
-5. Personaggi: nomi e battute a chi oggi è «Passante» o «Residente», i nomi ripetuti, De Vitis che ricorre
+## ▶ GIRO DEL 29/11 (chiesto da Jacopo: «un altro giro, il più approfondito possibile, poi un bel rilascio»)
+
+**Fatto e compilato (commit da `9e544995e0` all'ultimo del 29/11)**
+- [x] **Mimmo** (Jacopo: in costume, molto abbronzato, capelli neri fino al collo, sulla sessantina, petto peloso,
+  non molto alto, molto muscoloso). Sulla mappa: tozzo come gli altri di Smeraldo, due punti più basso (base il
+  nuotatore a terra di RossoFuoco, testa ridisegnata in `personaggi.py`). In lotta: il marinaio di Smeraldo che
+  mostra il bicipite, a torso nudo (`figure.py`, ora con `zone` e `ritocchi`). **Disegni miei: da guardare.**
+  L'età non si legge, a quella misura.
+- [x] **Iban e Teo sulla mappa** rifatti su sprite di Smeraldo (Iban pelato, occhiali da sole, barba, costume
+  bianco; Teo capelli castani e polo rosa). Senza microfono e telefono. In lotta restano quelli del foglio.
+- [x] **Riccio** era già rifatto dal 28/11 sera (`41b9b56966`): se Jacopo lo ha visto dopo e non va ancora, dirlo.
+- [x] **Bagnini a terra**: erano la testa nell'acqua di Smeraldo, ora stanno in piedi (personaggio nostro
+  `Bagnino`). **Incidente:** il primo tentativo usava `OBJ_EVENT_GFX_SWIMMER_M_LAND`, che in Smeraldo è una voce
+  vuota (sta dentro `#if IS_FRLG`): compila, e la spiaggia va in crash. Preso da `prova_regali.py` e
+  `prova_iban_teo.py`. Gli sprite di RossoFuoco si usano solo passando da `personaggi.py`.
+- [x] **Inglese** (lettura a tappeto di tutte le stringhe raggiungibili, `traduzione/giro_2911.txt`): in italiano
+  il messaggio dopo la sconfitta («corre al bar più vicino…»), l'uso di una MT dallo zaino, la fine del
+  Repellente, la Targhetta e le descrizioni delle 15 cocchie. **Parole mie, non viste a schermo.**
+- [x] **Dialoghi** (riletti tutti: 79 mappe, 834 righe): «è pericoloso», «sai!», «torna con due!», Ossidio →
+  Ossini, e il Bro che parlava di una MT «non ancora arrivata» (Riccio la dà): ora «Riccio a chi lo batte dà la
+  medaglia e pure una MT. A noi della security, manco un caffè!» (**mia**).
+- Viste in gioco: Mimmo sulla mappa e in lotta, Iban, Teo e i tre bagnini sulla spiaggia.
+
+**Risposte di Jacopo (29/11), fatte nel commit `ed8b3b5a29`:** 1 «è vinte isse!»; 2 e 4 vanno bene così; 3 «è chiude
+duope la rissa»; livelli: Spinetoli e Centobuchi due in meno (13-15), Hills due in più (11-12-13), Riccio due in più
+(20-20-22). Scelte mie: quanto (due livelli), e non toccare Porto d'Ascoli né gli allenatori delle palestre.
+Restano aperti i punti 5 e 6 e Bobby «che diede il primo Basilino» a Campo Parignano e Porta Cartara.
+
+**Erano da decidere prima di mandarla**
+1. Spinetoli, allenatore sconfitto: «Nen ce se pò crede, è vinte isse/essa!» ha la barra a vista. Come si dice?
+2. Nando al Jonathan parla italiano, a Porta Maggiore e Maltignano ascolano.
+3. Porta Maggiore: «Lu bar de Bobby è chiuse dapuó la rissa» ma il bar è aperto. Campo Parignano e Porta
+   Cartara: «qui Bobby diede il primo Basilino / Tuffito» (lo starter lo dà a Porta Maggiore).
+4. Costa: «Sulla spiaggia libera se se sfida tutti» e «Ehi tu, ddó passa 'ccima a la sabbia»: refusi o dialetto?
+5. BIRDWATCHER come classe (un allenatore): resta?
+6. Maiuscole: «Pokémon» 20 volte e «POKéMON» 23; BOBBY/Bobby, HILLS/Hills.
+
+**Livelli (tabella fatta il 29/11, niente toccato)**
+- Hills (9-10-11) è più debole degli allenatori di Maltignano appena prima (10-11).
+- Dopo la prima medaglia salto di cinque livelli: Castel di Lama selvatici 9-12, Spinetoli allenatori 15-17.
+- Riccio (18-18-20) è più debole di Mimmo (20-20-21) e di Nando subito prima (17-17-19).
+- Ripatransone, dove si arriva tardi in corriera, ha selvatici 5-7 e un allenatore a 7-8.
+
+**Resta in inglese, noto:** SEEN e OWN e il menu di ricerca del Pokédex, «PKMN DATA» nel deposito, pesca e mosse
+da campo (non raggiungibili), la schermata d'errore se l'emulatore ha il salvataggio sbagliato (Flash 128K).
+**Altro dal giro:** 12 case con la stessa battuta («Oh, un allenatore!…»), 10 e 8 con le altre due, 9 bar
+identici, 5 chalet; le 62 abilità «ancora senza effetto» si leggono nella scheda; l'ospedale di Monticelli cura.
+**Demo nel browser:** `Wikascolemon/gioco/` è indietro di 33 file rispetto alla sorgente e `dex.test.mjs` non
+passa (species.js da rigenerare): c'era già, non toccato. Nella sorgente ho corretto solo «sai!» e Ossini.
+
+## ▶ PROSSIMI PASSI (riscritti il 28/11 sera dopo i giri di prova miei, chiesti da Jacopo)
+
+**Lo stato, detto chiaro.** La demo va dal treno alla seconda medaglia e si chiude con un saluto. Oggi sono
+entrati: il vagone rifatto, la ferrovia fino a Porto d'Ascoli, i confini aperti fra i quartieri, il porto a San
+Benedetto, la cartina dipinta, Mimmo col minigioco e l'Integratore, Hills col dialogo dal vocale, il Teatro
+chiuso che manda a Castel di Lama, il blocco all'uscita di Ascoli, le descrizioni corte delle mosse. Jacopo l'ha
+giocata tutta. I punti deboli rimasti: (1) **l'inglese che resta** in tre schermate che un amico apre di
+sicuro (deposito, Pokédex, scheda allenatore); (2) **gli sprite sulla mappa** fatti dai fogli, che vengono
+alti e sottili; (3) sotto la superficie le lotte sono ancora povere (62 abilità e una sessantina di mosse senza
+effetto); (4) molte frasi e scelte di oggi sono mie e nessun ascolano ha riletto il dialetto.
+
+**Cosa ho provato io il 28/11 sera (giri con l'emulatore) e cosa no**
+- `controlli.py` (nuovo, a tavolino): 79 mappe, 373 testi, 127 porte, 205 personaggi: nessuna riga fuori dal
+  riquadro, nessuna porta che porta nel vuoto, nessun personaggio sovrapposto.
+- `raggiungibili.py` (nuovo): in tutte le zone ogni personaggio e cartello si raggiunge a piedi.
+- `prova_palestre.py` (nuova): **l'Integratore funziona in lotta** (sotto un terzo dei PS si consuma, li porta
+  da 8 a 16 su 20 e toglie il veleno); Hills e Riccio si raggiungono, si battono e danno le medaglie; le
+  battute nuove di Hills viste a schermo, stanno nel riquadro.
+- Giro dei menu con le schermate (`emulatore/foto/giro_menu.png`): squadra, scheda del Pokémon, zaino,
+  salvataggio, opzioni e scheda allenatore (i testi) sono in italiano.
+- **Trovato in inglese:** il **deposito** del bar per intero (MOVE / DEPOSIT / WITHDRAW POKéMON, MOVE ITEMS,
+  SEE YA!, «Organize the POKéMON in BOXES and in your party.», PKMN DATA, PARTY POKéMON, CLOSE BOX); nel
+  **Pokédex** SEEN, OWN, MENU, SEARCH, le linguette AREA / CRY / SIZE / CANCEL e **altezza e peso in piedi e
+  libbre** (1'00", 4.6 lbs.); nella **scheda allenatore** le scritte disegnate TRAINER CARD e BADGES.
+- **Non guardati:** negozio (tabacchi), lotta in doppio, schermate di evoluzione e di mossa nuova, messaggi
+  di cattura, tasche e deposito appena tradotti (compilati, mai visti a schermo), il titolo senza «SEL New Game».
+  Il saluto di fine demo e il nuovo Riccio li ho visti a schermo (`emulatore/foto/palestre_riccio_dopo.png`). La ferrovia, il ponte, gli scogli e le punte degli alberi li ho visti solo
+  nei disegni delle mappe.
+- Prove: undici (`prova_uscita.py`, `prova_palestre.py` nuove), tutte passate sulla ROM finale. **`prova_abilita.py` cade una volta su tre**
+  (dopo la lotta Oliver resta fermo): non so ancora se è la prova o il gioco. `prova_lotta.py` una su cinque.
+
+**Breve termine: chiudere la demo (le prossime una o due sessioni)**
+1. **L'inglese trovato**: tradurre il deposito (è testo, in `src/pokemon_storage_system.c`), mettere metri e
+   chili nel Pokédex, ridisegnare le scritte del Pokédex e della scheda allenatore come si è fatto per le
+   etichette (`etichette.py`). Poi guardare negozio, cattura, evoluzione, mossa nuova.
+2. **Sprite sulla mappa** (Jacopo: «un po' da lavorare ancora sugli sprite, ma ci pensiamo»): Riccio è rifatto
+   su uno sprite di Smeraldo; **i Bro Security restano come sono** (Jacopo); DJ Piceno, Iban e Teo hanno lo
+   stesso difetto di Riccio e aspettano una decisione.
+3. **Capire `prova_abilita.py`**: se dopo una lotta Oliver può restare fermo, è un difetto che un amico trova.
+4. **Rileggere quello che ho scritto io oggi**: le 156 descrizioni delle mosse, le battute di Mimmo, della
+   maschera e della soglia di Monticelli, i messaggi del deposito, il saluto di fine demo e gli altri testi in
+   dialetto (serve un ascolano), il nome «Ossini».
+5. **Le 62 abilità** con «ancora senza effetto» come descrizione.
+6. **Personaggi**: nomi e battute a «Passante», «Residente», «Abitante»; i nomi ripetuti; De Vitis che ricorre
    (servono le battute di Jacopo).
-6. Per la consegna: togliere «SEL New Game» dal titolo, rigenerare guida e presentazione, decidere cosa
-   chiedere agli amici (un foglio di tre o quattro domande).
+7. **Interni** da riguardare uno per uno, come il treno: bar, stazione, chiese, le due palestre.
+8. **Otto alberi con la punta tagliata** (sotto una panchina o un edificio: Monticelli in basso, le siepi del
+   Jonathan, uno a Borgo Solestà): spostare l'albero o l'arredo.
+9. **Per la consegna**: rigenerare guida e presentazione dopo gli ultimi cambi (ferrovia fino alla costa,
+   uscita da Ascoli, scogli: quelle del pomeriggio non li hanno), un'icona sua per l'Integratore, il foglio di
+   tre o quattro domande per gli amici, come si consegna (ROM, istruzioni per l'emulatore).
 
-**Medio termine: dopo i pareri (le settimane dopo)**
+**Medio termine: dopo i pareri**
 - Sistemare quello che dicono gli amici, prima di tutto.
-- **La terza palestra**: il Teatro Ventidio Basso è già segnato fuori; serve il capopalestra, l'interno, un filo
-  di trama che porti lì (oggi la storia è: treno, Bobby, Nando, due medaglie, Iban e Teo).
-- **Le lotte**: effetti alle abilità e alle mosse nostre, a blocchi, partendo da quelle dei Pokémon dello spicchio.
+- **La palestra di Ascoli**: il Teatro Ventidio Basso oggi è chiuso e manda a Castel di Lama. Aprirlo vuol
+  dire: Ossini (nome e figura), l'interno, la squadra, e decidere se diventa la prima o la terza medaglia.
+- **La ferrovia come mezzo**: i binari ora arrivano a Porto d'Ascoli ma finiscono con un respingente. Una
+  stazione là, e il treno per tornare ad Ascoli (come la corriera per Ripatransone), è un'idea mia: da decidere.
+- **Le lotte**: effetti alle 62 abilità e alle mosse nostre che fanno solo danno, a blocchi, partendo dai
+  Pokémon della demo; a ogni effetto nuovo va aggiornata la descrizione (`DESCRIZIONI_NOSTRE`).
 - **Le 15 evoluzioni rimaste**: i sei strumenti (Grattaevinci, Acquasanta, Botte, Granaglie, Ciottolo, Occhiali
   Finti) e chi li dà; le altre aspettano i luoghi.
-- **Sprite a giri**: altri fogli per i Pokémon delle zone che vengono dopo (39 su 149 fatti); Iban e Teo.
-- **Verso monte**: Castel Trosino, Acquasanta Terme, la Montagna dei Fiori (vedi la roadmap della montagna):
-  sono anche i luoghi di quattro evoluzioni.
-- Giorno e notte (la tinta è spenta), la rilettura del dialetto da parte di un ascolano.
+- **Sprite a giri**: 39 Pokémon su 149 hanno lo sprite vero; i personaggi dai fogli (punto 2 del breve).
+- **La cartina**: nelle colline si vede l'effetto a quadretti (232 tessere su 600) e nel Pokédex i colori sono
+  approssimati. Serve un secondo giro dell'immagine o una tavolozza nostra anche per il Pokédex.
+- **Altri minigiochi** come quello di Mimmo, se quello piace.
+- **Verso monte**: Castel Trosino, Acquasanta Terme, la Montagna dei Fiori (roadmap della montagna): sono anche
+  i luoghi di quattro evoluzioni.
+- Giorno e notte (la tinta è spenta), versi dei Pokémon, la rilettura del dialetto da parte di un ascolano.
 
 **Lungo termine: il gioco intero**
 - Tutte le zone del Piceno e le otto palestre, con una trama dall'inizio alla fine.
@@ -43,6 +142,126 @@ i nomi nuovi delle mosse, i disegni): vanno guardate; (3) sotto la superficie le
 - Bilanciamento: livelli, squadre, dove si trova cosa, giocato da più persone.
 - Togliere Hoenn dalla ROM (decisione aperta dal 23/11) e integrare il piano di Giulio col nostro.
 - La pubblicazione.
+
+## ▶ GIRO DEL 28/11 NOTTE (chiesto da Jacopo: «trovare tutto quello che si può correggere, idee, soprattutto la grafica»)
+
+ROM `41b9b56966`. Niente è stato cambiato nel gioco: è solo l'elenco. **Visto:** le 15 zone all'aperto per
+intero (vedute cucite dalle schermate vere, una per mappa), i 64 interni, filmato d'apertura e titolo, una
+lotta con un allenatore, un selvatico con la cattura e il soprannome, il negozio, lo zaino. **Non visto:**
+salita di livello con mossa nuova ed evoluzione (solo la foto vecchia), il deposito dopo la traduzione dei
+messaggi, i dialoghi uno per uno, niente audio.
+
+**Risposte di Jacopo (28/11 notte) e cosa è stato fatto: commit `01e130e20d` di `pokemon-piceno`**
+«Va bene i punti da 1 a 6. 7 per me è ok così. 8 anche io riempirei di più il centro storico, però non c'era il
+problema del numero di tessere? 9 anche io svilupperei interni personalizzati. 10 ci sta. Sul Ventidio Basso
+non scrivere palestra, scrivi proprio Ventidio Basso, mantenendo la sfera poké. Tutto il resto lo guardiamo dopo.»
+- [x] **1-6 fatti.** Soprannome («Tifotto: soprannome?»); PS, stati (AVV, PAR, SON, CNG, SCT, GEL, KO), SOLDI, e
+  nella schermata del nome CANC / TASTO B / ALTRI / MAIUS / MINUS (`etichette.py`, alfabeti miei); Pokédex in
+  metri e chili con la virgola e «POKéMON Mazzetto»; via il filmato di Smeraldo (dal «powered by» si va al
+  titolo); il Tronto a Borgo Solestà arriva ai bordi e si unisce al fiume di Campo Parignano; pescherecci
+  staccati dalla riva; via l'albero nel campo arato di Marino.
+- [x] **7 resta com'è** (Sbadiglio di Tifotto al primo allenatore): deciso da Jacopo.
+- [x] **Insegna «VENTIDIO BASSO»** con la sfera (lettere strette di un punto: a passo intero il set sforava).
+- [x] **8, primo passo.** Sì, il problema delle tessere c'è: il set del Centro è a **509 su 512** e i blocchi a
+  0x3F9 su 0x3FF, e il set primario comune è pieno (329 posti su 329). Quindi per ora solo pezzi che il set ha
+  già: sette case senza interno (tre a schiera a nord del corso, una accanto al Teatro, tre a sud-ovest) e un
+  giro di vie tutto attorno. Posti miei. **Per Meletti, San Francesco, portici e torri serve posto: la via che
+  vedo è dividere il Centro in due mappe** (Piazza del Popolo a ovest, Piazza Arringo a est), ognuna col suo
+  set da 512. **Jacopo (28/11 notte): «bella idea, teniamocela da parte, magari poi servirà».** Altro limite: a meno di 7 celle dai bordi collegati non possono stare edifici, e
+  il Centro è collegato su quattro lati.
+- [x] **9, primo passo.** Varianti specchiate (`_varianti` in `mappe/stanze.json`): le case passano da tre
+  stanze a sei, i bar da una a tre (Porta Maggiore tiene la prima), gli chalet da una a due; assegnate a
+  turno, così due case vicine non sono uguali. **La Cattedrale ha una stanza sua** (15×16, tre navate di
+  banchi, due confessionali; Sacrestano e Fedele con battute mie). Pavimento di pietra chiara nelle chiese
+  al posto degli scacchi rosa. **Non fatto:** personaggi e battute diversi casa per casa (le varianti hanno
+  ancora lo stesso personaggio), ospedale e tabacchi tengono gli scacchi.
+- [x] **10. Il Jonathan dentro.** Cercato in rete: è ristorante e bar che la sera diventa discoteca, sala più
+  giardino estivo; foto dell'interno non ne ho trovate. Ora: pista scura a quadri di luce, parete scura,
+  consolle del DJ con le casse e la palla a specchi dietro Riccio, e i tre sbarramenti sono transenne col
+  cordone, divanetti e bancone; due tavoli da ristorante all'ingresso. I posti di Riccio e dei Bro non sono
+  cambiati. **Disegni miei, visti solo in anteprima.**
+- **ROM finale: commit `a0c421c0b3` (compilazione 46185217170), undici prove su undici**, `controlli.py` e
+  `raggiungibili.py` puliti. Visti in gioco: il titolo senza filmato, SOLDI, PS in lotta e in squadra, SCT,
+  il Pokédex («POKéMON Tamburo», 0,4 m, 6,0 kg), «Tamburino: soprannome?» coi tasti in italiano, il Jonathan,
+  la Cattedrale, la confluenza a Borgo Solestà. **Non visti in gioco:** il Centro Storico nuovo e le varianti
+  di case e bar (solo nei disegni), i pescherecci, gli stati diversi da SCT.
+- Per strada: le case nuove del Centro vanno **in fondo** all'elenco degli edifici (in testa spostavano di una
+  cella il Teatro e la maschera: se n'è accorta `prova_uscita.py`); il titolo del soprannome non può superare
+  14 byte (il motore ne copia 15 senza chiusura); una compilazione è fallita da sola su `heal_locations.h`
+  ed è passata rilanciandola.
+- **Chiuso il punto 3 dei prossimi passi (`prova_abilita.py`): era la prova, non il gioco.** L'emulatore è
+  deterministico: a seconda della ROM il Pokémon di Nando reggeva le venti Scocciatura di Capultra (non fa
+  danno) e la lotta non finiva mai. Ora la prova usa Azione. Oliver non resta fermo dopo le lotte.
+- Aperti, «lo guardiamo dopo»: 11, 12, 15 qui sotto.
+
+**Secondo blocco (29/11; Jacopo: «facciamo 2 e 3, 13 e 14», poi «la stazione dei treni deve essere a San
+Benedetto non a Porto d'Ascoli»): commit da `a6767ad1c3` a `e6fabf271f` di `pokemon-piceno`**
+- [x] **Inglese (2).** Deposito tradotto per intero: 79 testi (`traduzione/deposito.txt`) e le scritte disegnate
+  SQUADRA, ESCI, CHIUDI BOX. Pokédex: AREA / VERSO / TAGLIA, ESCI, CERCA, il menu di START (ALLA LISTA, INIZIO
+  LISTA, FINE LISTA, AL POKEDEX, CHIUDI POKEDEX). Scheda allenatore: SCHEDA ALLENATORE, MEDAGLIE. **Restano
+  in inglese:** SEEN e OWN nel Pokédex (sono sprite ruotati, non ci sono arrivato), il menu di ricerca del
+  Pokédex (MODE, ORDER...), «PKMN DATA» nel deposito. Le parole le ho scelte io: da rileggere.
+- [x] **Schermate mai viste (3).** Viste sulla ROM: salita di livello, «Basilino impara Sonnifero!»,
+  evoluzione in Turibasil, premio in denaro, il Pokédex (elenco, voce, menu), il deposito (menu, box,
+  «Vuoi continuare col BOX?»): tutto in italiano tranne quanto detto sopra.
+- [x] **Case in tre tipi (14).** Pietra col tetto dritto; intonaco liscio col tetto a capanna e il comignolo;
+  mattoni col tetto a padiglione e la tenda. Si alternano nell'ordine dell'elenco degli edifici (prima erano
+  scelte dal posto, e in una via a passo regolare uscivano tutte uguali). Il Centro Storico tiene le vecchie.
+- [x] **Tessere: il set primario ora serve prima chi non ci starebbe.** Il Centro Storico scende da 509 a
+  **471 su 512** (`SOGLIA_PIENO` in `edifici.py`): ci sono una quarantina di tessere libere, ma i blocchi
+  restano a 0x3F9 su 0x3FF, quindi per edifici nuovi nel Centro il limite adesso sono i blocchi.
+- [x] **Prati vuoti (13).** San Benedetto a nord-ovest: una via asfaltata, due case, il lungomare che sale fino
+  in cima, cinque palme in fila, due aiuole. Campo Parignano: la rupe continua ai lati di Sant'Emidio alle
+  Grotte (a est si ferma a 7 celle dal bordo). Maltignano: un campo di grano a sud-est. Posti miei.
+- [x] **Stazione a San Benedetto.** Da Porto d'Ascoli i binari salgono dritti a nord (via il tratto col
+  respingente); a San Benedetto corrono lungo il bordo ovest, girano in cima e finiscono col respingente.
+  Sotto c'è la stazione (lo stesso edificio di Ascoli), col Jazz fermo accanto e un Capostazione («Il Jazz
+  per Ascoli oggi non parte: stanno a rifare i binari», battuta mia). **Per ora è chiusa, senza interno:**
+  per farci partire il treno servono l'interno e lo script del bigliettaio, come per la corriera.
+- `piante.html` rigenerato (`pokemon-piceno/tasks/piante/piante.html`).
+- **ROM finale: commit `e6fabf271f` (compilazione 46189725035), undici prove su undici**, `controlli.py` e
+  `raggiungibili.py` puliti. Viste in gioco, oltre al punto 3: la scheda allenatore, il Pokédex con CERCA, la
+  stazione di San Benedetto col Jazz e il Capostazione, il quartierino, la rupe. Le vedute cucite stanno in
+  `pokemon-piceno/tools/piceno/emulatore/foto/giro_notte/`.
+
+**Difetti (si correggono senza decisioni)**
+1. **Schermata del soprannome**: il titolo esce «TifottoSoprannome di ÈÀ». Il motore scrive prima il nome
+   della specie e poi il titolo (`DrawMonTextEntryBox` in `src/naming_screen.c`), quindi il titolo dev'essere
+   una coda (per esempio «: soprannome?») e va cambiato anche in `traduzione/varie.txt`.
+2. **Inglese nuovo trovato** (oltre a deposito, Pokédex e scheda allenatore): nel soprannome i tasti
+   «others», «BACK / B BUTTON», «OK / START»; in negozio la targhetta «MONEY»; in lotta e in squadra «HP»
+   (in italiano PS) e lo stato «SLP»; nella registrazione del Pokédex piedi e libbre e la categoria al
+   contrario («Occasionale POKéMON»); «PREMIER BALL» in maiuscolo nella frase del tabaccaio.
+3. **Filmato d'apertura**: è quello di Smeraldo (logo Game Freak, Brendan in bici, Flygon, Rayquaza) prima
+   del nostro titolo. Va saltato o rifatto.
+4. **Fiumi che finiscono nel nulla**: a Borgo Solestà il Tronto nasce in mezzo al prato sotto gli alberi a
+   nord; il fiume di Campo Parignano non arriva ai bordi (da Borgo Solestà si vede un rettangolo d'acqua
+   staccato a destra del ponte).
+5. **Pescherecci di San Benedetto**: attorno alle barche c'è un riquadro d'acqua piatta diverso dal mare a onde.
+6. **Marino del Tronto**: l'albero in mezzo al campo arato ha il suo quadrato d'erba.
+
+**Da decidere (gioco)**
+7. **Il primo allenatore addormenta lo starter**: Tifotto ha Sbadiglio al livello 1, e Tobia (primo Zaotto,
+   Tifotto al 4) lo usa al primo turno; nella prova lo starter ha dormito tre turni ed è sceso da 21 a 9 PS.
+   Anche il Tifotto selvatico lì accanto. Per una demo agli amici è una prima lotta antipatica.
+
+**Idee per la grafica (mie)**
+8. **Centro Storico vuoto**: nove edifici su una spianata grigia. È il posto più bello di Ascoli: file di
+   case di travertino lungo le vie (le rue), i portici e il Caffè Meletti su Piazza del Popolo, San
+   Francesco, una o due torri. Ci sono anche strisce d'erba rimaste ai bordi.
+9. **Interni tutti uguali**: tre stanze per una trentina di case (stessi mobili, stesso personaggio nello
+   stesso punto), nove bar identici, i cinque Bagni uguali ai bar, la Cattedrale uguale alla chiesa di paese.
+   Basterebbero due o tre varianti in più e una Cattedrale più grande.
+10. **Il Jonathan dentro non è una discoteca**: pavimento a scacchi rosa (lo stesso di chiesa, tabacchi e
+    ospedale) e banconi da bar. Pista a quadri colorati, pareti scure, consolle. Anche chiesa e ospedale
+    meritano un pavimento loro.
+11. **Fiumi piatti**: Tronto e Castellano sono una tinta azzurra unita, il mare ha le onde. Un'acqua di
+    fiume con un po' di movimento.
+12. **Ferrovia**: a Maltignano e Castel di Lama fa due curve a gomito per seguire i confini sfalsati.
+13. **Zone con grandi prati vuoti**: metà nord-ovest di San Benedetto, sud-est di Maltignano. Sant'Emidio
+    alle Grotte è un rettangolo di roccia in mezzo al prato: starebbe meglio contro una parete di tufo.
+14. **Case**: nei quartieri le tre varianti quasi non si distinguono (Borgo Solestà sembra un solo timbro).
+15. Il faro di San Benedetto è alto due celle: più alto. Nel negozio il simbolo dei soldi potrebbe essere l'euro.
 
 
 ## ✅ DA FARE (lista unica, al 21/11)
@@ -426,6 +645,205 @@ ROM: `pokemon-piceno.gba` del 27/11 sera (commit `1462924ff2` di `pokemon-piceno
     - [ ] Una partita intera dal treno alla seconda medaglia, giocata da Jacopo sulla ROM finale.
     - [ ] Guida e presentazione rigenerate (`documenta.py`, `presentazione.py`): sono del 20/11.
     - [ ] Decidere come la si consegna (la ROM, le istruzioni per l'emulatore, cosa chiedere agli amici).
+
+12. **Rilascio del 28/11 (dai mini test di Jacopo sulla ROM `237810e827`)**
+    - [x] **Dietro la statua di piazza Immacolata si passa** (Jacopo): la cella della Madonna ora si
+          attraversa e la statua resta davanti a Oliver, come lampioni e palme (`DIETRO` in `edifici.py`); la
+          cella del basamento resta chiusa.
+    - [x] **Vagone del Jazz rifatto** (Jacopo: «dagli interni non si capisce molto che è un treno jazz»): era
+          una stanza 15×7 coi sedili visti di fronte. Ora è lungo 21 (più dello schermo: ci si cammina
+          dentro), con quattro salottini per lato (due sedili di profilo e il tavolino sotto ogni finestrino),
+          le colline nei finestrini, in mezzo il vestibolo con la porta a due ante di fronte a quella da cui si
+          scende, le paratie di vetro, una bici, il display «ASCOLI», alle due teste i soffietti verso le altre
+          carrozze, in basso la fiancata. La partita comincia in (10,3), il capotreno sta in (12,3).
+          **Disegno e disposizione sono miei**: da guardare. Restano com'erano la parete crema e il pavimento.
+          ROM del commit `c2c26decfe`: otto prove passano (`prova_lotta.py` alla seconda: il caso sporadico
+          dell'esperienza dopo il veleno). Visti in gioco il vagone (foto `vagone_*.png`) e Oliver dietro la
+          statua (`statua_dietro.png`).
+    - **Jacopo ha già giocato una partita intera** sulla ROM `237810e827` (detto il 28/11) e ne farà altre:
+      i rilievi arrivano man mano.
+    - [x] **Secondo rilascio del 28/11** (Jacopo: «via SEL New Game e il pezzo di ferrovia, cartelli, bordi e
+          porto»; commit `dae57e1d03`). **Tutte le scelte di posto e di disegno qui sotto sono mie.**
+      - **«SEL New Game» tolto dal titolo**: `ENABLE_QUICKSTART` spento, quindi SELECT sul titolo non comincia
+        più una partita nuova.
+      - **Ferrovia, la fine a est**: dopo il passaggio a livello i binari entrano sotto un cavalcavia di
+        pietra (`"pezzo": "galleria"` nei binari); il treno arriva da est, quindi niente respingente.
+      - **Cartelli diversi**, riconosciuti dal testo (`tipo_di_cartello` in `porta_mappa.py`; `"tipo"`
+        sull'etichetta lo forza): il **confine** col nome della zona accanto è il cartello bianco su due
+        pali; **piazze, vie, ponti, lungomare, rotonde** hanno la targa di marmo su un cippo; le **fermate**
+        della corriera la palina blu. Gli altri luoghi tengono il cartello di legno.
+      - **Bordi delle città** al posto degli alberi (`"bordi": {"n": ..., "s": ..., "w": ..., "e": ...}`
+        nella pianta; vale solo dove c'erano gli alberi, strade e fiumi restano): **mura** di travertino coi
+        merli al Centro Storico (nord, sud, ovest) e tutto attorno a Ripatransone; **case a schiera** a nord e
+        **tetti** visti da dietro a sud a Monticelli, Borgo Solestà, Castel di Lama, e dove c'è posto a Borgo
+        Chiaro, Campo Parignano, Porta Maggiore, Porta Cartara; **muro di cinta con la siepe** sui lati est e
+        ovest dei quartieri. Campagna, Oasi e costa tengono gli alberi. Fuori dalla mappa continuano gli alberi.
+        Dove due quartieri si toccano si vedono due muri con la siepe in mezzo: da guardare.
+      - **Porto a Porto d'Ascoli**: il pontile di legno è un molo di pietra che esce in mare e gira a sud,
+        col faro bianco e rosso in testa e tre pescherecci ormeggiati. Sul molo si cammina.
+      - Per farlo: i pezzi nuovi sono comuni a tutti i set e usano le tavolozze 01-04 del set primario (si
+        vedono giusti anche dalla zona accanto). Il set del Centro è a 502 tessere su 512 e a 0x3FC blocchi
+        su 0x3FF: **non ci sta più niente**, e `edifici.py` non avvisa se i blocchi passano il limite.
+    - [ ] **Cartina (la Mappa Città), terzo giro** (Jacopo: «ci sono modi per farla meglio che sfruttano altre
+          IA?»). Sì: il limite della cartina di oggi è che la disegna un programma. Proposta: **il fondo lo
+          dipinge un'IA di immagini** (quella di ChatGPT, come per i fogli degli sprite) a partire dalla
+          cartina di oggi come traccia, **senza paesi, strade e scritte**; paesi, strade, ferrovia e caselle
+          li timbra `cartina.py` sopra, così il cursore cade sempre giusto. Vincoli del motore, verificati: 240×160,
+          45 colori nostri (tre file da 16, `LoadPalette(..., 3 * PLTT_SIZE_4BPP)`: oggi usiamo i 28 di
+          Hoenn), al più 232 tessere 8×8 diverse su 600 (mare e monti si ripetono; il resto va ridotto
+          accorpando le tessere più simili). Il prompt è stato dato a Jacopo il 28/11; quando arriva
+          l'immagine: riduzione a colori e tessere dentro `cartina.py`, anteprima, poi in gioco.
+          ROM del secondo rilascio provata: otto prove passano; visti in gioco galleria, tetti, case a schiera,
+          mura, molo, faro e pescherecci (`emulatore/foto/rilascio2_tutte.png`). Il titolo senza la scritta
+          non l'ho fotografato (la foto ha preso il filmato d'apertura).
+    - [x] **Mimmo e il minigioco della bottiglietta** (Jacopo, 28/11; commit `42a9f6c361`).
+      - **Mimmo**, classe **Bagnante**, in fondo al lungomare di Porto d'Ascoli (31,50), guarda a nord e vede
+        a quattro celle: «CONVOCATO!» (di Jacopo). **Miei, da guardare:** la squadra (Bagnetto 20, Alghetta
+        20, Lettino 21), la battuta della sconfitta («Sostituzione...»), le battute del minigioco, il posto.
+        La classe è il «Tuber» di Hoenn col nome tradotto; in lotta e sulla mappa ha la figura del nuotatore.
+      - **Il minigioco** (regole di Jacopo): battuto Mimmo, a riparlarci lo propone. Lui va in porta; la
+        bottiglietta e lui vanno avanti e indietro a velocità diverse; con A si tira il pallone dritto, e
+        bisogna prendere la bottiglietta tre volte; a ogni centro le due velocità cambiano. **Scelte mie:**
+        dieci tiri in tutto, B per smettere, si gioca sopra la mappa senza cambiare schermata, in alto a
+        sinistra le bottigliette prese e in basso le palle rimaste. Codice in `src/piceno_minigioco.c`,
+        script in `tools/piceno/mappe/costa.inc` (nella pianta `"poi"` sulla voce dell'allenatore manda a uno
+        script scritto a mano dopo la lotta).
+      - **Il premio: l'Integratore Herbalife** (Jacopo): strumento da far tenere a un Pokémon; in lotta,
+        sotto un terzo dei PS, gliene ridà metà e toglie i problemi di stato (anche la confusione). **Scelte
+        mie:** si consuma dopo l'uso; Mimmo lo dà solo la prima volta che si vince; dallo zaino non si usa;
+        l'icona è quella del Succo di Bacca; nello zaino si chiama «Integratore».
+      - `prova_mimmo.py` (nuova): sfida, minigioco perso, vinto, rivinto. **Passa** sulla ROM del commit
+        `76443a037d`: Mimmo sfida, battuto propone il gioco, perso niente premio, vinto arriva l'Integratore,
+        rivinto non ne arriva un altro. **L'effetto dell'Integratore in lotta non è provato.**
+      - Visto in foto che Oliver tirava alle proprie spalle (guardava Mimmo a sud, la porta era a nord): il
+        campo è girato, porta e bottiglietta in basso e Oliver rivolto in giù (commit dopo `76443a037d`).
+    - [x] **Il porto è a San Benedetto** (Jacopo: «il porto in realtà è a San Benedetto, mettilo lì»; commit
+          `76443a037d`): molo, faro e pescherecci a sud degli ombrelloni del Jonathan, cartello «Porto di San
+          Benedetto». A Porto d'Ascoli è tornato il pontile di legno; il cartello «Porto» ora dice «Pontile»
+          (scelta mia) e il «Pescatore del porto» è rimasto lì: da decidere se spostarlo.
+    - **Bordi: a Jacopo non piacciono** («tra Porta Maggiore e Monticelli non ha senso fatto così, non può non
+      esserci un confine?»). Provato lì il **confine aperto** (`"aperto"` nei bordi dei due lati che si
+      toccano): niente muro né siepe, erba e viale continuano, resta il cartello bianco. **Proposta mia, aspetta
+      il suo parere:** confini aperti fra i quartieri di Ascoli che si toccano; mura, schiera e tetti solo sui
+      lati esterni. Gli altri bordi sono ancora quelli del secondo rilascio.
+    - **ROM finale del 28/11: commit `4edfef1fda` (campo del minigioco girato; `208d837e94` cambia solo le prove), nove prove su nove.** Visti
+      in gioco: il minigioco con la porta in basso, il confine aperto attraversato sull'erba fuori dalla
+      strada, il molo di San Benedetto percorso fino in testa (`emulatore/foto/rilascio3_tutte.png`). **Non
+      visti:** il titolo senza «SEL New Game» (la foto prende il logo in movimento), l'Integratore in lotta.
+    - [x] **Terzo giro del 28/11 pomeriggio** (commit dopo `208d837e94`; Jacopo: il vocale per Hills, la mappa
+          scaricata, «pescatore spostalo a SBT»).
+      - **Cartina col fondo dipinto.** L'immagine di Jacopo (ChatGPT immagini, sul mio prompt) sta in
+        `tools/piceno/fogli/cartina_fondo.png`; `cartina.py` la tira in orizzontale a pezzi perché la
+        confluenza Tronto-Castellano cada fra Centro Storico e Porta Maggiore e la spiaggia dopo Porto
+        d'Ascoli (`PUNTI_FERMI`), la porta a 39 colori più i 6 di case e strade, e accorpa le tessere fino a
+        232. La tavolozza del Pokénav ora è nostra (48 colori); quella del Pokédex non è toccata (lì i colori
+        prendono il più vicino: i monti vengono meno bene). Fiumi disegnati dal programma tolti. **Limite
+        che si vede:** nelle colline un effetto a quadretti, perché 232 tessere su 600 non bastano a tenere
+        tutto il dettaglio. Per migliorare: un'immagine con colline più piatte e ripetitive, o mare e monti
+        ancora più uniformi.
+      - **Hills**: battute riscritte sul vocale del venerdì del suo ispiratore (`Free spirit.oga`, trascritto
+        qui con faster_whisper): il venerdì, il Free Spirit dopo quindici anni di Saturnia, i soliti cinque
+        single, «dove esci? sempre a Colli stai», «bisogna essere predatori», «stasera si va a caccia.
+        Carichi, eh!». In italiano come il vocale (prima era in dialetto). **Tolte da me** bestemmie e gli
+        insulti pesanti. Alla fine resta solo il rimando a Riccio e alla costa. Cambiate anche la battuta
+        della sconfitta, quella della MT e quella di dopo.
+      - **Pescatore del porto** sul molo di San Benedetto (50,31), con la sua battuta e le tre Rete Ball
+        (stesso indicatore).
+    - [x] **Quarto giro del 28/11** (risposte di Jacopo alla lista: confini, Mimmo «va bene per ora», Hills «va
+          bene in italiano», cartina «per ora ok», descrizioni «fallo ora», Ossini, guida e presentazione).
+      - **Confini aperti fra i sette quartieri di Ascoli**, alberi sui lati esterni (Jacopo): via mura, case a
+        schiera, tetti e muri di cinta dai quartieri. Castel di Lama (schiera e tetti) e Ripatransone (mura)
+        li ho lasciati: non sono Ascoli, **da confermare**.
+      - **Difetto trovato e chiuso:** col lato est di Porta Maggiore aperto si poteva uscire senza starter
+        passando dall'erba (le soglie coprivano solo il viale; era così già nella ROM `4edfef1fda`). Ora la
+        soglia copre tutta la colonna 49.
+      - **Teatro Ventidio Basso = palestra di Ossini, chiusa** (Jacopo: «ispirato a Ossini, noto presentatore
+        ascolano; in teoria è la prima palestra, ma sarà chiusa e verrai mandato verso Castel di Lama»). Una
+        maschera sta sulla cella davanti alla porta e manda al Free Spirit. **Miei:** la battuta, la figura
+        (il vigile), il nome «Ossini» usato così com'è (provvisorio: è una persona vera).
+      - **Descrizioni delle mosse nostre: 156 riscritte corte** (`DESCRIZIONI_NOSTRE` in
+        `mosse_descrizioni.py`), nessuna più tagliata. Regola mia: se l'effetto nel gioco c'è lo si dice, se la
+        mossa per ora fa solo danno la frase è di colore e non promette niente. **Da rileggere**; quando una
+        mossa riceve il suo effetto la descrizione va aggiornata lì.
+      - **Guida e presentazione rigenerate** al 28/11, PDF nella radice della wiki. `documenta.py` era rotto
+        dal 27/11 (l'apostrofo di «Porto d'Ascoli»): riparato.
+    - **ROM `…descrizioni`: nove prove su nove**, dopo aver corretto la prova dei regali (metteva Oliver in una
+      cella di mare credendola libera: ora l'acqua conta come chiusa). Vista in gioco la maschera del Teatro.
+    - **Difetto vecchio trovato il 28/11 e chiuso (in compilazione):** senza starter, nell'erba a est di Porta
+      Maggiore, lo Zaotto Tobia sfidava Oliver e partiva una lotta senza Pokémon («Vai, !», livello 0). Ora nel
+      motore, senza Pokémon in squadra: nessun allenatore ti vede, nessun selvatico esce, e a parlarci un
+      allenatore dice «Senza POKéMON non si lotta. Passa prima da BOBBY, al bar.» (`src/trainer_see.c`,
+      `src/wild_encounter.c`, `data/scripts/trainer_battle.inc`). `prova_base.py` ora lo controlla.
+      **ROM finale del 28/11 sera: quella della compilazione 46151310141 (ultimo commit di `pokemon-piceno`),
+      nove prove su nove** (`prova_lotta.py` una volta su cinque cade ancora sull'esperienza dopo un KO: è il
+      caso sporadico di sempre). **Vista in gioco la cartina dipinta**, aperta dallo zaino con la Mappa Città
+      (`emulatore/foto/cartina_in_gioco.png`). **Non ancora visti:** l'Integratore in lotta, il titolo senza SEL,
+      le battute nuove di Hills a schermo.
+    - [x] **Alberi anche a Castel di Lama e Ripatransone** (Jacopo, 28/11 sera). Mura, case a schiera, tetti e
+          muri di cinta non li usa più nessuna zona: tolti dai set e dagli strumenti, resta solo `"aperto"`. Il
+          set del Centro Storico torna a 491 tessere su 512 e 0x3EB blocchi. In compilazione (46153213523).
+    - [x] **Quinto giro del 28/11 sera, dai rilievi di Jacopo mentre gioca** (compilazione 46154594513).
+      - **«Alberi tagliati e tunnel che si apre nel nulla» all'angolo fra Porta Maggiore, Monticelli e Borgo
+        Chiaro; «sarebbe quasi da tenere la ferrovia fino alla costa».** Fatto: via la galleria, **i binari
+        continuano fino a Porto d'Ascoli** lungo il bordo nord di Monticelli, Marino, Oasi, Maltignano, Castel
+        di Lama, Spinetoli e Porto d'Ascoli, dove finiscono col respingente poco prima del lungomare. Dove due
+        zone sono sfalsate i binari girano (curve nei quattro versi: `curvabl`, `curvatr`, `curvatl`;
+        `fineo` il respingente a est). **Mio:** il tracciato e la fine a Porto d'Ascoli senza stazione.
+      - **I confini aperti** ora si aprono solo dove la zona accanto c'è davvero (`_aperti`, dai
+        collegamenti): dove oltre non c'è una mappa restano gli alberi. Borgo Chiaro verso sud è richiuso (lì
+        c'è la ferrovia).
+      - **Alberi con la punta tagliata** (Jacopo): le punte ora ci sono anche sopra acqua dei fiumi, sabbia e
+        binari, e hanno gli stessi numeri in ogni set (valgono anche sui bordi). `porta_mappa.py` elenca
+        quelle rimaste: otto, tutte di alberi che hanno sopra un edificio o una panchina (Monticelli in basso,
+        le siepi del Jonathan, una a Borgo Solestà).
+      - **Ponte fra Porta Maggiore e Centro Storico uniforme** (Jacopo): il pezzo nel Centro era disegnato
+        come un ponte da nord a sud (`"orizzontale": true` sulla voce).
+      - **Da Ascoli non si esce senza aver parlato con la maschera del Ventidio Basso** (Jacopo): a Monticelli,
+        colonna 49, una soglia rimanda indietro («Prima di lasciare Ascoli passa dal Teatro Ventidio Basso»,
+        frase mia) finché la maschera non ha parlato (`FLAG_UNUSED_0x02C`, `VAR_UNUSED_0x409D`). **La corriera
+        per Ripatransone resta libera**: da decidere. Chi ha un salvataggio già oltre Monticelli e torna
+        indietro verrà fermato finché non parla con la maschera.
+      - **Il pescatore di Porta Cartara** guardava il cartello: ora guarda il fiume (sfida solo se gli parli).
+      - Le prove accettano `PICENO_ROM=<file>` per girare su un'altra ROM mentre quella solita è aperta in mGBA.
+      - ROM della compilazione 46154594513 (in `pokemon-piceno-nuova.gba`, quella solita era aperta in mGBA):
+        nove prove su nove (`prova_abilita.py` cade ancora una volta su tre) più **`prova_uscita.py`, nuova**:
+        senza la maschera da Monticelli non si esce, dopo sì. Visto in gioco.
+      - **«Messe nella tasca Berries»** (Jacopo): nei messaggi di quando si riceve uno strumento i nomi delle
+        cinque tasche erano rimasti in inglese. Ora COCCHIE, STRUMENTI, STRUM. BASE, POKé BALL, MT e MN
+        (`traduzione/tasche.txt`). In compilazione (46155892641), non visto in gioco.
+      - **«Tizio è stato trasferito nel box» in inglese** (Jacopo): tradotti i messaggi del deposito
+        (`traduzione/deposito.txt`): Pokémon mandato nel box dopo una cattura o un regalo, box pieno, «vuoi
+        dare un soprannome», «riceve». Il PC da noi è «il deposito dei POKéMON» (la slot del bar). In
+        compilazione (46156710426), non visto in gioco. **Restano di sicuro altri resti d'inglese**: si
+        trovano giocando.
+    - **ROM `2c143f6391` messa al posto di `pokemon-piceno.gba` (mGBA chiuso): dieci prove su dieci**, con
+      tasche e deposito in italiano (non visti a schermo).
+    - [x] **Lampioni del piazzale della stazione di Ascoli simmetrici** (Jacopo): ai due angoli bassi del
+          piazzale, (7,14) e (18,14). In compilazione (46165334453).
+    - **La corriera per Ripatransone resta libera anche prima della maschera** (Jacopo: «può andare»).
+    - [x] **«Un tizio irraggiungibile a Porto d'Ascoli, Oliver non può andare sotto gli ombrelloni»** (Jacopo):
+          era il bagnino Renzo (42,14), chiuso fra ombrelloni e lettini. Ora sotto la tela degli ombrelloni si
+          passa (chiusa solo la fila in basso, col palo e l'ombra), a Porto d'Ascoli e a San Benedetto.
+          `tools/piceno/raggiungibili.py` (nuovo) controlla in ogni zona che personaggi e cartelli abbiano
+          accanto una cella raggiungibile: ora «tutti raggiungibili». Da lanciare dopo ogni ritocco alle piante.
+          In compilazione (46167942110), non visto in gioco.
+    - [x] **«Al limitare del mare ci sono gli alberi, mettimi delle rocce tipo scogliera»** (Jacopo, dallo
+          screenshot di San Benedetto): una fila di scogli di Smeraldo lungo il bordo est di Porto d'Ascoli e
+          San Benedetto, sul tratto di mare del bordo nord di San Benedetto e del bordo sud di Porto d'Ascoli.
+          Il molo è due celle più corto (arriva a x=51), così dalla sua testa non si vede oltre gli scogli. A
+          nord e a sud, dietro gli scogli, gli alberi del bordo si vedono ancora (non si possono togliere: il
+          bordo di una mappa è uno solo per tutti i lati). Gli screenshot di Jacopo stanno in
+          `OneDrive\Pictures\Screenshots 1`.
+    - [x] **Riccio sulla mappa «brutto, allungato e poco definito, gli altri sono più tozzi»** (Jacopo): era il
+          ritaglio rimpicciolito del foglio del 21/11. Rifatto come gli altri su uno sprite di Smeraldo (`man_5`):
+          capelli a punta ossigenati, occhiali da sole, camicia rossa, calzoncini chiari. **Disegno mio.** La
+          figura in lotta resta quella del foglio. **Hanno lo stesso difetto** Bro Security, DJ Piceno, Iban e
+          Teo (anche loro ritagli dei fogli): da decidere se rifarli allo stesso modo. In compilazione (46169326426).
+    - [x] **Saluto di fine demo** (Jacopo): dopo la Medaglia Balneare, una volta, un messaggio in dialetto che
+          fa i complimenti, dice che il gioco vero è in lavorazione e ringrazia. **Scritto da me**: da far
+          rileggere a un ascolano (`mappe/Jonathan_Palestra.inc`). In compilazione (46168672554).
+    - `prova_ciclista.py` era fragile (lo starter cadeva in un colpo): ora nella prova l'avversario ha Attacco
+      1; cinque su cinque. Una compilazione in corso viene annullata dal push successivo.
 
 **Proposte del 21/11 mattina sulle mosse: aspettano il sì di Jacopo, niente è montato**
 

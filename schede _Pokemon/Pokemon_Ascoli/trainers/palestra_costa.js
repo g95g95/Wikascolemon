@@ -31,9 +31,9 @@
       map: 'palestra_costa', x: 14, y: 5, direction: 'down', sight: 0,
       class: 'capopalestra', name: 'Riccio', sprite: 'riccio',
       team: [
-        { species: 'cozzetta', level: 18 },
-        { species: 'lettino', level: 18 },
-        { species: 'ombrellone', level: 20 }
+        { species: 'cozzetta', level: 20 },
+        { species: 'lettino', level: 20 },
+        { species: 'ombrellone', level: 22 }
       ],
       before: [
         'Allo Jonathan la sfida è sempre aperta.',

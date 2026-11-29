@@ -15,12 +15,12 @@
         door: { x: 12, y: 10 },
         script: [{
           if: { flag: 'ventidio_visto' },
-          then: [{ say: 'Il teatro è ancora chiuso per le riprese. Ossidio tornerà.', name: 'Maschera' }],
+          then: [{ say: 'Il teatro è ancora chiuso per le riprese. Ossini tornerà.', name: 'Maschera' }],
           else: [
             {
               say: [
                 'La palestra del Ventidio è chiusa: "riprese", dicono.',
-                'Lu capopalestra Ossidio nen c\'è, è via pe \'ste riprese.',
+                'Lu capopalestra Ossini nen c\'è, è via pe \'ste riprese.',
                 'Se vuò girà, pigghja la Salaria verse lu mare, passènne da Monticelli.',
                 'Torna quanne riapre, capo.'
               ],
@@ -51,7 +51,7 @@
       npc(73, 59, 'Visitatrice', 'Quande bar chiuse pe \'stu gire, èra tutta n\'addra cosa.', 'fermo'),
       npc(17, 42, 'Steven', 'Lu bar è mié, ma ècche te cure la squadra come a lu centre medeche.', 'fermo'),
       npc(22, 6, 'Ambulante', 'Fore de lu teatre nen se fà più lu botteghì, mó vennéme torrongì.', 'fermo'),
-      npc(25, 27, 'Cronista di quartiere', 'Ossidio via pe li riprese? Boh, i\' nen ce sò credute mai.', 'orizzontale'),
+      npc(25, 27, 'Cronista di quartiere', 'Ossini via pe li riprese? Boh, i\' nen ce sò credute mai.', 'orizzontale'),
       npc(61, 43, 'Pellegrino', 'A Sant\'Emidio ce vènghe ogne anne, da quanne èra frechì.', 'verticale')
     ]
   };

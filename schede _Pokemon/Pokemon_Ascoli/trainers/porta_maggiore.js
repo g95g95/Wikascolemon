@@ -4,7 +4,7 @@
       map: 'porta_maggiore', x: 53, y: 23, direction: 'down', sight: 4,
       class: 'ragazzino', name: 'Tobia', sprite: null,
       team: [{ species: 'tifotto', level: 4 }, { species: 'tamburino', level: 5 }],
-      before: ['Ehi tu, fermo lì!', 'A Porta Maggiore ci si allena sul serio, sa!'],
+      before: ['Ehi tu, fermo lì!', 'A Porta Maggiore ci si allena sul serio, sai!'],
       after: ['Uffa, mi hai fregato.'],
       lost: 'Torna quando hai allenato un po\' di più.',
       money: null, gym: null, when: null

@@ -35,7 +35,7 @@
       npc(4, 6, 'Cartello', 'CORRIERA PER RIPATRANSONE — partenza qui, fermata a destra della stazione.', 'fermo'),
       npc(32, 36, 'Vicino di casa', '\'Sti palazze è \'n degrade, ma è la casa nostra.', 'fermo'),
       npc(43, 37, 'Ragazza di quartiere', 'Li bande de la piazza fà sule rumore, e vasta.', 'orizzontale'),
-      npc(18, 15, 'Cliente deluso', 'Lu bar de Bobby è chiuse dapuó la rissa... ma pe fortuna cura ancora.', 'fermo'),
+      npc(18, 15, 'Cliente deluso', 'Lu bar de Bobby è chiude duope la rissa... ma pe fortuna cura ancora.', 'fermo'),
       {
         x: 11, y: 16, name: 'Bobby', sprite: 'bobby', movement: 'fermo', when: { notFlag: 'intro_vista' },
         script: [

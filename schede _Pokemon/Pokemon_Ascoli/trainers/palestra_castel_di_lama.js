@@ -22,9 +22,9 @@
       map: 'palestra_castel_di_lama', x: 11, y: 3, direction: 'down', sight: 0,
       class: 'capopalestra', name: 'Daniel Hills', sprite: 'hills',
       team: [
-        { species: 'zanzi', level: 9 },
-        { species: 'alghetta', level: 10 }, // Mucillax si evolve solo dal 18: qui c'è la sua forma base
-        { species: 'pozza', level: 11 }
+        { species: 'zanzi', level: 11 },
+        { species: 'alghetta', level: 12 }, // Mucillax si evolve solo dal 18: qui c'è la sua forma base
+        { species: 'pozza', level: 13 }
       ],
       before: [
         'Lu Free Spirit è chiuse, mó ècche comanne i\'.',

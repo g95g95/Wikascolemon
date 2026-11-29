@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moodboard: la Lega allo stadio</title>
+<style>
+  :root { --nero:#16181c; --bianco:#f6f4ee; --carta:#ece7da; --riga:#cfc8b6; --rosso:#b3261e; --verde:#2f7d4a;
+          --seppia:#8a6a3c; --ocra:#d9b25a; --grigio:#5d6470; --jacopo:#1f5fa8; --mio:#8a5a00; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--carta); color:var(--nero); font:16px/1.5 Georgia, 'Times New Roman', serif; }
+  header { background:var(--nero); color:var(--bianco); padding:28px 16px 22px;
+           background-image:repeating-linear-gradient(90deg, transparent 0 28px, rgba(255,255,255,.07) 28px 56px); }
+  header h1 { margin:0 auto; max-width:980px; font-size:clamp(26px,5vw,44px); letter-spacing:.02em; line-height:1.1; }
+  header p { margin:8px auto 0; max-width:980px; color:#cfd3da; font-size:15px; }
+  main { max-width:980px; margin:0 auto; padding:20px 16px 60px; }
+  h2 { font-size:22px; margin:34px 0 10px; padding-bottom:4px; border-bottom:3px solid var(--nero); }
+  .legenda { display:flex; flex-wrap:wrap; gap:8px 18px; font:13px/1.4 Verdana, sans-serif; margin:14px 0 0; }
+  .tag { font:11px/1 Verdana, sans-serif; padding:3px 6px; border-radius:3px; color:#fff; white-space:nowrap; vertical-align:middle; }
+  .j { background:var(--jacopo); } .m { background:var(--mio); } .q { background:var(--rosso); }
+  blockquote { margin:12px 0; padding:12px 16px; background:var(--bianco); border-left:6px solid var(--jacopo); font-style:italic; }
+  .griglia { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; }
+  .scheda { background:var(--bianco); border:1px solid var(--riga); border-top:8px solid var(--nero); padding:12px 14px; }
+  .scheda h3 { margin:0 0 2px; font-size:18px; }
+  .scheda .chi { font:12px/1.3 Verdana, sans-serif; color:var(--grigio); margin-bottom:8px; text-transform:uppercase; letter-spacing:.06em; }
+  .scheda ul { margin:6px 0 0; padding-left:18px; font-size:14.5px; }
+  .scheda li { margin:3px 0; }
+  .pianta { background:var(--bianco); border:1px solid var(--riga); padding:10px; }
+  svg { display:block; width:100%; height:auto; }
+  .due { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  .anni70 { background:#e9d9b4; border:1px solid #b89a62; border-top:8px solid var(--seppia); padding:12px 14px; }
+  .tavolozza { display:flex; gap:0; margin:10px 0 4px; border:1px solid #0003; }
+  .tavolozza span { flex:1; height:34px; }
+  .nota { font:13px/1.45 Verdana, sans-serif; color:var(--grigio); }
+  ol.passi { padding-left:22px; } ol.passi li { margin:6px 0; }
+  table { width:100%; border-collapse:collapse; background:var(--bianco); font-size:14.5px; }
+  th, td { text-align:left; padding:7px 9px; border:1px solid var(--riga); vertical-align:top; }
+  th { background:var(--nero); color:var(--bianco); font:12px/1.3 Verdana, sans-serif; letter-spacing:.05em; text-transform:uppercase; }
+  .tabella { overflow-x:auto; }
+  a { color:var(--jacopo); }
+</style>
+</head>
+<body>
+<header>
+  <h1>La Lega allo stadio</h1>
+  <p>Moodboard di trama · Pokémon Piceno · 29 novembre 2026 · documento interno, non va nella wiki pubblica</p>
+</header>
+<main>
+
+<div class="legenda">
+  <span><span class="tag j">JACOPO</span> deciso da Jacopo</span>
+  <span><span class="tag m">PROPOSTA</span> idea mia, da confermare o buttare</span>
+  <span><span class="tag q">DA DECIDERE</span> domanda aperta</span>
+</div>
+
+<h2>L'idea</h2>
+<blockquote>
+  «La Lega è allo stadio per forza: ogni superquattro è sotto un settore diverso: il primo ai distinti (Curti), il
+  secondo in tribuna est (Celani), il terzo in curva sud (Castelli), il quarto in tribuna ovest. Una volta battuti
+  tutti questi si apre l'accesso al campo. Si va al centro e si viene trasportati in una rappresentazione dello
+  stadio negli anni 70, dove si affronta Costantino Rozzi.» <span class="tag j">JACOPO</span>
+</blockquote>
+<p>Il quarto è Fioravanti (confermato il 29/11). <span class="tag j">JACOPO</span>
+Dalla bozza di trama: la Lega è «ormai affare privato di pochi e lontana dalle esigenze dei cittadini», e Oliver
+la sfida per conto di Bobby e dei baristi.</p>
+
+<h2>La pianta</h2>
+<div class="pianta">
+<svg viewBox="0 0 900 520" role="img" aria-label="Pianta dello stadio con i quattro settori e il campo">
+  <rect x="0" y="0" width="900" height="520" fill="#dcd5c2"/>
+  <!-- curva nord -->
+  <path d="M250 60 H650 L610 130 H290 Z" fill="#b9b3a3" stroke="#16181c" stroke-width="3"/>
+  <text x="450" y="92" text-anchor="middle" font-family="Verdana" font-size="15" fill="#16181c">CURVA NORD</text>
+  <text x="450" y="114" text-anchor="middle" font-family="Verdana" font-size="12" fill="#5d6470">non ci si passa</text>
+  <!-- curva sud -->
+  <path d="M290 390 H610 L650 460 H250 Z" fill="#16181c" stroke="#16181c" stroke-width="3"/>
+  <text x="450" y="420" text-anchor="middle" font-family="Verdana" font-size="16" fill="#f6f4ee" font-weight="bold">3 · CURVA SUD</text>
+  <text x="450" y="442" text-anchor="middle" font-family="Verdana" font-size="13" fill="#d9b25a">Castelli</text>
+  <!-- tribuna ovest -->
+  <path d="M170 110 L270 140 V380 L170 410 Z" fill="#f6f4ee" stroke="#16181c" stroke-width="3"/>
+  <text transform="translate(212 260) rotate(-90)" text-anchor="middle" font-family="Verdana" font-size="16" font-weight="bold" fill="#16181c">4 · TRIBUNA OVEST</text>
+  <text transform="translate(236 260) rotate(-90)" text-anchor="middle" font-family="Verdana" font-size="13" fill="#1f5fa8">Fioravanti</text>
+  <!-- tribuna est -->
+  <path d="M630 140 L730 110 V230 L630 230 Z" fill="#cfc8b6" stroke="#16181c" stroke-width="3"/>
+  <text transform="translate(672 180) rotate(90)" text-anchor="middle" font-family="Verdana" font-size="14" font-weight="bold" fill="#16181c">1 · DISTINTI</text>
+  <text transform="translate(650 180) rotate(90)" text-anchor="middle" font-family="Verdana" font-size="13" fill="#1f5fa8">Curti</text>
+  <!-- distinti -->
+  <path d="M630 240 H730 V410 L630 380 Z" fill="#f6f4ee" stroke="#16181c" stroke-width="3"/>
+  <text transform="translate(672 318) rotate(90)" text-anchor="middle" font-family="Verdana" font-size="14" font-weight="bold" fill="#16181c">2 · TRIB. EST</text>
+  <text transform="translate(650 318) rotate(90)" text-anchor="middle" font-family="Verdana" font-size="13" fill="#1f5fa8">Celani</text>
+  <path d="M760 150 C800 220 800 330 760 400" fill="none" stroke="#b3261e" stroke-width="4"/>
+  <path d="M760 400 l-4 -18 l16 8 z" fill="#b3261e"/>
+  <path d="M640 478 C520 505 380 505 262 478" fill="none" stroke="#b3261e" stroke-width="4"/>
+  <path d="M262 478 l18 -4 l-6 16 z" fill="#b3261e"/>
+  <text x="790" y="280" font-family="Verdana" font-size="12" fill="#b3261e" transform="rotate(90 790 280)" text-anchor="middle">giro in senso orario</text>
+  <!-- campo: lato lungo verso le tribune, porte sotto le curve -->
+  <rect x="270" y="130" width="360" height="260" fill="#c9b98a"/>
+  <rect x="350" y="142" width="200" height="236" fill="#2f7d4a" stroke="#f6f4ee" stroke-width="4"/>
+  <line x1="350" y1="260" x2="550" y2="260" stroke="#f6f4ee" stroke-width="3"/>
+  <circle cx="450" cy="260" r="34" fill="none" stroke="#f6f4ee" stroke-width="3"/>
+  <circle cx="450" cy="260" r="7" fill="#d9b25a" stroke="#16181c" stroke-width="2"/>
+  <rect x="400" y="142" width="100" height="36" fill="none" stroke="#f6f4ee" stroke-width="3"/>
+  <rect x="400" y="342" width="100" height="36" fill="none" stroke="#f6f4ee" stroke-width="3"/>
+  <rect x="432" y="134" width="36" height="8" fill="#f6f4ee" stroke="#16181c" stroke-width="1.5"/>
+  <rect x="432" y="378" width="36" height="8" fill="#f6f4ee" stroke="#16181c" stroke-width="1.5"/>
+  <text x="450" y="318" text-anchor="middle" font-family="Verdana" font-size="12" fill="#f6f4ee">centrocampo:</text>
+  <text x="450" y="333" text-anchor="middle" font-family="Verdana" font-size="12" fill="#f6f4ee">anni 70</text>
+  <!-- cancello -->
+  <rect x="272" y="250" width="14" height="24" fill="#b3261e" stroke="#16181c" stroke-width="2"/>
+  <text x="292" y="296" font-family="Verdana" font-size="11" fill="#16181c">cancello:</text>
+  <text x="292" y="310" font-family="Verdana" font-size="11" fill="#16181c">4 su 4</text>
+  <!-- ingresso -->
+  <path d="M450 510 V468" stroke="#b3261e" stroke-width="5" stroke-dasharray="8 6" fill="none"/>
+  <text x="462" y="500" font-family="Verdana" font-size="13" fill="#16181c">ingresso: otto medaglie</text>
+  <text x="20" y="30" font-family="Verdana" font-size="12" fill="#5d6470">Schema, non in scala. Curve dietro le porte, tribune sui lati lunghi; giro in senso orario.</text>
+</svg>
+</div>
+<p><strong>I settori si fanno in giro, in senso orario</strong> <span class="tag j">JACOPO</span>: distinti, tribuna est, curva sud,
+tribuna ovest. Ordine obbligato, quindi i quattro possono crescere di forza uno dopo l'altro.</p>
+<p><strong>Le curve stanno dietro le porte, le tribune sui lati lunghi</strong> <span class="tag j">JACOPO</span>: il campo è per il lungo fra curva nord e curva sud.</p>
+<p class="nota">Perché il giro orario dia quell'ordine ho messo i distinti a nord-est e la tribuna est sotto: è una deduzione
+mia, non so come sono messi nel vero Del Duca. <span class="tag q">DA DECIDERE</span></p>
+
+<h2>I quattro settori</h2>
+<p class="nota">I nomi e i settori sono di Jacopo. Atmosfera, tipo e squadre sono proposte mie, pensate sul settore e
+non sulla persona: del carattere dei quattro non so niente, e quello lo scrive Jacopo.</p>
+<div class="griglia">
+  <div class="scheda">
+    <h3>1 · Distinti</h3><div class="chi">Curti <span class="tag j">JACOPO</span></div>
+    <ul>
+      <li>Il settore di mezzo: cemento, numeri di posto mezzi cancellati, chi viene da una vita e non urla. <span class="tag m">PROPOSTA</span></li>
+      <li><strong>Tipo Erba</strong> <span class="tag j">JACOPO</span>. Sui distinti l'erba che cresce fra i gradoni; nel dex l'Erba forte è tanta. <span class="tag m">PROPOSTA</span></li>
+      <li>Stanza: una gradinata vista da sotto, si sale a zig-zag fra i seggiolini.</li>
+    </ul>
+  </div>
+  <div class="scheda">
+    <h3>2 · Tribuna est</h3><div class="chi">Celani <span class="tag j">JACOPO</span></div>
+    <ul>
+      <li>Il sole in faccia tutto il pomeriggio: cappellini di giornale, radioline, famiglie. <span class="tag m">PROPOSTA</span></li>
+      <li><strong>Tipo Normale e Folletto</strong> <span class="tag j">JACOPO</span>. Ci stanno l'abbonato e le famiglie; Bree è proprio Normale/Folletto. <span class="tag m">PROPOSTA</span></li>
+      <li>Stanza: lunga e luminosa, con le bandiere che fanno ombra a strisce.</li>
+    </ul>
+  </div>
+  <div class="scheda">
+    <h3>3 · Curva sud</h3><div class="chi">Castelli <span class="tag j">JACOPO</span></div>
+    <ul>
+      <li>Fumogeni, tamburi, striscioni, il coro che non smette. La stanza più rumorosa del gioco. <span class="tag m">PROPOSTA</span></li>
+      <li><strong>Tipo Roccia e Terra</strong> <span class="tag j">JACOPO</span>. La curva è cemento: Gradinata per scheda è «uno spicchio di curva che cammina». Capultrà (Buio/Lotta), che è della Curva Sud, resta fuori dalla sua squadra: può passare a Rozzi. <span class="tag m">PROPOSTA</span></li>
+      <li>Stanza: si avanza fra il fumo, la visuale si accorcia.</li>
+    </ul>
+  </div>
+  <div class="scheda">
+    <h3>4 · Tribuna ovest</h3><div class="chi">Fioravanti <span class="tag j">JACOPO</span></div>
+    <ul>
+      <li>La tribuna coperta: poltroncine, autorità, sala stampa. È qui che la Lega è «affare privato di pochi». <span class="tag m">PROPOSTA</span></li>
+      <li><strong>Tipo Fuoco e Lotta</strong> (confermato il 29/11) <span class="tag j">JACOPO</span>. Come Celani e Castelli: il dex ha Ascolana (Lotta/Fuoco) e Lu Pà (Fuoco/Lotta), e l'oliva ascolana come asso dell'ultimo dei quattro è difficile da battere. <span class="tag m">PROPOSTA</span></li>
+      <li>Stanza: moquette, vetrate sul campo, l'ultimo prima del cancello.</li>
+    </ul>
+  </div>
+</div>
+
+<h2>Le squadre</h2>
+<p>I tipi sono di Jacopo (29/11): Curti Erba, Celani Normale e Folletto, Castelli Roccia e Terra, Fioravanti Fuoco oppure Lotta;
+Rozzi ha il Picchio e «in generale una squadra varia». <span class="tag j">JACOPO</span> I Pokémon e i livelli qui sotto sono una prima scelta mia dal dex,
+per avere qualcosa da provare. <span class="tag m">PROPOSTA</span> Ho lasciato fuori gli stadi finali degli starter, Gommapiuma (leggendario) e Venagrox
+(che è di Polesio, cioè del cattivo).</p>
+<div class="tabella">
+<table>
+  <tr><th>Chi</th><th>Tipo</th><th>Squadra (per i quattro l'ultimo è l'asso)</th><th>Livelli</th></tr>
+  <tr><td>1 · Curti<br>distinti</td><td>Erba</td><td>Segaccio (Erba/Acciaio), Anisetta (Erba/Spettro), Cerqua (Erba/Terra), Superiore (Erba/Buio), <strong>Umito</strong> (Roccia/Erba)</td><td>46-48</td></tr>
+  <tr><td>2 · Celani<br>tribuna est</td><td>Normale e Folletto</td><td>Bree (Normale/Folletto), Banconio (Normale), Bovfint (Normale/Lotta), Chioccidoro (Folletto/Acciaio), <strong>Felignoto</strong> (Buio/Folletto)</td><td>48-50</td></tr>
+  <tr><td>3 · Castelli<br>curva sud</td><td>Roccia e Terra</td><td>Travertorre (Roccia), Pontecurvo (Terra/Acciaio), Accumoli (Terra), Arquata (Roccia), <strong>Gradinata</strong> (Roccia/Lotta)</td><td>50-52</td></tr>
+  <tr><td>4 · Fioravanti<br>tribuna ovest</td><td>Fuoco e Lotta</td><td>Lu Pà (Fuoco/Lotta), Carpentrap (Acciaio/Lotta), Amatrice (Fuoco), Canala (Lotta/Psico), <strong>Ascolana</strong> (Lotta/Fuoco)</td><td>52-54</td></tr>
+  <tr><td>Rozzi<br>il campo, anni 70</td><td>varia</td><td><strong>Picchio</strong> (Volante/Lotta) per primo <span class="tag j">JACOPO</span>, poi Sandrago (Drago/Roccia), Spettornado (Spettro/Fuoco), Salvatorre (Terra/Acqua), Dehor (Acqua/Folletto), e per ultimo Capultrà (Buio/Lotta) <span class="tag m">PROPOSTA</span></td><td>55-58</td></tr>
+</table>
+</div>
+<p class="nota">Tre cose da guardare. Felignoto e Arquata nelle schede hanno un luogo e una storia loro (le testimonianze, la
+montagna): se servono alla trama altrove, si cambiano. Con Castelli e poi Fioravanti di Fuoco, un solo Pokémon d'Acqua
+passerebbe su due settori di fila: è un motivo in più per dare a Fioravanti anche la Lotta. I livelli seguono la Lega di
+Smeraldo (46-58) e spostano in su la scala della bibbia, che metteva l'ottava palestra al 44.</p>
+
+<h2>Il campo e gli anni 70</h2>
+<div class="due">
+  <div>
+    <ol class="passi">
+      <li>Battuti i quattro, il cancello del campo si apre (nel disegno sotto la tribuna ovest, dove finisce il giro: posto mio). <span class="tag j">JACOPO</span></li>
+      <li>Oliver entra nel campo vuoto di oggi: seggiolini di plastica, tabellone luminoso spento, silenzio. <span class="tag m">PROPOSTA</span></li>
+      <li>Al cerchio di centrocampo lo schermo sbianca e lo stadio torna quello degli anni 70. <span class="tag j">JACOPO</span></li>
+      <li>Stessa mappa, altra tavolozza e altri dettagli: gradoni pieni di gente in piedi, tabellone a mano, cartelloni
+        dipinti, il campo più spelacchiato. <span class="tag m">PROPOSTA</span></li>
+      <li>Al centro aspetta Costantino Rozzi, il campione. <span class="tag j">JACOPO</span></li>
+    </ol>
+  </div>
+  <div class="anni70">
+    <strong>Come si riconosce che è un altro tempo</strong> <span class="tag m">PROPOSTA</span>
+    <div class="tavolozza">
+      <span style="background:#3b2f22"></span><span style="background:#8a6a3c"></span><span style="background:#d9b25a"></span>
+      <span style="background:#e9d9b4"></span><span style="background:#6f8a4a"></span><span style="background:#b3261e"></span>
+    </div>
+    <ul style="margin:6px 0 0; padding-left:18px; font-size:14.5px">
+      <li>Colori da pellicola: verdi spenti, ocra, marroni; un solo rosso acceso.</li>
+      <li>Musica diversa da tutto il resto del gioco, e il brusio della folla sotto.</li>
+      <li>Il rosso è il suo: i calzini rossi portafortuna (ricordo mio, da verificare con Jacopo).</li>
+      <li>Parla in dialetto, senza cattiveria: è l'unico della Lega che la gente rimpiange.</li>
+    </ul>
+  </div>
+</div>
+<p><strong>Il Picchio.</strong> Nel dex è il #148, «Pokémon Vessillo», leggendario in coppia con Gommapiuma; nella lista di Jacopo
+del 16 agosto è «il picchio» fra i leggendari. È anche il simbolo della squadra. Lo stadio è il posto dove ha più
+senso che compaia. <strong>Deciso il 29/11: Rozzi apre col Picchio</strong>, è il primo che manda in campo. <span class="tag j">JACOPO</span> Ed è il premio: battuto, Rozzi lo affida a Oliver (confermato il 29/11). <span class="tag j">JACOPO</span></p>
+<p class="nota">Se è il premio, il leggendario non si cattura: si riceve, una volta sola, alla fine. Nel motore è un regalo dopo la lotta, come lo starter da Bobby: il gioco comincia con Bobby che dà un Pokémon e finisce con Rozzi che ne dà un altro. Chiude Rozzi l'ultimo della squadra: ho messo Capultrà, il capo ultras, che resta in campo quando il Picchio è già andato. <span class="tag m">PROPOSTA</span></p>
+
+<h2>Cosa c'è già nel dex per lo stadio</h2>
+<div class="tabella">
+<table>
+  <tr><th>Linea</th><th>Tipi</th><th>Cosa dice la scheda</th></tr>
+  <tr><td>Tifotto → Sciarpone → Capultrà</td><td>Normale → Normale → Buio/Lotta</td><td>«La linea del tifo bianconero»: il tifoso da bar, l'abbonato, il capo ultras della Curva Sud. Tifotto si trova già a Porta Maggiore.</td></tr>
+  <tr><td>Gradino → Seggiola → Gradinata</td><td>Roccia → Roccia/Acciaio → Roccia/Lotta</td><td>«Dello stadio di Ascoli». Seggiola diventa Gradinata «salendo di livello allo stadio, di domenica»: è una delle evoluzioni che aspettano il luogo.</td></tr>
+  <tr><td>Traffichiex → Forox</td><td>da leggere</td><td>La filiera degli uffici: stadio, Palazzo di Vetro, Prefettura.</td></tr>
+  <tr><td>Picchio (#148)</td><td>da leggere</td><td>Leggendario, il più veloce del Piceno, «indica la strada».</td></tr>
+</table>
+</div>
+
+<h2>Come si farebbe nel gioco</h2>
+<ul>
+  <li><strong>È diversa dalla Lega di Smeraldo</strong>, che è un corridoio: quattro stanze in fila e non si torna indietro. Qui c'è
+    un piazzale con quattro ingressi e un cancello che conta le vittorie. Nel motore sono quattro indicatori e una porta: si fa.</li>
+  <li><strong>Mappe</strong>: il piazzale, quattro interni, il campo di oggi, il campo degli anni 70. Il campo si disegna una volta e si
+    ricolora; le tessere dello stadio servono un set loro.</li>
+  <li><strong>Lo stadio sta ad Ascoli</strong>, dove il gioco comincia: si può far vedere da subito, chiuso, con qualcuno al cancello che
+    dice che si entra con otto medaglie. È una promessa fatta al minuto dieci e mantenuta alla fine. <span class="tag m">PROPOSTA</span></li>
+  <li><strong>Seggiola → Gradinata</strong> si sblocca da sola appena la mappa esiste (oggi è fra le quindici evoluzioni ferme).</li>
+</ul>
+
+<h2>Provarla da sola</h2>
+<p><span class="tag j">JACOPO</span> «La facciamo e la testiamo come fosse a sé, un po' come la battaglia di Iban e Teo da sola.»</p>
+<ul>
+  <li><strong>Come</strong>: lo stadio è un gruppo di mappe che nel gioco normale non si raggiunge ancora. Uno strumento come
+    <code>partita_iban_teo.py</code> prepara una ROM con il suo salvataggio: Oliver sul piazzale, squadra già fatta al livello
+    giusto, zaino pieno. Si apre e si gioca solo la Lega. <span class="tag m">PROPOSTA</span></li>
+  <li><strong>In che ordine la costruirei</strong> <span class="tag m">PROPOSTA</span>:
+    <ol>
+      <li>le mappe e il giro (piazzale, quattro settori, cancello, campo, anni 70) con squadre provvisorie, e una prova
+        automatica che fa tutto il percorso;</li>
+      <li>le squadre vere dei cinque e la squadra di prova di Oliver;</li>
+      <li>le battute, le figure in lotta, la musica.</li>
+    </ol></li>
+  <li><strong>Cosa si scopre facendola per prima</strong>: il livello a cui finisce il gioco (e quindi la scala di tutte le palestre),
+    e quanto mancano gli stadi finali. Oggi 39 Pokémon su 149 hanno lo sprite e sono quasi tutti dei primi percorsi: nella Lega
+    si vedrebbero soprattutto evoluzioni finali ancora senza disegno, e 62 abilità sono senza effetto. È il punto dove il gioco
+    è più scoperto, ed è utile saperlo presto. <span class="tag m">PROPOSTA</span></li>
+  <li><strong>Cosa serve da Jacopo per cominciare il passo 1</strong>: niente. Per il passo 2: il tipo (o i Pokémon) di ciascuno dei
+    cinque e a che livello finisce il gioco.</li>
+</ul>
+
+<h2>Domande per Jacopo</h2>
+<div class="tabella">
+<table>
+  <tr><th>#</th><th>Domanda</th><th>Perché serve</th></tr>
+  <tr><td>1</td><td><s>L'ordine è obbligato o libero?</s> Deciso il 29/11: giro in senso orario. <span class="tag j">JACOPO</span></td><td>Ogni settore apre il successivo; la forza cresce.</td></tr>
+  <tr><td>2</td><td>Fra un settore e l'altro ci si cura? C'è un bar dello stadio?</td><td>Nella Lega di Smeraldo non si esce; qui il piazzale invita a uscire.</td></tr>
+  <tr><td>3</td><td><s>Che tipo usa ciascuno</s> (deciso il 29/11, vedi «Le squadre»; Fioravanti: Fuoco e Lotta). <s>Nomi veri o di gioco?</s> Per ora questi, «nel caso poi li cambiamo». <span class="tag j">JACOPO</span></td><td>Il brief dice nomi di fantasia nella versione che gira; per Rozzi magari no.</td></tr>
+  <tr><td>4</td><td><s>La Curva Nord?</s> Deciso il 29/11: non ci si passa. <span class="tag j">JACOPO</span></td><td>Il giro la salta: dai distinti si parte, alla tribuna ovest si finisce.</td></tr>
+  <tr><td>5</td><td>Rozzi è un avversario o una prova? Cosa vuole da Oliver, e cosa succede quando perde?</td><td>È il finale del gioco: decide il tono (Bobby riapre il bar? «prendere il potere politico»?).</td></tr>
+  <tr><td>6</td><td><s>Il Picchio: asso, premio o apparizione?</s> Rozzi apre col Picchio e lo dà in premio (29/11). <span class="tag j">JACOPO</span></td><td>Decide se il leggendario si può catturare e quando.</td></tr>
+  <tr><td>7</td><td>Renato e Polesio vengono prima dello stadio o si intrecciano (lui in tribuna)?</td><td>L'ottava palestra è a Polesio: il cattivo si chiude lì o qui.</td></tr>
+  <tr><td>8</td><td><s>La prima moodboard o la prima cosa da costruire?</s> Deciso il 29/11: si costruisce e si prova a sé. <span class="tag j">JACOPO</span></td><td>Vedi «Provarla da sola» qui sopra. Dove sta lo stadio dentro Ascoli si decide dopo.</td></tr>
+</table>
+</div>
+
+</main>
+</body>
+</html>
