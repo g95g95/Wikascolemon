@@ -1,57 +1,61 @@
-# ▶ A CHE PUNTO SIAMO (29/11/2026, notte)
+# ▶ A CHE PUNTO SIAMO (30/11/2026)
 
-ROM: `pokemon-piceno.gba` del commit `88220cfd50` di `pokemon-piceno` (compilazione 46314082040): **dodici prove su
+ROM: `pokemon-piceno.gba` del commit `f42f177c02` di `pokemon-piceno` (compilazione 46415359451): **dodici prove su
 dodici** (la dodicesima è `prova_lega.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop): nel gioco normale non è cambiato niente, lo
 stadio non si raggiunge.
 
-## ▶ LA LEGA ALLO STADIO: PASSI 1 E 2 FATTI, SI RIPARTE DAL PASSO 3
+## ▶ LA LEGA ALLO STADIO: RIFATTA DENTRO LO STADIO, IN ATTESA CHE JACOPO LA RIGIOCHI
 
-Decisioni e proposte in `Trama/moodboard_lega_stadio.html` e `Trama/bibbia.md`. Passi: 1) mappe e giro con una prova
-automatica; 2) squadre vere e squadra di prova di Oliver; 3) battute, figure, musica.
+Decisioni e proposte in `Trama/moodboard_lega_stadio.html` e `Trama/bibbia.md` (**la pianta della moodboard, coi
+settori attorno al campo, è superata** da quanto segue). Passi: 1) mappe e giro con una prova automatica; 2) squadre
+vere e squadra di prova di Oliver; 3) battute, figure, musica.
 
 **Per giocarla:** aprire `pokemon-piceno/prova-lega.gba` con mGBA (salvataggio `prova-lega.sav` accanto). Oliver è
-all'ingresso dello stadio con sei Pokémon al 52. Si rifà con `python tools/piceno/partita_lega.py` a ogni ROM nuova.
+sul piazzale dello stadio con sei Pokémon al 52. Si rifà con `python tools/piceno/partita_lega.py` a ogni ROM nuova.
 
-**Passo 1 (commit `5053602435`)**
-- [x] **Sei mappe nuove, non collegate al resto:** `Stadio` (all'aperto: il campo con le righe e la ringhiera in
-  mezzo, il viale attorno, i cinque settori con la targa), i quattro interni (`Stadio_Distinti`, `_TribunaEst`,
-  `_CurvaSud`, `_TribunaOvest`) e `StadioAnni70`.
-- [x] **Il giro:** ai Distinti si entra subito; davanti a Tribuna Est, Curva Sud e Tribuna Ovest e nel cancello del
-  campo (a ovest, sulla riga di metà campo) c'è uno steward che sparisce quando il settore prima è battuto. In Curva
-  Nord non si passa (steward fisso, porta chiusa). Sul dischetto di centrocampo lo schermo sbianca e si è negli
-  anni 70: Rozzi apre col Picchio, battuto lo dà (livello 55) e si torna allo stadio di oggi, col dischetto spento.
-- [x] **`prova_lega.py`:** fa tutto il percorso, compreso che ogni passo resti chiuso finché non tocca a lui.
+**Jacopo, 29/11 notte, dopo averla giocata: «È molto carina! [...] il percorso della lega è interno allo stadio, sotto
+i distinti, poi la tribuna etc... quindi è in degli edifici interni. [...] Poi alla fine si entra nello stadio, ci si
+teletrasporta e appaiono le persone sugli spalti. Ridisegnerei lo stadio in questo modo».** Fatto il 29-30/11:
+- [x] **Sette mappe, non collegate al resto.** `Stadio`: il piazzale con lo stadio visto da fuori (lo stesso edificio
+  di Borgo Chiaro) e il cancello. Quattro sottotribuna in fila: `Stadio_Distinti` (cemento, biglietteria, tornelli),
+  `Stadio_TribunaEst` (il chiosco delle bibite), `Stadio_CurvaSud` (pilastri, striscioni bianconeri, casse),
+  `Stadio_TribunaOvest` (moquette rossa, divani, poltroncine: dal 2016 lì ci sono hospitality, sala stampa e il tunnel
+  verso il campo, cercato in rete). `StadioCampo`: il campo visto da dentro, fra le gradinate vuote. `StadioAnni70`:
+  lo stesso campo con la gente sugli spalti.
+- [x] **Il giro.** Dal cancello si entra sotto i Distinti. In ogni stanza si entra dal basso e si esce dalla porta
+  nella parete di fondo, dove sta uno steward finché il superquattro non è battuto (poi sparisce con una dissolvenza).
+  Si può tornare indietro di stanza in stanza fino al piazzale. Dalla Tribuna Ovest si sbuca sul campo dal tunnel, a
+  ovest sulla riga di metà campo. Sul dischetto lo schermo sbianca e si è negli anni 70: Rozzi apre col Picchio,
+  battuto lo dà (livello 55) e si torna al campo di oggi, col dischetto spento.
+- [x] Il campo è stretto (9 celle per 15): la prima versione era larga quanto lo schermo e dal dischetto la gente non
+  si vedeva; dal tunnel si vedevano gli alberi oltre gli spalti. Corretti tutti e due, visti a schermo.
+- Viste a schermo: i quattro sottotribuna, l'uscita dal tunnel, il campo di oggi e quello degli anni 70 dal
+  dischetto, il piazzale. **Non viste:** le lotte con le squadre vere (le conduce la prova, truccate).
 
-**Passo 2 (commit `88220cfd50`; Jacopo, 29/11: «sì alla proposta della moodboard e ai livelli»)**
-- [x] **Le squadre della moodboard:** Curti Segaccio 46, Anisetta 46, Cerqua 47, Superiore 47, Umito 48; Celani Bree
-  48, Banconio 48, Bovfint 49, Chioccidoro 49, Felignoto 50; Castelli Travertorre 50, Pontecurvo 50, Accumoli 51,
-  Arquata 51, Gradinata 52; Fioravanti Lu Pà 52, Carpentrap 52, Amatrice 53, Canala 53, Ascolana 54; Rozzi Picchio 55,
-  Sandrago 56, Spettornado 56, Salvatorre 57, Dehor 57, Capultrà 58. **Come i livelli si dividono dentro ogni squadra
-  è mio.** Usano le mosse che imparano di livello, senza strumenti.
-- [x] **`partita_lega.py` e la squadra di prova di Oliver (mia):** Vescovasil, Scoglierax, Maranzino, Bracignale,
-  Sibillupo, Gionata, tutti al 52, con le ultime quattro mosse di livello. Zaino quello di inizio partita.
-- La prova ora usa Scontro: con Braciere si fermava su Amatrice (Fuocardore).
-- Viste a schermo: l'ingresso, il campo col dischetto, la stanza dei Distinti, «CAMPIONE ROZZI ti sfida!». **Non
-  viste:** le lotte con le squadre vere (le conduce la prova, truccate), la squadra di Oliver nel menu, gli sprite
-  dei Pokémon della Lega: quasi nessuno ha ancora lo sprite vero. Nessuno l'ha ancora giocata davvero: se il 52 basta
-  o no lo dice la partita di Jacopo.
+**Squadre (Jacopo, 29/11: «sì alla proposta della moodboard e ai livelli»)**
+- Curti Segaccio 46, Anisetta 46, Cerqua 47, Superiore 47, Umito 48; Celani Bree 48, Banconio 48, Bovfint 49,
+  Chioccidoro 49, Felignoto 50; Castelli Travertorre 50, Pontecurvo 50, Accumoli 51, Arquata 51, Gradinata 52;
+  Fioravanti Lu Pà 52, Carpentrap 52, Amatrice 53, Canala 53, Ascolana 54; Rozzi Picchio 55, Sandrago 56,
+  Spettornado 56, Salvatorre 57, Dehor 57, Capultrà 58. **Come i livelli si dividono dentro ogni squadra è mio.**
+- Squadra di prova di Oliver (mia; a Jacopo «per la prova vanno bene»): Vescovasil, Scoglierax, Maranzino,
+  Bracignale, Sibillupo, Gionata, tutti al 52, con le ultime quattro mosse di livello.
 
 **Ancora provvisorio e mio, da guardare**
 - Figure e sprite presi da Hoenn (Rozzi è il Gentiluomo, gli altri Fosco, Norman, Drake, Rodolfo); steward = il vigile.
-- Le battute di tutti (Rozzi e il barista in dialetto), la pianta dello stadio, i disegni di settori, campo e
-  ringhiera, le quattro stanze (una sola a zig-zag fra le transenne, specchiata e con pavimenti diversi), le musiche.
-- **Un barista all'ingresso che cura e fissa la ripartenza:** messo per poterla provare. Se fra un settore e
-  l'altro ci si cura è la domanda 2 della moodboard, ancora di Jacopo.
+- Le battute di tutti (Rozzi, il barista e il tifoso del piazzale in dialetto), i disegni (gradinate, pubblico,
+  tunnel, pilastri, tornelli, striscioni, porte di fondo), la disposizione delle quattro stanze, le musiche.
+- **Il barista sul piazzale che cura e fissa la ripartenza:** messo per poterla provare. Se fra un settore e
+  l'altro ci si cura è la domanda 2 della moodboard, ancora di Jacopo (ora per curarsi bisogna tornare fuori).
 - Dopo Rozzi non succede altro (niente albo d'oro né titoli): domanda 5 della moodboard.
-- Gli anni 70 hanno gli stessi colori di oggi: la tavolozza da pellicola e la gente sui gradoni sono da fare.
-- Il settore a est e a ovest ha la porta verso sud come gli altri (nel motore le porte si prendono da sotto).
+- Gli anni 70 hanno gli stessi colori di oggi: la tavolozza da pellicola è da fare. La gente compare col cambio di
+  mappa, non c'è un'animazione.
+- Oggi le gradinate sono vuote e basta: tabellone, porte del campo, panchine non ci sono.
 
-**Passo 3, da qui**
-1. Quello che esce dalla partita di Jacopo (difficoltà, livello della squadra di prova, cosa non torna).
+**Da qui**
+1. Quello che dice Jacopo rigiocandola (aspetto dei sottotribuna, campo, difficoltà).
 2. Battute vere dei cinque (il carattere dei quattro lo scrive Jacopo), figure in lotta e sprite sulla mappa, musica.
-3. L'aspetto: interni coi gradoni e i seggiolini, gli anni 70 ricolorati e con la gente, il campo di oggi vuoto.
-4. Restano aperte le domande 2, 5 e 7 della moodboard e dove sta lo stadio dentro Ascoli (a Borgo Chiaro c'è già
+3. Restano aperte le domande 2, 5 e 7 della moodboard e dove sta lo stadio dentro Ascoli (a Borgo Chiaro c'è già
    l'edificio, chiuso). I pareri degli amici sulla demo, quando arrivano, hanno la precedenza.
 
 ## ▶ GIRO DEL 29/11 (chiesto da Jacopo: «un altro giro, il più approfondito possibile, poi un bel rilascio»)
