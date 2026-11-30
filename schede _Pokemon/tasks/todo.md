@@ -1,37 +1,48 @@
-# ▶ A CHE PUNTO SIAMO (30/11/2026)
+# ▶ A CHE PUNTO SIAMO (30/11/2026, sera)
 
-ROM: `pokemon-piceno.gba` del commit `f42f177c02` di `pokemon-piceno` (compilazione 46415359451): **dodici prove su
+ROM: `pokemon-piceno.gba` del commit `fb32881e34` di `pokemon-piceno` (compilazione 46449897724): **dodici prove su
 dodici** (la dodicesima è `prova_lega.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop): nel gioco normale non è cambiato niente, lo
 stadio non si raggiunge.
 
-## ▶ LA LEGA ALLO STADIO: RIFATTA DENTRO LO STADIO, IN ATTESA CHE JACOPO LA RIGIOCHI
+## ▶ LA LEGA ALLO STADIO: I CINQUE HANNO FACCIA, TITOLO E BATTUTE; IN ATTESA CHE JACOPO LA RIGIOCHI
 
 Decisioni e proposte in `Trama/moodboard_lega_stadio.html` e `Trama/bibbia.md` (**la pianta della moodboard, coi
-settori attorno al campo, è superata** da quanto segue). Passi: 1) mappe e giro con una prova automatica; 2) squadre
-vere e squadra di prova di Oliver; 3) battute, figure, musica.
+settori attorno al campo, è superata**: il percorso è dentro lo stadio).
 
 **Per giocarla:** aprire `pokemon-piceno/prova-lega.gba` con mGBA (salvataggio `prova-lega.sav` accanto). Oliver è
 sul piazzale dello stadio con sei Pokémon al 52. Si rifà con `python tools/piceno/partita_lega.py` a ogni ROM nuova.
 
-**Jacopo, 29/11 notte, dopo averla giocata: «È molto carina! [...] il percorso della lega è interno allo stadio, sotto
-i distinti, poi la tribuna etc... quindi è in degli edifici interni. [...] Poi alla fine si entra nello stadio, ci si
-teletrasporta e appaiono le persone sugli spalti. Ridisegnerei lo stadio in questo modo».** Fatto il 29-30/11:
-- [x] **Sette mappe, non collegate al resto.** `Stadio`: il piazzale con lo stadio visto da fuori (lo stesso edificio
-  di Borgo Chiaro) e il cancello. Quattro sottotribuna in fila: `Stadio_Distinti` (cemento, biglietteria, tornelli),
-  `Stadio_TribunaEst` (il chiosco delle bibite), `Stadio_CurvaSud` (pilastri, striscioni bianconeri, casse),
-  `Stadio_TribunaOvest` (moquette rossa, divani, poltroncine: dal 2016 lì ci sono hospitality, sala stampa e il tunnel
-  verso il campo, cercato in rete). `StadioCampo`: il campo visto da dentro, fra le gradinate vuote. `StadioAnni70`:
-  lo stesso campo con la gente sugli spalti.
-- [x] **Il giro.** Dal cancello si entra sotto i Distinti. In ogni stanza si entra dal basso e si esce dalla porta
-  nella parete di fondo, dove sta uno steward finché il superquattro non è battuto (poi sparisce con una dissolvenza).
-  Si può tornare indietro di stanza in stanza fino al piazzale. Dalla Tribuna Ovest si sbuca sul campo dal tunnel, a
-  ovest sulla riga di metà campo. Sul dischetto lo schermo sbianca e si è negli anni 70: Rozzi apre col Picchio,
-  battuto lo dà (livello 55) e si torna al campo di oggi, col dischetto spento.
-- [x] Il campo è stretto (9 celle per 15): la prima versione era larga quanto lo schermo e dal dischetto la gente non
-  si vedeva; dal tunnel si vedevano gli alberi oltre gli spalti. Corretti tutti e due, visti a schermo.
-- Viste a schermo: i quattro sottotribuna, l'uscita dal tunnel, il campo di oggi e quello degli anni 70 dal
-  dischetto, il piazzale. **Non viste:** le lotte con le squadre vere (le conduce la prova, truccate).
+**Com'è fatta (29-30/11).** Sette mappe non collegate al resto: `Stadio` (piazzale, cancello, barista che cura),
+quattro sottotribuna in fila (`Stadio_Distinti`, `Stadio_TribunaEst`, `Stadio_CurvaSud`, `Stadio_TribunaOvest`: in
+ognuna uno steward chiude la porta di fondo finché il capo della stanza non è battuto; si può tornare indietro),
+`StadioCampo` (dal tunnel, gradinate vuote) e `StadioAnni70` (dal dischetto: gente sugli spalti, Rozzi a
+centrocampo, che apre col Picchio e battuto lo dà al livello 55).
+
+**Jacopo, 30/11 («molto bene, bello»; poi «fai 1 e 4», cioè campo e anni 70, e battute, figure, musica dei cinque).**
+- [x] **Titoli (Jacopo):** Fioravanti SINDACO con la fascia tricolore, Celani SINDACO senza fascia, Castelli
+  SENATORE, Curti DEPUTATO, Rozzi PRESIDENTE. In lotta: «DEPUTATO CURTI ti sfida!».
+- [x] **Celani in bicicletta e Curti in monopattino (Jacopo)**, sulla mappa e in lotta.
+- [x] **Figure in lotta e sprite sulla mappa dei cinque**, dalle cinque foto che Jacopo ha scaricato (in Downloads:
+  `Rozzicalz_rossi.jpg`, `Sindaco-Marco-Fioravanti.jpg`, `castelli.jpg`, `curti.jpeg`, `P1040868.jpeg` che ho preso
+  per Celani). **Mio:** non sono ritratti ma figure di Smeraldo ricolorate, dalle foto ho preso capelli e vestiti.
+  Rozzi è il professor Oak con l'impermeabile chiaro e i calzini rossi; Fioravanti è Steven con la fascia; Castelli
+  è Giovanni rasato con occhiali e cravatta; Celani è il triatleta in bici coi capelli grigi al posto del casco;
+  Curti è Norman in camicia nera col monopattino disegnato da me.
+- [x] **Battute dei cinque: mie**, da far leggere a Jacopo (il carattere dei quattro doveva scriverlo lui). Giocano
+  sul mezzo, sul titolo e sul tipo: Curti «una sconfitta onorevole», Celani «ho fatto il sindaco pedalando»,
+  Castelli «quello che cade lo rimetto in piedi», Fioravanti «un'oliva che sfida il sindaco? Qui le olive le
+  friggiamo!». Rozzi in dialetto: «li cazzette rusce porta bbuone» è una forma derivata, da far leggere a un parlante.
+- [x] **Campo:** due porte, quattro panchine ai piedi della gradinata ovest, tabellone in cima a quella nord
+  (oggi luminoso e spento, negli anni 70 dipinto a mano: bianconeri 2, ospiti 0).
+- [x] **Anni 70:** colori da pellicola (campo e spalti meno saturi, virati all'ocra; Oliver e Rozzi restano coi
+  loro colori, così i calzini rossi sono l'unico rosso acceso). All'arrivo parte l'applauso e «Tutto lo stadio
+  grida: PRE-SI-DEN-TE!». Si arriva una cella sotto il dischetto; tornare sul dischetto riporta a oggi.
+- [x] **Musica:** restano brani di Hoenn scelti da me (stanze: Via Vittoria; campo: Iridopoli; anni 70: Sala
+  d'Onore; in lotta i quattro hanno il brano dei Superquattro e Rozzi quello del Campione). Musica nostra non c'è.
+- Viste a schermo: le cinque sfide coi titoli e le figure, i quattro nelle loro stanze, Rozzi sul campo degli anni
+  70, il campo di oggi. Porte e tabellone visti solo nel disegno della mappa (dal dischetto non entrano nello
+  schermo). **Non viste:** le lotte con le squadre vere (le conduce la prova, truccate).
 
 **Squadre (Jacopo, 29/11: «sì alla proposta della moodboard e ai livelli»)**
 - Curti Segaccio 46, Anisetta 46, Cerqua 47, Superiore 47, Umito 48; Celani Bree 48, Banconio 48, Bovfint 49,
@@ -42,20 +53,16 @@ teletrasporta e appaiono le persone sugli spalti. Ridisegnerei lo stadio in ques
   Bracignale, Sibillupo, Gionata, tutti al 52, con le ultime quattro mosse di livello.
 
 **Ancora provvisorio e mio, da guardare**
-- Figure e sprite presi da Hoenn (Rozzi è il Gentiluomo, gli altri Fosco, Norman, Drake, Rodolfo); steward = il vigile.
-- Le battute di tutti (Rozzi, il barista e il tifoso del piazzale in dialetto), i disegni (gradinate, pubblico,
-  tunnel, pilastri, tornelli, striscioni, porte di fondo), la disposizione delle quattro stanze, le musiche.
+- Steward = il vigile; barista e tifoso del piazzale con battute mie in dialetto; disegni e disposizione delle
+  quattro stanze.
 - **Il barista sul piazzale che cura e fissa la ripartenza:** messo per poterla provare. Se fra un settore e
   l'altro ci si cura è la domanda 2 della moodboard, ancora di Jacopo (ora per curarsi bisogna tornare fuori).
 - Dopo Rozzi non succede altro (niente albo d'oro né titoli): domanda 5 della moodboard.
-- Gli anni 70 hanno gli stessi colori di oggi: la tavolozza da pellicola è da fare. La gente compare col cambio di
-  mappa, non c'è un'animazione.
-- Oggi le gradinate sono vuote e basta: tabellone, porte del campo, panchine non ci sono.
+- Se servono ritratti più somiglianti: fogli di Jacopo da ChatGPT immagini, come per Hills e Riccio.
 
 **Da qui**
-1. Quello che dice Jacopo rigiocandola (aspetto dei sottotribuna, campo, difficoltà).
-2. Battute vere dei cinque (il carattere dei quattro lo scrive Jacopo), figure in lotta e sprite sulla mappa, musica.
-3. Restano aperte le domande 2, 5 e 7 della moodboard e dove sta lo stadio dentro Ascoli (a Borgo Chiaro c'è già
+1. Quello che dice Jacopo rigiocandola (facce, battute, campo, difficoltà).
+2. Domande 2 (cura), 5 (dopo Rozzi) e 7 della moodboard; dove sta lo stadio dentro Ascoli (a Borgo Chiaro c'è già
    l'edificio, chiuso). I pareri degli amici sulla demo, quando arrivano, hanno la precedenza.
 
 ## ▶ GIRO DEL 29/11 (chiesto da Jacopo: «un altro giro, il più approfondito possibile, poi un bel rilascio»)
