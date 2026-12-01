@@ -48,8 +48,7 @@ centrocampo, che apre col Picchio e battuto lo dà al livello 55).
 - [x] **«Lo stadio va cambiato come inclinazione, le curve sono a nord e a sud»; «solo nella Lega e a Borgo
   Chiaro, ma lascia tutto staccato».** Lo stadio visto da fuori (piazzale della Lega e Borgo Chiaro) ora è 11×11
   celle col campo in verticale; dentro, il campo era già in verticale. Lo stadio resta non collegato al gioco.
-  **Da dire a Jacopo:** il cancello sta sul lato sud, quindi a rigore si entra dalla Curva Sud, ma la prima
-  stanza è «Distinti» (l'ordine delle stanze è suo, non l'ho toccato).
+  Il cancello sta sul lato sud ma la prima stanza resta «Distinti»: **Jacopo, 1/12: «l'ingresso è ai distinti»**.
 - [x] **«Fai cura tra i settori».** Battuto ognuno dei quattro la squadra viene curata da sola. **Mio:** chi cura
   e la battuta («Il massaggiatore passa la spugna: la squadra è di nuovo in forze!»). Il barista sul piazzale resta.
 - [x] **«Mi fai i prompt»** per i ritratti dei cinque: in `tasks/prompt_grafica.md`, punti 8 (figure in lotta) e
