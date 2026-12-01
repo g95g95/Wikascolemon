@@ -1,6 +1,6 @@
-# ▶ A CHE PUNTO SIAMO (30/11/2026, sera)
+# ▶ A CHE PUNTO SIAMO (1/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `fb32881e34` di `pokemon-piceno` (compilazione 46449897724): **dodici prove su
+ROM: `pokemon-piceno.gba` del commit `d15712d883` di `pokemon-piceno` (compilazione 46637273285): **dodici prove su
 dodici** (la dodicesima è `prova_lega.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop): nel gioco normale non è cambiato niente, lo
 stadio non si raggiunge.
@@ -44,6 +44,18 @@ centrocampo, che apre col Picchio e battuto lo dà al livello 55).
   70, il campo di oggi. Porte e tabellone visti solo nel disegno della mappa (dal dischetto non entrano nello
   schermo). **Non viste:** le lotte con le squadre vere (le conduce la prova, truccate).
 
+**Jacopo, 1/12.**
+- [x] **«Lo stadio va cambiato come inclinazione, le curve sono a nord e a sud»; «solo nella Lega e a Borgo
+  Chiaro, ma lascia tutto staccato».** Lo stadio visto da fuori (piazzale della Lega e Borgo Chiaro) ora è 11×11
+  celle col campo in verticale; dentro, il campo era già in verticale. Lo stadio resta non collegato al gioco.
+  **Da dire a Jacopo:** il cancello sta sul lato sud, quindi a rigore si entra dalla Curva Sud, ma la prima
+  stanza è «Distinti» (l'ordine delle stanze è suo, non l'ho toccato).
+- [x] **«Fai cura tra i settori».** Battuto ognuno dei quattro la squadra viene curata da sola. **Mio:** chi cura
+  e la battuta («Il massaggiatore passa la spugna: la squadra è di nuovo in forze!»). Il barista sul piazzale resta.
+- [x] **«Mi fai i prompt»** per i ritratti dei cinque: in `tasks/prompt_grafica.md`, punti 8 (figure in lotta) e
+  9 (sprite sulla mappa). Aspetto i fogli in Downloads.
+- **Dopo Rozzi «per ora va bene così»; la musica di Smeraldo resta («la adoro»).** Chiuse.
+
 **Squadre (Jacopo, 29/11: «sì alla proposta della moodboard e ai livelli»)**
 - Curti Segaccio 46, Anisetta 46, Cerqua 47, Superiore 47, Umito 48; Celani Bree 48, Banconio 48, Bovfint 49,
   Chioccidoro 49, Felignoto 50; Castelli Travertorre 50, Pontecurvo 50, Accumoli 51, Arquata 51, Gradinata 52;
@@ -55,15 +67,14 @@ centrocampo, che apre col Picchio e battuto lo dà al livello 55).
 **Ancora provvisorio e mio, da guardare**
 - Steward = il vigile; barista e tifoso del piazzale con battute mie in dialetto; disegni e disposizione delle
   quattro stanze.
-- **Il barista sul piazzale che cura e fissa la ripartenza:** messo per poterla provare. Se fra un settore e
-  l'altro ci si cura è la domanda 2 della moodboard, ancora di Jacopo (ora per curarsi bisogna tornare fuori).
-- Dopo Rozzi non succede altro (niente albo d'oro né titoli): domanda 5 della moodboard.
-- Se servono ritratti più somiglianti: fogli di Jacopo da ChatGPT immagini, come per Hills e Riccio.
+- Il barista sul piazzale che cura e fissa la ripartenza.
+- Dopo Rozzi non succede altro (niente albo d'oro né titoli): a Jacopo per ora va bene così.
 
 **Da qui**
-1. Quello che dice Jacopo rigiocandola (facce, battute, campo, difficoltà).
-2. Domande 2 (cura), 5 (dopo Rozzi) e 7 della moodboard; dove sta lo stadio dentro Ascoli (a Borgo Chiaro c'è già
-   l'edificio, chiuso). I pareri degli amici sulla demo, quando arrivano, hanno la precedenza.
+1. I fogli dei cinque da ChatGPT immagini (prompt 8 e 9): ritagliarli e montarli al posto delle figure ricolorate.
+2. Quello che dice Jacopo rigiocandola (facce, battute, campo, difficoltà).
+3. Collegare lo stadio al gioco (a Borgo Chiaro c'è l'edificio, chiuso): Jacopo ha detto di lasciarlo staccato
+   per ora; manca la condizione d'ingresso. Domanda 7 della moodboard. I pareri degli amici sulla demo, quando arrivano, hanno la precedenza.
 
 ## ▶ GIRO DEL 29/11 (chiesto da Jacopo: «un altro giro, il più approfondito possibile, poi un bel rilascio»)
 

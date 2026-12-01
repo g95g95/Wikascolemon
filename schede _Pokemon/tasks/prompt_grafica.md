@@ -140,3 +140,52 @@ larger than in cell 1 and cut by the bottom edge of the cell as in Emerald back 
 Dark outline, flat colours, at most 15 colours shared by both views, no gradients, no anti-aliasing,
 crisp pixels.
 ```
+
+---
+
+# I cinque della Lega allo stadio (scritti l'1/12/2026)
+
+Oggi sono figure di Smeraldo ricolorate. Qui sotto un prompt per le figure in lotta (cinque fogli, uno a
+testa) e uno per gli sprite sulla mappa (altri cinque). Allega ogni volta la foto della persona (sono in
+Downloads: `Rozzicalz_rossi.jpg`, `Sindaco-Marco-Fioravanti.jpg`, `castelli.jpg`, `curti.jpeg`,
+`P1040868.jpeg` per Celani). Se ChatGPT rifiuta di ritrarre una persona vera dalla foto, rimanda lo stesso
+prompt senza allegato e senza la frase «based on the attached photo»: la descrizione basta.
+
+## 8. Figure in lotta dei cinque (un foglio a testa)
+
+```
+Pixel art in the style of Game Boy Advance Pokémon Emerald trainer front sprites.
+A single full-body character centred on a solid flat magenta (#FF00FF) background, no shadow, no text,
+no borders. Square image, the figure fills the height of the image.
+The character, based on the attached photo: [DESCRIZIONE].
+Standing, facing the viewer and slightly to the left, as a Pokémon League boss about to battle.
+Dark outline, flat colours, at most 15 colours in total, no gradients, no anti-aliasing, crisp pixels.
+```
+
+Descrizioni da mettere al posto di `[DESCRIZIONE]`:
+- Rozzi: `Costantino Rozzi, football club president from the 1970s, a sturdy man about 55 years old with brown wavy hair, a long light beige trench coat open over a dark suit, dark trousers and bright red socks clearly visible above black shoes, hands in the coat pockets, proud smile`
+- Fioravanti: `a young Italian mayor about 40 years old, short dark spiky hair, clean-shaven, navy blue suit, light blue shirt, dark tie, and the Italian mayor's sash worn diagonally from the right shoulder to the left hip in three stripes green, white and red, one hand raised in greeting`
+- Castelli: `an Italian senator about 60 years old, almost bald with very short grey hair on the sides, thin rectangular glasses, navy blue suit, white shirt, grey tie, arms crossed, serious look`
+- Celani: `a former Italian mayor about 65 years old, grey hair, navy blue blazer over a light blue shirt with open collar, blue jeans, no tie, no sash, sitting on a city bicycle with one foot on the ground and both hands on the handlebar; the whole bicycle is inside the image`
+- Curti: `an Italian member of parliament about 45 years old, short dark hair, black shirt with rolled-up sleeves, dark trousers, standing on a kick scooter (a push scooter with two small wheels and a tall handlebar), one foot on the deck and one on the ground, both hands on the handlebar; the whole scooter is inside the image`
+
+## 9. I cinque sulla mappa (un foglio a testa)
+
+Per Rozzi, Fioravanti e Castelli vale il prompt 3 di sopra (griglia 3×3, a piedi), con le descrizioni del
+punto 8 accorciate ai vestiti. Per Celani e Curti, che stanno sul mezzo, questo:
+
+```
+Pixel art overworld sprite sheet in the style of Game Boy Advance Pokémon Emerald characters riding a bike
+(small chibi people, about two heads tall).
+A grid of 3 columns and 3 rows of equal square cells on a solid flat magenta (#FF00FF) background,
+no shadows, no text, no borders. In every cell the same character on the same vehicle, whole vehicle visible.
+The character, based on the attached photo: [DESCRIZIONE].
+Row 1: riding towards the viewer (front). Row 2: riding away, seen from behind (back).
+Row 3: riding to the left (side view, the whole vehicle in profile).
+In each row: column 1 still, column 2 and column 3 two frames of movement.
+Same size, same colours and same head height in all 9 cells. Dark outline, flat colours,
+at most 15 colours, no gradients, no anti-aliasing, crisp pixels.
+```
+
+- Celani: `a man about 65 years old with grey hair, a navy blue blazer and blue jeans, riding a city bicycle, no helmet`
+- Curti: `a man about 45 years old with short dark hair and a black shirt, riding a kick scooter (push scooter with two small wheels and a tall handlebar), one foot pushing on the ground`
