@@ -1,6 +1,6 @@
-# ▶ A CHE PUNTO SIAMO (1/12/2026)
+# ▶ A CHE PUNTO SIAMO (2/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `d15712d883` di `pokemon-piceno` (compilazione 46637273285): **dodici prove su
+ROM: `pokemon-piceno.gba` del commit `edcedf26ed` di `pokemon-piceno` (compilazione 46868924322): **dodici prove su
 dodici** (la dodicesima è `prova_lega.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop): nel gioco normale non è cambiato niente, lo
 stadio non si raggiunge.
@@ -52,7 +52,10 @@ centrocampo, che apre col Picchio e battuto lo dà al livello 55).
 - [x] **«Fai cura tra i settori».** Battuto ognuno dei quattro la squadra viene curata da sola. **Mio:** chi cura
   e la battuta («Il massaggiatore passa la spugna: la squadra è di nuovo in forze!»). Il barista sul piazzale resta.
 - [x] **«Mi fai i prompt»** per i ritratti dei cinque: in `tasks/prompt_grafica.md`, punti 8 (figure in lotta) e
-  9 (sprite sulla mappa). Aspetto i fogli in Downloads.
+  9 (sprite sulla mappa).
+- [x] **2/12: i dieci fogli sono arrivati («sono stupendi») e sono montati**: figure in lotta e sprite sulla
+  mappa dei cinque, al posto delle figure di Smeraldo ricolorate (quanto scritto sopra sulle basi è superato).
+  Sorgenti in `tools/piceno/fogli/sorgenti/` (`<nome>.png`, `<nome>_mappa.png`). Visti a schermo in lotta e nelle stanze.
 - **Dopo Rozzi «per ora va bene così»; la musica di Smeraldo resta («la adoro»).** Chiuse.
 
 **Squadre (Jacopo, 29/11: «sì alla proposta della moodboard e ai livelli»)**
@@ -70,9 +73,8 @@ centrocampo, che apre col Picchio e battuto lo dà al livello 55).
 - Dopo Rozzi non succede altro (niente albo d'oro né titoli): a Jacopo per ora va bene così.
 
 **Da qui**
-1. I fogli dei cinque da ChatGPT immagini (prompt 8 e 9): ritagliarli e montarli al posto delle figure ricolorate.
-2. Quello che dice Jacopo rigiocandola (facce, battute, campo, difficoltà).
-3. Collegare lo stadio al gioco (a Borgo Chiaro c'è l'edificio, chiuso): Jacopo ha detto di lasciarlo staccato
+1. Quello che dice Jacopo rigiocandola (facce, battute, campo, difficoltà).
+2. Collegare lo stadio al gioco (a Borgo Chiaro c'è l'edificio, chiuso): Jacopo ha detto di lasciarlo staccato
    per ora; manca la condizione d'ingresso. Domanda 7 della moodboard. I pareri degli amici sulla demo, quando arrivano, hanno la precedenza.
 
 ## ▶ GIRO DEL 29/11 (chiesto da Jacopo: «un altro giro, il più approfondito possibile, poi un bel rilascio»)
