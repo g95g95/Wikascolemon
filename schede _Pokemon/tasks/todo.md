@@ -1,6 +1,6 @@
-# ▶ A CHE PUNTO SIAMO (2/12/2026)
+# ▶ A CHE PUNTO SIAMO (5/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `edcedf26ed` di `pokemon-piceno` (compilazione 46868924322): **dodici prove su
+ROM: `pokemon-piceno.gba` del commit `3ef4fb32a9` di `pokemon-piceno` (compilazione 47535492322): **dodici prove su
 dodici** (la dodicesima è `prova_lega.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop): nel gioco normale non è cambiato niente, lo
 stadio non si raggiunge.
@@ -56,6 +56,10 @@ centrocampo, che apre col Picchio e battuto lo dà al livello 55).
 - [x] **2/12: i dieci fogli sono arrivati («sono stupendi») e sono montati**: figure in lotta e sprite sulla
   mappa dei cinque, al posto delle figure di Smeraldo ricolorate (quanto scritto sopra sulle basi è superato).
   Sorgenti in `tools/piceno/fogli/sorgenti/` (`<nome>.png`, `<nome>_mappa.png`). Visti a schermo in lotta e nelle stanze.
+- [x] **5/12, Jacopo: «non mi piace come risultano in lotta, sembrano disegnati male», soprattutto Curti e
+  Celani.** Era il mio ritaglio (colore più frequente: linee sottili spezzate, facce sparite, tinte cambiate).
+  Ora i cinque si rimpiccioliscono a media. **Da far rivedere a Jacopo nel gioco**; se non basta, fogli nuovi
+  con figure più «grosse». Gli sprite sulla mappa non li ho toccati.
 - **Dopo Rozzi «per ora va bene così»; la musica di Smeraldo resta («la adoro»).** Chiuse.
 
 **Squadre (Jacopo, 29/11: «sì alla proposta della moodboard e ai livelli»)**
