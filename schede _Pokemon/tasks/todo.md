@@ -1,7 +1,8 @@
 # ▶ A CHE PUNTO SIAMO (6/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `ca060639e4` di `pokemon-piceno` (compilazione 47694577088): **tredici prove su
-tredici**, `controlli.py` e `raggiungibili.py` puliti. `prova-lega.gba` e `prova-squarcia.gba` rifatte su questa ROM
+ROM: `pokemon-piceno.gba` del commit `7a70f76dbf` di `pokemon-piceno` (compilazione 47698239432): **tredici prove su
+tredici**, `controlli.py` e `raggiungibili.py` puliti. `prova-lega.gba` rifatta su questa ROM; **`prova-squarcia.gba` è rimasta a `ca060639e4`** (il file era aperto,
+Jacopo ci stava giocando: da rifare con `partita_squarcia.py` quando la chiude)
 il 6/12 sera (i salvataggi di prima in `_scarico/salvataggi_prima*`). **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop).
 
@@ -14,14 +15,15 @@ pieno; **al seguito (passo F) per ora non si pensa: «rendiamo più solido quell
   anziano alla festa e Russell prima della lotta. Le frasi sono mie.
 - [x] Gigi Morganti sulla mappa dal foglio di Jacopo (32 punti di larghezza: in 16 veniva minuscolo).
 - [ ] Idee mie non ancora scelte: Forte Malatesta apribile con Morganti dentro; un secondo incontro col comitato ad Ascoli.
-- [ ] Mancano i fogli di Ascolana, Sbandiera, Ciucione, Mixaro, Sorcione e la figura dei gladiatori.
+- [x] Montati il 6/12 sera: Ascolana, Sbandiera, Ciucione, Mixaro, Sorcione, i gladiatori in lotta e sulla mappa.
+  Restano rimandati da Jacopo: Chioccidoro, Capultra, Morganti in lotta.
 
 ## ▶ TASK LIST A BREVE E MEDIO TERMINE (proposta mia del 6/12 sera, da far confermare a Jacopo)
 
 **Breve termine: rendere solido quello che c'è (Jacopo: «al seguito per ora non ci pensiamo»)**
 1. [ ] Jacopo rigioca il terzo capitolo su `prova-squarcia.gba` (ROM `ca060639e4`): difficoltà, battute, nomi.
 2. [ ] Sistemare livelli e squadre del capitolo secondo quello che dice (le prove non misurano la difficoltà).
-3. [ ] Sprite mancanti: Ascolana, Sbandiera, Ciucione, Mixaro, Sorcione, figura dei gladiatori (fogli di Jacopo);
+3. [x] Sprite mancanti montati (Ascolana, Sbandiera, Ciucione, Mixaro, Sorcione, gladiatori);
    Chioccidoro, Capultra e Morganti in lotta rimandati da lui.
 4. [ ] Confronto prima/dopo dei 39 sprite vecchi e delle figure in lotta vecchie col metodo a media; Jacopo sceglie.
 5. [ ] Dialetto: le battute in ascolano (Morganti, Emidio, l'anziano del Forte) rilette da un parlante.
