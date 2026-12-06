@@ -9,12 +9,30 @@ wiki. Le voci marcate **[proposta]** sono scelte mie da confermare; il resto vie
 |---|---|---|---|---|---|
 | 1 | **Castel di Lama**, ex bar Free Spirit | Daniele di Colli → **Daniel Hills** | Veleno | L14 | In combutta con l'organizzazione. Dalla trama. |
 | 2 | **Costa** (San Benedetto), lo Jonathan | Ricci il Balneare → **Riccio** | Acqua | L20 | Agguato sventato, Fifa Security. Dalla trama. |
-| 3 | **Ascoli**, Teatro Ventidio Basso | Ossini → **Ossidio** | Normale | L24 | Chiuso all'inizio "per riprese": si riapre dopo la 2ª medaglia. [proposta] |
-| 4 | **Ascoli**, Campo Squarcia (Quintana) | Russell Crowe → **Il Gladiatore** | Acciaio | L28 | Quintanaro, Moro, Carpentrap. [proposta] |
+| 3 | **Ascoli**, Campo Squarcia (Quintana) | Russell Crowe → **Il Gladiatore** | Acciaio | L28 | **Terza palestra, luogo e tipo confermati da Jacopo il 6/12/2026** (vedi §1 bis). Quintanaro, Moro, Carpentrap: [proposta]. |
+| 4 | **Ascoli**, Teatro Ventidio Basso | Ossini | Normale | L24 | Non è più la terza: posto nell'ordine da decidere. Tipo e «chiuso per riprese» [proposta]. |
 | 5 | **Offida**, Teatro Serpente Aureo | Neri Marcorè → **Nero Marcoré** | Erba | L32 | Segaccio, Cerqua, Ca'ità. [proposta] |
 | 6 | **Valle Castellana / San Giacomo** | Remigio → **Remigio** | Roccia | L36 | Ci si arriva salendo; sottotrama "Twin Peaks" con l'Ombra di San Giacomo (Parolisi). [proposta tipo] |
 | 7 | **Acquasanta Terme** | Claver Gold → **Clavio Oro** | Buio | L40 | Felignoto, Notaiax, Mixaro. [proposta] |
 | 8 | **Polesio, sul Monte dell'Ascensione**, grotta di Santa Polisia | Santa Polisia → **Polisia** | Folletto/Psico | L44 | "In là nel gioco"; la grotta della santa è a Polesio, dove villeggia Di Silvestro: l'ottava palestra e l'antagonista condividono il luogo. [proposta] |
+
+## 1 bis. Dopo la seconda medaglia: il treno e lo Squarcia (Jacopo, 6/12/2026)
+
+Tutto di Jacopo, dove non è scritto altro.
+- Battuto Riccio, Oliver deve tornare ad Ascoli, ma **il treno fra San Benedetto e Ascoli è stato sabotato** dal
+  comitato **«Quanto Ci Costa»**, che odia il turismo ascolano a San Benedetto. Sono in combutta con Renato: si
+  scoprirà più avanti. È il primo contatto di Oliver coi cattivi.
+- Oliver li sconfigge, il treno viene riparato e lui torna ad Ascoli in treno.
+- **Sceso alla stazione** scopre che si sta organizzando un'**edizione straordinaria della Quintana**, in onore di un
+  ospite speciale: **Russell Crowe**.
+- Russell Crowe è stato in qualche modo **corrotto** e organizza la Quintana come una **giostra dei gladiatori**: chi
+  vi partecipa rischia la morte, e questo potrebbe portare alla **fine della Quintana**.
+- La scoperta viene da **Gigi Morganti**, amico di Bobby e alleato del protagonista.
+- Russell Crowe è il **terzo capopalestra**, al Campo Squarcia, tipo **Acciaio**.
+
+Aperto (domande mie, senza risposta): se col treno rotto si può comunque tornare a piedi (io proporrei di sì, con lo
+Squarcia chiuso finché i sabotatori non sono battuti); dove sta la stazione a mare; chi ha corrotto Russell Crowe e
+come; cosa succede a lui dopo la sconfitta; dove va Ossini nell'ordine.
 
 **Sibilla** esce dalla lista dei capipalestra (erano 9 per 8 posti) e diventa figura leggendaria
 dei Sibillini, in relazione con Pretalien (#150) e con "il picchio". [proposta]

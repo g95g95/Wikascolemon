@@ -1,11 +1,45 @@
-# ▶ A CHE PUNTO SIAMO (5/12/2026)
+# ▶ A CHE PUNTO SIAMO (6/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `3ef4fb32a9` di `pokemon-piceno` (compilazione 47535492322): **dodici prove su
+ROM: `pokemon-piceno.gba` del commit `b1f1fa2f4f` di `pokemon-piceno` (compilazione 47664024868): **dodici prove su
 dodici** (la dodicesima è `prova_lega.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
-`ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop): nel gioco normale non è cambiato niente, lo
-stadio non si raggiunge.
+`ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop).
+
+## ▶ PROSSIMI LAVORI (lista concordata con Jacopo il 6/12)
+
+**Fatto il 5-6/12**
+- [x] Figure in lotta dei cinque della Lega rifatte dal ritaglio (Jacopo: «meglio direi!»).
+- [x] Iban e Teo in lotta rifatti; volto di Teo ridisegnato a mano, occhi «un filo più piccoli» (Jacopo: «vanno bene!»).
+- [x] **Baracchetta delle Galline** a Borgo Chiaro, in alto a sinistra, chiusa (Jacopo: «è una casetta di galline»).
+  **Mio il disegno** (baracca di legno, tetto rosso, rete da pollaio, una gallina davanti): da far vedere a Jacopo.
+
+**1. Grafica (Jacopo: «tutto ok»)**
+- [ ] Confronto prima/dopo, col metodo nuovo, delle altre figure in lotta dai fogli (Hills, Riccio, Bro, DJ, le otto
+  classi, Oliver): un'immagine sola, Jacopo sceglie quali rifare.
+- [ ] La turista donna (usa una figura di Hoenn): prompt per un foglio di Jacopo.
+- [ ] Gli sprite dei cinque sulla mappa, se a Jacopo rigiocando sembrano stretti.
+
+**2. La Lega (Jacopo: «per adesso va bene»): resta staccata.** Come la collegherei (proposta mia, non decisa): il
+cancello dello stadio di Borgo Chiaro porta sotto i Distinti e il piazzale a parte sparisce; lo steward davanti al
+cancello fa passare con otto medaglie; il barista che cura va sul piazzale di Borgo Chiaro.
+
+**3. La trama dopo la seconda medaglia (Jacopo, 6/12; scritta in `Trama/bibbia.md` §1 bis)**
+Treno San Benedetto-Ascoli sabotato dal comitato «Quanto Ci Costa» (in combutta con Renato, si scopre dopo); Oliver li
+batte, il treno riparte; ad Ascoli edizione straordinaria della Quintana per Russell Crowe, corrotto, che la fa come
+una giostra di gladiatori; lo rivela Gigi Morganti, amico di Bobby; Russell Crowe terzo capopalestra allo Squarcia,
+tipo Acciaio. Di sicuro più avanti: Ossini al Ventidio Basso, Remigio a San Giacomo, Santa Polisia a Polesio.
+- [ ] Risposte di Jacopo alle domande aperte (in bibbia): a piedi si torna lo stesso? dove sta la stazione a mare?
+  chi ha corrotto Russell Crowe? cosa gli succede dopo? dove va Ossini nell'ordine?
+- [ ] Da costruire: la stazione a mare e il viaggio in treno; il comitato (classe, figura, squadre, dove sta); Gigi
+  Morganti; il Campo Squarcia fuori e dentro; Russell Crowe (figura, squadra, medaglia).
+
+**4. Testi**
+- [ ] Descrizioni delle mosse tagliate, le 62 abilità «ancora senza effetto», il dialetto (serve un ascolano).
+
+**5. I pareri degli amici sulla demo:** quando arrivano passano davanti a tutto.
 
 ## ▶ LA LEGA ALLO STADIO: I CINQUE HANNO FACCIA, TITOLO E BATTUTE; IN ATTESA CHE JACOPO LA RIGIOCHI
+
+ROM della Lega: quella in cima. `prova-lega.gba` e `.sav` rifatti sul commit `b1f1fa2f4f`.
 
 Decisioni e proposte in `Trama/moodboard_lega_stadio.html` e `Trama/bibbia.md` (**la pianta della moodboard, coi
 settori attorno al campo, è superata**: il percorso è dentro lo stadio).
