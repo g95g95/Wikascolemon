@@ -1,7 +1,7 @@
 # ▶ A CHE PUNTO SIAMO (6/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `2601e10b7d` di `pokemon-piceno` (compilazione 47668892333): **tredici prove su
-tredici** (la dodicesima è `prova_lega.py`, la tredicesima `prova_comitato.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
+ROM: `pokemon-piceno.gba` del commit `4d5cd0a45d` di `pokemon-piceno` (compilazione 47673907994): **tredici prove su
+tredici**, e sopra c'è `5c09d64123` (altri 14 sprite di Pokémon) **ancora da provare**. Con `4d5cd0a45d` passano tutte e (la dodicesima è `prova_lega.py`, la tredicesima `prova_comitato.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop).
 
 ## ▶ PROSSIMI LAVORI (lista concordata con Jacopo il 6/12)
@@ -53,7 +53,14 @@ tutto insieme si aprono zone nuove ad Ascoli. I cavalieri dei sestieri: «bella 
   squadre della Lega). 39 specie su ~150 hanno già il foglio. I PNG arrivano in Downloads col nome della specie.
 - [x] **Sprite dai fogli del 6/12 montati:** il comitato sulla mappa (Loredana, Fausto, Ivana, Elvio, Capriotti),
   Russell Crowe (figura e sprite), e i Pokémon Moro, Anisetta, Cerqua, Superiore, Umito. Tutti rimpiccioliti a media.
-  Mancano: il comitato in lotta (foglio da cinque), Gigi Morganti, Quintanaro, Carpentrap e le altre specie.
+  Secondo giro del 6/12: Felignoto, Travertorre, Pontecurvo, Accumoli, Arquata, Lupa, Amatrice, Picchio, Sandrago,
+  Spettornado, Salvatorre, Bracignale, Gionata, Sibillupo (la squadra di prova della Lega ora è tutta dai fogli).
+  Mancano: il comitato in lotta (foglio da cinque), Gigi Morganti; fra i Pokémon Quintanaro, Carpentrap, Bovfint,
+  Chioccidoro, Gradinata, Canala, Ascolana, Dehor, Capultra, e (aggiunti in cartella il 6/12, Jacopo: «se vuoi
+  aggiungere altre specie mettimele pure») Sbandiera e le evoluzioni ottenibili senza foglio (Ciucione, Coperto,
+  Mixaro, Sciarpone, Sorcione). I selvatici delle nostre zone hanno già tutti il foglio.
+- [ ] **Da fare per Jacopo: un salvataggio a San Benedetto con due medaglie e una squadra onesta (22-24)** per
+  giocare il terzo capitolo senza trucchi. Proposto il 6/12; fino ad allora niente altra trama.
 - [ ] **POSSIBILITÀ SEGNATA (Jacopo, 6/12: «per ora ok così, ma segnamoci questa possibilità»): rifare col metodo a
   media gli sprite delle 39 specie montate prima del 6/12** (e le altre figure in lotta dai fogli: Hills, Riccio,
   Bro, DJ, le otto classi, Oliver). I fogli ci sono già in `tools/piceno/fogli/sorgenti/`: non serve rigenerarli.
@@ -62,11 +69,11 @@ tutto insieme si aprono zone nuove ad Ascoli. I cavalieri dei sestieri: «bella 
   stazione di Porta Maggiore Morganti viene incontro e racconta; poi sul piazzale dello Squarcia c'è la gente della
   festa con lui e il custode cambia battuta. **Provato:** funziona. **Miei:** le battute (l'ascolano di Morganti da
   far rileggere), le tre persone della festa. **Provvisorio:** lo sprite di Morganti (un vecchio di Hoenn).
-- [ ] **E. La palestra dentro il campo (6/12, Jacopo: «si fa un percorso a 8 e poi appare Russell»).** Scritta:
+- [x] **E. La palestra dentro il campo (6/12, Jacopo: «si fa un percorso a 8 e poi appare Russell»).** Scritta:
   arena vista da dentro (`SquarciaArena`), due siepi che fanno l'otto, il Moro all'incrocio, quattro gladiatori,
   toccati i due capi dell'otto e tornati al Moro appare Russell Crowe (Quintanaro 27, Moro 27, Carpentrap 28) e dà
-  la terza medaglia. **Da provare:** nella prima ROM il cancello non lasciava entrare, corretto nel commit
-  `4d5cd0a45d`, prove da lanciare. **Miei:** «MEDAGLIA GLADIO», i nomi e le squadre dei gladiatori (25-26), tutte
+  la terza medaglia. **Provato il 6/12 (`4d5cd0a45d`): funziona**, dal cancello alla medaglia (le lotte vinte
+  truccate: la difficoltà vera non è provata). **Miei:** «MEDAGLIA GLADIO», i nomi e le squadre dei gladiatori (25-26), tutte
   le battute, l'accenno a Renato («un signore distinto, in villeggiatura») dopo la sconfitta, il disegno
   essenziale dell'arena. **Provvisorio:** i gladiatori hanno figura e sprite del Cintura Nera di Hoenn; niente MT.
 - [ ] **F. Dopo.** Morganti torna capopalestra? Ossini apre il Ventidio Basso (forse la quarta)?
