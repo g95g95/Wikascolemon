@@ -1,7 +1,9 @@
 # ▶ A CHE PUNTO SIAMO (6/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `4d5cd0a45d` di `pokemon-piceno` (compilazione 47673907994): **tredici prove su
-tredici**, e sopra c'è `5c09d64123` (altri 14 sprite di Pokémon) **ancora da provare**. Con `4d5cd0a45d` passano tutte e (la dodicesima è `prova_lega.py`, la tredicesima `prova_comitato.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
+ROM: `pokemon-piceno.gba` del commit `7f2f9e44e5` di `pokemon-piceno` (compilazione 47677170977): **tredici prove su
+tredici** (la dodicesima è `prova_lega.py`, la tredicesima `prova_comitato.py`, che arriva alla terza medaglia),
+`controlli.py` e `raggiungibili.py` puliti. **`prova-lega.gba` e `.sav` sono rimasti a `5c09d64123`**: Jacopo la
+stava provando il 6/12 sera, non li ho sovrascritti (si rifanno con `partita_lega.py` quando lo dice). **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop).
 
 ## ▶ PROSSIMI LAVORI (lista concordata con Jacopo il 6/12)
@@ -55,8 +57,10 @@ tutto insieme si aprono zone nuove ad Ascoli. I cavalieri dei sestieri: «bella 
   Russell Crowe (figura e sprite), e i Pokémon Moro, Anisetta, Cerqua, Superiore, Umito. Tutti rimpiccioliti a media.
   Secondo giro del 6/12: Felignoto, Travertorre, Pontecurvo, Accumoli, Arquata, Lupa, Amatrice, Picchio, Sandrago,
   Spettornado, Salvatorre, Bracignale, Gionata, Sibillupo (la squadra di prova della Lega ora è tutta dai fogli).
-  Mancano: il comitato in lotta (foglio da cinque), Gigi Morganti; fra i Pokémon Quintanaro, Carpentrap, Bovfint,
-  Chioccidoro, Gradinata, Canala, Ascolana, Dehor, Capultra, e (aggiunti in cartella il 6/12, Jacopo: «se vuoi
+  Terzo giro del 6/12 (`7f2f9e44e5`): Carpentrap, Quintanaro, Bovfint, Gradinata, Canala, Dehor e **il comitato in
+  lotta** (visti a schermo). Jacopo: «ignora Gigi Morganti in lotta, Chioccidoro e Capultra per ora».
+  Mancano: lo sprite di Gigi Morganti sulla mappa; Ascolana (l'artwork non era finito in cartella, rimesso come
+  «19»); Chioccidoro e Capultra (rimandati da Jacopo); e (aggiunti in cartella il 6/12, Jacopo: «se vuoi
   aggiungere altre specie mettimele pure») Sbandiera e le evoluzioni ottenibili senza foglio (Ciucione, Coperto,
   Mixaro, Sciarpone, Sorcione). I selvatici delle nostre zone hanno già tutti il foglio.
 - [ ] **Da fare per Jacopo: un salvataggio a San Benedetto con due medaglie e una squadra onesta (22-24)** per
