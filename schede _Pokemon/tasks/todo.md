@@ -1,7 +1,7 @@
 # ▶ A CHE PUNTO SIAMO (6/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `b1f1fa2f4f` di `pokemon-piceno` (compilazione 47664024868): **dodici prove su
-dodici** (la dodicesima è `prova_lega.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
+ROM: `pokemon-piceno.gba` del commit `2601e10b7d` di `pokemon-piceno` (compilazione 47668892333): **tredici prove su
+tredici** (la dodicesima è `prova_lega.py`, la tredicesima `prova_comitato.py`), `controlli.py` e `raggiungibili.py` puliti. **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop).
 
 ## ▶ PROSSIMI LAVORI (lista concordata con Jacopo il 6/12)
@@ -34,15 +34,23 @@ tutto insieme si aprono zone nuove ad Ascoli. I cavalieri dei sestieri: «bella 
 - [x] **La zona del Campo Squarcia** (6/12, Jacopo: «molto meglio!» dopo il secondo giro): a sud di Porta Maggiore, a
   piedi. Campo (21×14 celle: tribune, stendardi, palco, pista a otto, Moro) e Forte Malatesta (12×11, dalle foto di
   Wikimedia Commons), chiusi tutti e due. **Miei:** disposizione, strade, i tre personaggi e le loro battute, il
-  portone del Forte, i colori degli stendardi. Commit `0c08f09a6d`: **prove ancora da lanciare su questa ROM**.
+  portone del Forte, i colori degli stendardi.
 
 **I passi dell'arco dello Squarcia, nell'ordine (proposta mia del 6/12, da confermare con Jacopo)**
-- [ ] **A. La stazione di San Benedetto e il treno.** Edificio e interno a San Benedetto (zona `jonathan`); il viaggio
-  fino alla stazione di Porta Maggiore, come la corriera per Ripatransone. All'inizio il treno è fermo.
-- [ ] **B. Il comitato «Quanto Ci Costa».** Classe e figura nuove (foglio di Jacopo), tre o quattro allenatori e chi
-  li guida, dove stanno (stazione e binari), la scena del sabotaggio dopo Riccio. Battuti: treno riparato.
-- [ ] **C. Lo Squarcia chiuso fino ad allora.** A piedi si torna ad Ascoli, ma la strada che scende al campo è
-  sbarrata finché il comitato non è battuto (ora è aperta dall'inizio).
+- [x] **A, B, C fatti il 6/12 (Jacopo: «il comitato sono 5, l'aspetto inventalo tu, gente da comitato con tendenze a
+  destra, colori rossoblù come gli ultras della Samb»).** La stazione di San Benedetto c'era già, col Jazz fermo.
+  Dopo la seconda medaglia, uscendo dal Jonathan si sentono i cori e i cinque compaiono davanti alla stazione:
+  Loredana, Fausto, Ivana, Elvio e il presidente Capriotti, che si fa sfidare solo dopo gli altri quattro. Battuto
+  lui spariscono, il capostazione fa salire sul Jazz (si arriva dentro la stazione di Porta Maggiore) e il
+  bigliettaio di Ascoli vende il ritorno. Fino ad allora la strada dello Squarcia a Porta Maggiore è transennata.
+  **Miei, da far vedere a Jacopo:** nomi, squadre (livelli 22-25, glieli avevo proposti senza risposta), battute,
+  l'aspetto nei prompt. **Provvisorio:** in lotta e sulla mappa hanno figure di Hoenn (classe COMITATO).
+- [ ] **Fogli di Jacopo** (cartella «Prompt Squarcia» sul Desktop): il comitato in lotta (un foglio da cinque),
+  Russell Crowe, Gigi Morganti (foto in Downloads: `Luigi-morganti--e1741199712666.jpg`). Gli sprite sulla mappa
+  di comitato e Morganti ho proposto di farli io da quelli di Smeraldo: aspetto risposta.
+- [ ] **Sprite dei Pokémon** (Jacopo, 6/12: «in parallelo sistemare gli sprite di altri Pokémon»): cartella «Prompt
+  sprite Pokemon» sul Desktop con l'artwork di 25 specie in ordine di priorità (Quintanaro, Moro, Carpentrap, poi le
+  squadre della Lega). 39 specie su ~150 hanno già il foglio. I PNG arrivano in Downloads col nome della specie.
 - [ ] **D. L'arrivo ad Ascoli.** Scesi dal treno: Gigi Morganti (sprite e figura: foglio di Jacopo) racconta
   dell'edizione straordinaria e di Russell Crowe. La zona dello Squarcia cambia: stendardi, gente, il campo aperto.
 - [ ] **E. La palestra dentro il campo.** L'arena vista da dentro, gli allenatori, Russell Crowe il Gladiatore
