@@ -27,10 +27,31 @@ Treno San Benedetto-Ascoli sabotato dal comitato «Quanto Ci Costa» (in combutt
 batte, il treno riparte; ad Ascoli edizione straordinaria della Quintana per Russell Crowe, corrotto, che la fa come
 una giostra di gladiatori; lo rivela Gigi Morganti, amico di Bobby; Russell Crowe terzo capopalestra allo Squarcia,
 tipo Acciaio. Di sicuro più avanti: Ossini al Ventidio Basso, Remigio a San Giacomo, Santa Polisia a Polesio.
-- [ ] Risposte di Jacopo alle domande aperte (in bibbia): a piedi si torna lo stesso? dove sta la stazione a mare?
-  chi ha corrotto Russell Crowe? cosa gli succede dopo? dove va Ossini nell'ordine?
-- [ ] Da costruire: la stazione a mare e il viaggio in treno; il comitato (classe, figura, squadre, dove sta); Gigi
-  Morganti; il Campo Squarcia fuori e dentro; Russell Crowe (figura, squadra, medaglia).
+Risposte di Jacopo (6/12): a piedi si torna lo stesso; la stazione a mare è a San Benedetto; il capopalestra di
+prima era Gigi Morganti, spodestato da Russell Crowe (Morganti non si affronta mai); Ossini forse quarta; per tenere
+tutto insieme si aprono zone nuove ad Ascoli. I cavalieri dei sestieri: «bella idea, ma terrei gli allenatori».
+
+- [x] **La zona del Campo Squarcia** (6/12, Jacopo: «molto meglio!» dopo il secondo giro): a sud di Porta Maggiore, a
+  piedi. Campo (21×14 celle: tribune, stendardi, palco, pista a otto, Moro) e Forte Malatesta (12×11, dalle foto di
+  Wikimedia Commons), chiusi tutti e due. **Miei:** disposizione, strade, i tre personaggi e le loro battute, il
+  portone del Forte, i colori degli stendardi. Commit `0c08f09a6d`: **prove ancora da lanciare su questa ROM**.
+
+**I passi dell'arco dello Squarcia, nell'ordine (proposta mia del 6/12, da confermare con Jacopo)**
+- [ ] **A. La stazione di San Benedetto e il treno.** Edificio e interno a San Benedetto (zona `jonathan`); il viaggio
+  fino alla stazione di Porta Maggiore, come la corriera per Ripatransone. All'inizio il treno è fermo.
+- [ ] **B. Il comitato «Quanto Ci Costa».** Classe e figura nuove (foglio di Jacopo), tre o quattro allenatori e chi
+  li guida, dove stanno (stazione e binari), la scena del sabotaggio dopo Riccio. Battuti: treno riparato.
+- [ ] **C. Lo Squarcia chiuso fino ad allora.** A piedi si torna ad Ascoli, ma la strada che scende al campo è
+  sbarrata finché il comitato non è battuto (ora è aperta dall'inizio).
+- [ ] **D. L'arrivo ad Ascoli.** Scesi dal treno: Gigi Morganti (sprite e figura: foglio di Jacopo) racconta
+  dell'edizione straordinaria e di Russell Crowe. La zona dello Squarcia cambia: stendardi, gente, il campo aperto.
+- [ ] **E. La palestra dentro il campo.** L'arena vista da dentro, gli allenatori, Russell Crowe il Gladiatore
+  (figura dal foglio di Jacopo; Acciaio; in bibbia la proposta era Quintanaro, Moro, Carpentrap con l'asso al 28),
+  medaglia e MT.
+- [ ] **F. Dopo.** Morganti torna capopalestra? Ossini apre il Ventidio Basso?
+
+**Mi servono da Jacopo, per partire da A e B:** chi sono quelli del comitato (quanti, che aspetto, chi li guida, che
+Pokémon usano); com'è fatto Gigi Morganti; i livelli (Riccio ha l'asso al 22).
 
 **4. Testi**
 - [ ] Descrizioni delle mosse tagliate, le 62 abilità «ancora senza effetto», il dialetto (serve un ascolano).
