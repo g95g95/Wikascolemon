@@ -16,6 +16,26 @@ pieno; **al seguito (passo F) per ora non si pensa: «rendiamo più solido quell
 - [ ] Idee mie non ancora scelte: Forte Malatesta apribile con Morganti dentro; un secondo incontro col comitato ad Ascoli.
 - [ ] Mancano i fogli di Ascolana, Sbandiera, Ciucione, Mixaro, Sorcione e la figura dei gladiatori.
 
+## ▶ TASK LIST A BREVE E MEDIO TERMINE (proposta mia del 6/12 sera, da far confermare a Jacopo)
+
+**Breve termine: rendere solido quello che c'è (Jacopo: «al seguito per ora non ci pensiamo»)**
+1. [ ] Jacopo rigioca il terzo capitolo su `prova-squarcia.gba` (ROM `ca060639e4`): difficoltà, battute, nomi.
+2. [ ] Sistemare livelli e squadre del capitolo secondo quello che dice (le prove non misurano la difficoltà).
+3. [ ] Sprite mancanti: Ascolana, Sbandiera, Ciucione, Mixaro, Sorcione, figura dei gladiatori (fogli di Jacopo);
+   Chioccidoro, Capultra e Morganti in lotta rimandati da lui.
+4. [ ] Confronto prima/dopo dei 39 sprite vecchi e delle figure in lotta vecchie col metodo a media; Jacopo sceglie.
+5. [ ] Dialetto: le battute in ascolano (Morganti, Emidio, l'anziano del Forte) rilette da un parlante.
+6. [ ] Testi che mancano: descrizioni delle mosse nostre e delle 62 abilità.
+7. [ ] MT di Russell Crowe e nome della terza medaglia («MEDAGLIA GLADIO» è mio).
+
+**Medio termine**
+8. [ ] Seconda demo per gli amici: dall'inizio alla terza medaglia (quella del 29/11 si fermava prima).
+9. [ ] Terzo capitolo, altre idee: Forte Malatesta apribile con Morganti, secondo incontro col comitato ad Ascoli.
+10. [ ] Passo F: cosa succede dopo Russell (Morganti torna capopalestra? Ossini al Ventidio Basso quarta?) e la
+    zona nuova di Ascoli che serve; l'accenno a Renato.
+11. [ ] Collegare la Lega a Borgo Chiaro (oggi staccata; con otto medaglie).
+12. [ ] Aggiornare `Trama/bibbia.md`, indietro rispetto al gioco.
+
 ## ▶ PROSSIMI LAVORI (lista concordata con Jacopo il 6/12)
 
 **Fatto il 5-6/12**
