@@ -1,9 +1,9 @@
 # ▶ A CHE PUNTO SIAMO (6/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `7f2f9e44e5` di `pokemon-piceno` (compilazione 47677170977): **tredici prove su
+ROM: `pokemon-piceno.gba` del commit `cfd354564c` di `pokemon-piceno` (compilazione 47681802359): **tredici prove su
 tredici** (la dodicesima è `prova_lega.py`, la tredicesima `prova_comitato.py`, che arriva alla terza medaglia),
-`controlli.py` e `raggiungibili.py` puliti. **`prova-lega.gba` e `.sav` sono rimasti a `5c09d64123`**: Jacopo la
-stava provando il 6/12 sera, non li ho sovrascritti (si rifanno con `partita_lega.py` quando lo dice). **Agli amici il 29/11 è andata
+`controlli.py` e `raggiungibili.py` puliti. **`prova-lega.gba` è rimasta a `5c09d64123` e `prova-squarcia.gba` a `7f2f9e44e5`**: Jacopo le
+stava giocando il 6/12 sera, non le ho sovrascritte (si rifanno con `partita_lega.py` e `partita_squarcia.py` quando lo dice). **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop).
 
 ## ▶ PROSSIMI LAVORI (lista concordata con Jacopo il 6/12)
@@ -63,6 +63,9 @@ tutto insieme si aprono zone nuove ad Ascoli. I cavalieri dei sestieri: «bella 
   «19»); Chioccidoro e Capultra (rimandati da Jacopo); e (aggiunti in cartella il 6/12, Jacopo: «se vuoi
   aggiungere altre specie mettimele pure») Sbandiera e le evoluzioni ottenibili senza foglio (Ciucione, Coperto,
   Mixaro, Sciarpone, Sorcione). I selvatici delle nostre zone hanno già tutti il foglio.
+- [x] **Arena rifinita (6/12 sera, Jacopo: «fai 1»), `cfd354564c`:** pubblico sparso, siepi col bordo, Moro alto due
+  celle, balaustra a nord con gli stendardi dei sei sestieri e il palco. Vista a schermo. Più Coperto e Sciarpone
+  dai fogli. Disegni miei.
 - [x] **Salvataggio per giocare il terzo capitolo senza trucchi (Jacopo, 6/12: «dai preparamelo!»):**
   `pokemon-piceno/prova-squarcia.gba` + `.sav`, da `python tools/piceno/partita_squarcia.py` (da rilanciare a ogni
   ROM nuova). Oliver è dentro il Jonathan davanti all'uscita, con due medaglie; uscendo si sentono i cori. Squadra
