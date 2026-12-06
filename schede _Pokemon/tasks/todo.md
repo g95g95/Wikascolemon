@@ -63,8 +63,12 @@ tutto insieme si aprono zone nuove ad Ascoli. I cavalieri dei sestieri: «bella 
   «19»); Chioccidoro e Capultra (rimandati da Jacopo); e (aggiunti in cartella il 6/12, Jacopo: «se vuoi
   aggiungere altre specie mettimele pure») Sbandiera e le evoluzioni ottenibili senza foglio (Ciucione, Coperto,
   Mixaro, Sciarpone, Sorcione). I selvatici delle nostre zone hanno già tutti il foglio.
-- [ ] **Da fare per Jacopo: un salvataggio a San Benedetto con due medaglie e una squadra onesta (22-24)** per
-  giocare il terzo capitolo senza trucchi. Proposto il 6/12; fino ad allora niente altra trama.
+- [x] **Salvataggio per giocare il terzo capitolo senza trucchi (Jacopo, 6/12: «dai preparamelo!»):**
+  `pokemon-piceno/prova-squarcia.gba` + `.sav`, da `python tools/piceno/partita_squarcia.py` (da rilanciare a ogni
+  ROM nuova). Oliver è dentro il Jonathan davanti all'uscita, con due medaglie; uscendo si sentono i cori. Squadra
+  **mia**: Turibasil 24, Scoglierax 23, Zanzarax 22, Totera 22, Cignalo 22, Maranzino 22. Lo zaino è quello di
+  inizio partita (niente Pozioni in più). **In attesa di quello che dice Jacopo giocandolo**: fino ad allora
+  niente altra trama.
 - [ ] **POSSIBILITÀ SEGNATA (Jacopo, 6/12: «per ora ok così, ma segnamoci questa possibilità»): rifare col metodo a
   media gli sprite delle 39 specie montate prima del 6/12** (e le altre figure in lotta dai fogli: Hills, Riccio,
   Bro, DJ, le otto classi, Oliver). I fogli ci sono già in `tools/piceno/fogli/sorgenti/`: non serve rigenerarli.
