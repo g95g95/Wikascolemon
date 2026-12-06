@@ -1,10 +1,20 @@
 # ▶ A CHE PUNTO SIAMO (6/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `cfd354564c` di `pokemon-piceno` (compilazione 47681802359): **tredici prove su
-tredici** (la dodicesima è `prova_lega.py`, la tredicesima `prova_comitato.py`, che arriva alla terza medaglia),
-`controlli.py` e `raggiungibili.py` puliti. **`prova-lega.gba` è rimasta a `5c09d64123` e `prova-squarcia.gba` a `7f2f9e44e5`**: Jacopo le
-stava giocando il 6/12 sera, non le ho sovrascritte (si rifanno con `partita_lega.py` e `partita_squarcia.py` quando lo dice). **Agli amici il 29/11 è andata
+ROM: `pokemon-piceno.gba` del commit `ca060639e4` di `pokemon-piceno` (compilazione 47694577088): **tredici prove su
+tredici**, `controlli.py` e `raggiungibili.py` puliti. `prova-lega.gba` e `prova-squarcia.gba` rifatte su questa ROM
+il 6/12 sera (i salvataggi di prima in `_scarico/salvataggi_prima*`). **Agli amici il 29/11 è andata
 `ed8b3b5a29`** (cartella e zip «Pokemon Piceno - demo 29-11» sul Desktop).
+
+**6/12 sera, Jacopo dopo aver giocato il terzo capitolo:** «niente di importante da segnalare», ma lo vuole più
+pieno; **al seguito (passo F) per ora non si pensa: «rendiamo più solido quello che c'è già»**.
+- [x] Strada dello Squarcia: erba alta a macchie (Tamburino, Soldatino, Cignalo, Zanzarax, Sbandiera, liv. 21-24),
+  tre allenatori (Sestilia, Emidio, Bruce, liv. 23-25), due strumenti. **Miei:** specie, pesi, livelli, nomi, battute.
+- [x] Festa abitata: soccorso che cura, bancarella che vende, cinque persone dei sestieri. **Miei:** tutto.
+- [x] Russell è tornato perché i suoi antenati erano di Ascoli (**di Jacopo**): lo dicono Morganti alla stazione, un
+  anziano alla festa e Russell prima della lotta. Le frasi sono mie.
+- [x] Gigi Morganti sulla mappa dal foglio di Jacopo (32 punti di larghezza: in 16 veniva minuscolo).
+- [ ] Idee mie non ancora scelte: Forte Malatesta apribile con Morganti dentro; un secondo incontro col comitato ad Ascoli.
+- [ ] Mancano i fogli di Ascolana, Sbandiera, Ciucione, Mixaro, Sorcione e la figura dei gladiatori.
 
 ## ▶ PROSSIMI LAVORI (lista concordata con Jacopo il 6/12)
 
