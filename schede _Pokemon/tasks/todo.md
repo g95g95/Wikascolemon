@@ -51,15 +51,26 @@ tutto insieme si aprono zone nuove ad Ascoli. I cavalieri dei sestieri: «bella 
 - [ ] **Sprite dei Pokémon** (Jacopo, 6/12: «in parallelo sistemare gli sprite di altri Pokémon»): cartella «Prompt
   sprite Pokemon» sul Desktop con l'artwork di 25 specie in ordine di priorità (Quintanaro, Moro, Carpentrap, poi le
   squadre della Lega). 39 specie su ~150 hanno già il foglio. I PNG arrivano in Downloads col nome della specie.
-- [ ] **D. L'arrivo ad Ascoli.** Scesi dal treno: Gigi Morganti (sprite e figura: foglio di Jacopo) racconta
-  dell'edizione straordinaria e di Russell Crowe. La zona dello Squarcia cambia: stendardi, gente, il campo aperto.
-- [ ] **E. La palestra dentro il campo.** L'arena vista da dentro, gli allenatori, Russell Crowe il Gladiatore
-  (figura dal foglio di Jacopo; Acciaio; in bibbia la proposta era Quintanaro, Moro, Carpentrap con l'asso al 28),
-  medaglia e MT.
-- [ ] **F. Dopo.** Morganti torna capopalestra? Ossini apre il Ventidio Basso?
-
-**Mi servono da Jacopo, per partire da A e B:** chi sono quelli del comitato (quanti, che aspetto, chi li guida, che
-Pokémon usano); com'è fatto Gigi Morganti; i livelli (Riccio ha l'asso al 22).
+- [x] **Sprite dai fogli del 6/12 montati:** il comitato sulla mappa (Loredana, Fausto, Ivana, Elvio, Capriotti),
+  Russell Crowe (figura e sprite), e i Pokémon Moro, Anisetta, Cerqua, Superiore, Umito. Tutti rimpiccioliti a media.
+  Mancano: il comitato in lotta (foglio da cinque), Gigi Morganti, Quintanaro, Carpentrap e le altre specie.
+- [ ] **POSSIBILITÀ SEGNATA (Jacopo, 6/12: «per ora ok così, ma segnamoci questa possibilità»): rifare col metodo a
+  media gli sprite delle 39 specie montate prima del 6/12** (e le altre figure in lotta dai fogli: Hills, Riccio,
+  Bro, DJ, le otto classi, Oliver). I fogli ci sono già in `tools/piceno/fogli/sorgenti/`: non serve rigenerarli.
+  Prima un confronto prima/dopo in un'immagine sola, poi sceglie Jacopo.
+- [x] **D. L'arrivo ad Ascoli (6/12, Jacopo: «vai col passo D», «Morganti parla in ascolano»).** Fuori dalla
+  stazione di Porta Maggiore Morganti viene incontro e racconta; poi sul piazzale dello Squarcia c'è la gente della
+  festa con lui e il custode cambia battuta. **Provato:** funziona. **Miei:** le battute (l'ascolano di Morganti da
+  far rileggere), le tre persone della festa. **Provvisorio:** lo sprite di Morganti (un vecchio di Hoenn).
+- [ ] **E. La palestra dentro il campo (6/12, Jacopo: «si fa un percorso a 8 e poi appare Russell»).** Scritta:
+  arena vista da dentro (`SquarciaArena`), due siepi che fanno l'otto, il Moro all'incrocio, quattro gladiatori,
+  toccati i due capi dell'otto e tornati al Moro appare Russell Crowe (Quintanaro 27, Moro 27, Carpentrap 28) e dà
+  la terza medaglia. **Da provare:** nella prima ROM il cancello non lasciava entrare, corretto nel commit
+  `4d5cd0a45d`, prove da lanciare. **Miei:** «MEDAGLIA GLADIO», i nomi e le squadre dei gladiatori (25-26), tutte
+  le battute, l'accenno a Renato («un signore distinto, in villeggiatura») dopo la sconfitta, il disegno
+  essenziale dell'arena. **Provvisorio:** i gladiatori hanno figura e sprite del Cintura Nera di Hoenn; niente MT.
+- [ ] **F. Dopo.** Morganti torna capopalestra? Ossini apre il Ventidio Basso (forse la quarta)?
+- I numeri d'allenatore in prestito: finite le 52 reclute di Hoenn, ora si prendono i capi dei due team (5 liberi).
 
 **4. Testi**
 - [ ] Descrizioni delle mosse tagliate, le 62 abilità «ancora senza effetto», il dialetto (serve un ascolano).
