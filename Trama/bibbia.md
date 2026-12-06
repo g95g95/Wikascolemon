@@ -30,9 +30,16 @@ Tutto di Jacopo, dove non è scritto altro.
 - La scoperta viene da **Gigi Morganti**, amico di Bobby e alleato del protagonista.
 - Russell Crowe è il **terzo capopalestra**, al Campo Squarcia, tipo **Acciaio**.
 
-Aperto (domande mie, senza risposta): se col treno rotto si può comunque tornare a piedi (io proporrei di sì, con lo
-Squarcia chiuso finché i sabotatori non sono battuti); dove sta la stazione a mare; chi ha corrotto Russell Crowe e
-come; cosa succede a lui dopo la sconfitta; dove va Ossini nell'ordine.
+Risposte di Jacopo (6/12, sera):
+- Col treno rotto **si può comunque tornare ad Ascoli a piedi**.
+- **La stazione a mare è a San Benedetto.**
+- **Il capopalestra di prima era Gigi Morganti stesso, spodestato da Russell Crowe.** Morganti nel gioco non si
+  affronta mai.
+- Ossini: «lo vedremo, potrebbe essere quella immediatamente successiva» (la quarta).
+- Per tenere insieme tutto questo si potrebbero **aprire nuove aree del gioco ad Ascoli** (idea, da definire).
+
+Ancora aperto: chi ha corrotto Russell Crowe e come; cosa gli succede dopo la sconfitta (Morganti torna
+capopalestra?); quali aree nuove ad Ascoli.
 
 **Sibilla** esce dalla lista dei capipalestra (erano 9 per 8 posti) e diventa figura leggendaria
 dei Sibillini, in relazione con Pretalien (#150) e con "il picchio". [proposta]
