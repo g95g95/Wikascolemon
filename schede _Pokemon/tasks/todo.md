@@ -1,6 +1,8 @@
 # ▶ A CHE PUNTO SIAMO (12/12/2026)
 
-ROM: `pokemon-piceno.gba` del commit `8176521407` di `pokemon-piceno` (compilazione 48979508625; il commit dopo, `07444c7975`, tocca solo strumenti e manuale): **quindici prove su quindici** (le tredici di prima più `prova_sestieri.py` e `prova_quarta.py`), `controlli.py` e `raggiungibili.py` puliti.
+ROM: **`rom-nuova.gba`** del commit `3045e3c1b9` di `pokemon-piceno` (compilazione 48982983193; il commit dopo tocca solo una prova): **quindici prove su quindici**, `controlli.py` e `raggiungibili.py` puliti. **Non è ancora al posto di `pokemon-piceno.gba`**, che Jacopo aveva aperta in mGBA (è ferma a `8176521407`): chiuso mGBA, copiare `rom-nuova.gba` e `rom-nuova.sym` su `pokemon-piceno.gba` e `.sym`.
+
+**Corretto il 12/12 dopo che Jacopo ci è passato giocando:** la transenna dello Squarcia stava una riga sopra il varco e dal prato di fianco si aggirava (a inizio gioco si arrivava fra i selvatici al 23). Ora le soglie sono dentro il varco; `prova_comitato.py` prova anche dai due lati. Nella partita vera di Jacopo (`pokemon-piceno.sav`) lo Squarcia è già stato visitato: niente da sistemare, la transenna vale da adesso.
 
 **Fatto il 12/12 su richiesta di Jacopo** (le sue parole e le decisioni stanno in `Trama/bibbia.md` §1 ter):
 - [x] **Sfida dei sestieri**, lanciata da Gigi Morganti dopo la terza medaglia: sei cavalieri in giro per Ascoli,
