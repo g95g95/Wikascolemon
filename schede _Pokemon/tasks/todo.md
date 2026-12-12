@@ -1,6 +1,8 @@
 # ▶ A CHE PUNTO SIAMO (12/12/2026)
 
-ROM: **`rom-nuova.gba`** del commit `3045e3c1b9` di `pokemon-piceno` (compilazione 48982983193; il commit dopo tocca solo una prova): **quindici prove su quindici**, `controlli.py` e `raggiungibili.py` puliti. **Non è ancora al posto di `pokemon-piceno.gba`**, che Jacopo aveva aperta in mGBA (è ferma a `8176521407`): chiuso mGBA, copiare `rom-nuova.gba` e `rom-nuova.sym` su `pokemon-piceno.gba` e `.sym`.
+ROM: **`rom-nuova.gba`** del commit `b582d44127` di `pokemon-piceno` (compilazione 48989575684): **quindici prove su quindici**, `controlli.py` e `raggiungibili.py` puliti. **Non è ancora al posto di `pokemon-piceno.gba`**, che Jacopo aveva aperta in mGBA (è ferma a `8176521407`): chiuso mGBA, copiare `rom-nuova.gba` e `rom-nuova.sym` su `pokemon-piceno.gba` e `.sym`.
+
+**Confini sistemati il 12/12 (Jacopo: «un po' di problemi ai confini tra il centro e i due nuovi quartieri, tipo alberi tagliati»):** Porta Romana ora è alta come la Piazzarola (la siepe di fondo faceva uno scalino); le siepi di sopra e di sotto continuano da un quartiere all'altro senza tacca; chiusi l'angolo in alto a destra della Piazzarola e quello in basso a sinistra del Centro Storico, dove un albero di cornice restava senza tronco o senza punta. Resta com'era: il fiume di Borgo Solestà, visto dal Centro, finisce contro la siepe della Piazzarola.
 
 **Corretto il 12/12 dopo che Jacopo ci è passato giocando:** la transenna dello Squarcia stava una riga sopra il varco e dal prato di fianco si aggirava (a inizio gioco si arrivava fra i selvatici al 23). Ora le soglie sono dentro il varco; `prova_comitato.py` prova anche dai due lati. Nella partita vera di Jacopo (`pokemon-piceno.sav`) lo Squarcia è già stato visitato: niente da sistemare, la transenna vale da adesso.
 
