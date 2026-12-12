@@ -1,4 +1,53 @@
-# ▶ A CHE PUNTO SIAMO (6/12/2026)
+# ▶ A CHE PUNTO SIAMO (12/12/2026)
+
+ROM: `pokemon-piceno.gba` del commit `8176521407` di `pokemon-piceno` (compilazione 48979508625; il commit dopo, `07444c7975`, tocca solo strumenti e manuale): **quindici prove su quindici** (le tredici di prima più `prova_sestieri.py` e `prova_quarta.py`), `controlli.py` e `raggiungibili.py` puliti.
+
+**Fatto il 12/12 su richiesta di Jacopo** (le sue parole e le decisioni stanno in `Trama/bibbia.md` §1 ter):
+- [x] **Sfida dei sestieri**, lanciata da Gigi Morganti dopo la terza medaglia: sei cavalieri in giro per Ascoli,
+  ognuno col Quintanaro del suo sestiere (sei forme: stessa figura, altri colori, secondo tipo diverso).
+- [x] **Due zone nuove: Piazzarola e Porta Romana**, a ovest del Centro Storico, con erba alta, strumenti, una casa
+  aperta ciascuna.
+- [x] **De Vitis alla Piazzarola**, sulla via bassa: secondo incontro, squadra cresciuta.
+- [x] **Quarta palestra**: i boscaioli nel Teatro Ventidio Basso (quattro, più Tintorini sul palco che scappa); alla
+  Baracchetta delle Galline il «test» (la baracchetta viene giù), la lotta con Tintorini, il discorso di Renato;
+  Ossini a Sant'Emidio alle Grotte dà la quarta medaglia e manda da Remigio a San Giacomo.
+- [x] **Il viaggio in treno si vede** fra San Benedetto e Ascoli, nei due versi (il Jazz di fianco che corre nella valle).
+
+**Da rivedere con Jacopo: tutto questo è mio, lui ha dato solo l'ossatura.**
+- *Sestieri:* i nomi dei cavalieri (Polidoro, Corrado, Ottavio, Tullio, Vanni, Fabrizio), le squadre (liv. 28-30),
+  le battute, quale zona è di quale sestiere, il premio (Metalcoperta), le frasi di Morganti in ascolano (da far
+  rileggere a un parlante). **Il Quintanaro di base ora è Acciaio/Folletto** (forma Sant'Emidio): vale anche per
+  quello di Russell e del gladiatore Massimo, che prima era Acciaio puro.
+- *Piazzarola e Porta Romana:* le piante, le tabelle dell'erba (liv. 26-30), i personaggi, il vigile che dice che la
+  Salaria verso la montagna è chiusa da una frana.
+- *De Vitis:* squadra (Bracignale, Sciarpone, Ciclabile, 29-30) e battute: «Strappo della Piazzarola, 12 per cento /
+  SIGNORI! / IL CICLISMO», battuto «Z4 Z5....», dopo «Stasera Liegi-Bastogne-Liegi. / IL GRANDISSIMO CICLISMO».
+- *Boscaioli:* quanti sono, i nomi (Tarcisio, Nazzareno, Quinto, Settimio), le squadre Erba e Acciaio (31-33), le
+  battute; il teatro pieno di cataste di tronchi; la squadra di Tintorini (33-35, asso Segaccio).
+- *Renato:* **il discorso su Barbara d'Urso l'ho inventato io, come chiesto.** Gli ho dato un movente: odia il
+  rumore (lei ne è il simbolo, «pure le foglie fanno rumore», per questo via gli alberi). Se non torna con l'idea
+  di Jacopo si cambia solo il testo, in `tools/piceno/mappe/borgo_chiaro.inc`.
+- *Ossini:* tipo Normale (era la proposta della bibbia), squadra (Sorcione, Caita, Bovfint, Banconio, 33-36), le
+  battute da presentatore, il nome «MEDAGLIA RIBALTA»; non dà ancora una MT. Davanti alle Grotte, finché la scena
+  della baracchetta non è finita, sta un sacrestano (mio).
+- *Treno:* i disegni della scena (Jazz bianco e blu, colline, binario) sono miei; dura circa sei secondi.
+
+**Grafica provvisoria (figure e sprite di Hoenn, in attesa dei fogli di Jacopo):** i sei cavalieri (Domadraghi),
+i boscaioli e Tintorini (Montanaro), Renato (Gentiluomo), Ossini (Giornalista), il sacrestano (il nostro anziano).
+Porta Gemina, Fortezza Pia e chiesa dell'Annunziata riusano disegni di altre zone. Fogli che servirebbero: un
+cavaliere della Quintana (magari sei colori), un boscaiolo, Tintorini, Renato, Ossini.
+
+**Aperto:** il posto di Offida nell'ordine delle palestre; la quinta (Remigio, San Giacomo) e la strada per
+arrivarci; i fogli per la grafica provvisoria; il dialetto di Morganti da far rileggere.
+
+**Salvataggi di prova, rifatti il 12/12 su questa ROM:** `prova-sestieri.gba` (nuovo: Oliver sul piazzale dello
+Squarcia davanti a Morganti, tre medaglie, squadra al 29-31; da qui si giocano sestieri, De Vitis, teatro,
+baracchetta, Grotte), `prova-squarcia.gba` (inizio del terzo capitolo), `prova-lega.gba`. **Attenzione: rifacendoli
+ho sovrascritto `prova-squarcia.sav` e `prova-lega.sav` senza copiarli prima** (le altre volte finivano in
+`_scarico/salvataggi_prima*`): se Jacopo ci aveva giocato dopo il 6/12 sera, quei progressi sono persi; l'ultima
+copia è `_scarico/salvataggi_prima_3` (6/12, 21:46). `pokemon-piceno.sav`, la partita vera, non è stata toccata.
+
+# ▶ Il punto di prima (6/12/2026)
 
 ROM: `pokemon-piceno.gba` del commit `7a70f76dbf` di `pokemon-piceno` (compilazione 47698239432): **tredici prove su
 tredici**, `controlli.py` e `raggiungibili.py` puliti. `prova-lega.gba` rifatta su questa ROM; **`prova-squarcia.gba` è rimasta a `ca060639e4`** (il file era aperto,

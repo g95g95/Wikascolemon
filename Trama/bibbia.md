@@ -10,9 +10,9 @@ wiki. Le voci marcate **[proposta]** sono scelte mie da confermare; il resto vie
 | 1 | **Castel di Lama**, ex bar Free Spirit | Daniele di Colli → **Daniel Hills** | Veleno | L14 | In combutta con l'organizzazione. Dalla trama. |
 | 2 | **Costa** (San Benedetto), lo Jonathan | Ricci il Balneare → **Riccio** | Acqua | L20 | Agguato sventato, Fifa Security. Dalla trama. |
 | 3 | **Ascoli**, Campo Squarcia (Quintana) | Russell Crowe → **Il Gladiatore** | Acciaio | L28 | **Terza palestra, luogo e tipo confermati da Jacopo il 6/12/2026** (vedi §1 bis). Quintanaro, Moro, Carpentrap: [proposta]. |
-| 4 | **Ascoli**, Teatro Ventidio Basso | Ossini | Normale | L24 | Non è più la terza: posto nell'ordine da decidere. Tipo e «chiuso per riprese» [proposta]. |
-| 5 | **Offida**, Teatro Serpente Aureo | Neri Marcorè → **Nero Marcoré** | Erba | L32 | Segaccio, Cerqua, Ca'ità. [proposta] |
-| 6 | **Valle Castellana / San Giacomo** | Remigio → **Remigio** | Roccia | L36 | Ci si arriva salendo; sottotrama "Twin Peaks" con l'Ombra di San Giacomo (Parolisi). [proposta tipo] |
+| 4 | **Ascoli**, Teatro Ventidio Basso, poi Sant'Emidio alle Grotte | Ossini | Normale | da decidere | **Quarta (Jacopo, 12/12/2026):** il teatro è usurpato dai cattivi, Ossini si è rifugiato a Sant'Emidio alle Grotte (vedi §1 ter). Tipo [proposta]. |
+| da decidere (era la 5) | **Offida**, Teatro Serpente Aureo | Neri Marcorè → **Nero Marcoré** | Erba | L32 | Segaccio, Cerqua, Ca'ità. [proposta] |
+| 5 (Jacopo, 12/12/2026; qui era la 6) | **Valle Castellana / San Giacomo** («Twin Peaks») | Remigio → **Remigio** | Roccia | L36 | Ci si arriva salendo; sottotrama "Twin Peaks" con l'Ombra di San Giacomo (Parolisi). [proposta tipo] |
 | 7 | **Acquasanta Terme** | Claver Gold → **Clavio Oro** | Buio | L40 | Felignoto, Notaiax, Mixaro. [proposta] |
 | 8 | **Polesio, sul Monte dell'Ascensione**, grotta di Santa Polisia | Santa Polisia → **Polisia** | Folletto/Psico | L44 | "In là nel gioco"; la grotta della santa è a Polesio, dove villeggia Di Silvestro: l'ottava palestra e l'antagonista condividono il luogo. [proposta] |
 
@@ -40,6 +40,47 @@ Risposte di Jacopo (6/12, sera):
 
 Ancora aperto: chi ha corrotto Russell Crowe e come; cosa gli succede dopo la sconfitta (Morganti torna
 capopalestra?); quali aree nuove ad Ascoli.
+
+## 1 ter. Dopo la terza medaglia: la sfida dei sestieri e la quarta palestra (Jacopo, 12/12/2026)
+
+Di Jacopo, dove non è scritto altro.
+- **La sfida dei sestieri.** Dopo la palestra di Russell Crowe c'è una sfida in cui si affrontano tutti i sestieri:
+  ognuno ha il suo Quintanaro. La indica **Gigi Morganti**. Si combatte **in giro per Ascoli**, ogni cavaliere nel
+  suo sestiere. **Nel gioco dal 12/12** (vedi il piano): sei cavalieri, le sei forme di Quintanaro della scheda, e
+  due zone nuove, **Piazzarola** e **Porta Romana**. Nomi, squadre, battute, premio e le due zone sono miei.
+- **Ascoli si allarga** con altre zone, guardando la wiki. Fatte le due dei sestieri che mancavano; altre da decidere.
+- **Poi si apre la quarta palestra.** Scelta di Jacopo fra le sue due strade: **il teatro usurpato**. Al Ventidio
+  Basso si trovano dei cattivi, li si sconfigge, e poi si va a **Sant'Emidio alle Grotte, dove si è rifugiato
+  Ossini**.
+- **I cattivi sono dei boscaioli** (Jacopo, 12/12, più tardi; la mia proposta della troupe televisiva è scartata).
+  Progettano di **abbattere gli alberi attorno ad Ascoli e stoccarli nel Ventidio Basso**.
+- Sconfitti i boscaioli, **il loro capo Tintorini scappa alla Baracchetta delle Galline di Borgo Chiaro**.
+- **Alla baracchetta si trovano Tintorini e Renato**, che **abbattono la Baracchetta delle Galline**. Lì **Renato
+  parla a Oliver per la prima volta**: **non si lotta con lui, parla e poi se ne va**. Fa **un discorso delirante su
+  Barbara d'Urso** (come in un suo famoso vocale) e **lascia capire che Ossini si è rifugiato a Sant'Emidio alle
+  Grotte**.
+- Quello che succede attorno alla quarta palestra **prepara la parte dopo della trama**.
+- **La quinta palestra è Remigio, a San Giacomo / «Twin Peaks».**
+
+Risposte di Jacopo (12/12): abbattere la baracchetta è **un test** dei boscaioli (la prova generale del taglio);
+**Tintorini si affronta**; il discorso di Renato **per ora lo invento io**; **la quarta medaglia si vince alle
+Grotte, battendo Ossini**.
+
+Altre due richieste di Jacopo (12/12, mentre lavoravo):
+- **Durante il giro dei sestieri c'è un nuovo incontro con De Vitis, alla Piazzarola.** Il ciclista della salita
+  record di Maltignano ritorna, con la squadra cresciuta. Squadra e battute nuove sono mie, sul calco delle sue.
+- **Il viaggio in treno fra San Benedetto e Ascoli si vede**, con un'animazione come quella del Supertreno fra
+  Johto e Kanto, in tutti e due i versi.
+
+**Nel gioco dal 12/12** (dettagli e scelte mie da rivedere in cima al piano, `schede _Pokemon/tasks/todo.md`):
+quattro boscaioli fra le cataste nel Ventidio Basso e Tintorini sul palco, che scappa; alla baracchetta il «test»,
+la lotta con Tintorini e il discorso di Renato; Ossini alle Grotte dà la quarta medaglia e manda verso San Giacomo,
+da Remigio. Il discorso di Renato (inventato da me, come chiesto): odia il **rumore**, e Barbara d'Urso ne è il
+simbolo; per questo vuole togliere gli alberi («pure le foglie fanno rumore»); di Ossini dice che «s'è andato a
+nascondere sotto terra, fra i santi, di là dal fiume». **Il movente del rumore è una mia proposta**: se a Jacopo
+non torna con quello che ha in mente per Renato, si riscrive solo il testo.
+
+Ancora aperto: il posto di Offida nell'ordine, ora che Remigio è quinto.
 
 **Sibilla** esce dalla lista dei capipalestra (erano 9 per 8 posti) e diventa figura leggendaria
 dei Sibillini, in relazione con Pretalien (#150) e con "il picchio". [proposta]
