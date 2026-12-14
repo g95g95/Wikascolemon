@@ -12,6 +12,13 @@ ROM: **`rom-nuova.gba`** del commit `9e323a5a88` di `pokemon-piceno` (compilazio
   - **Dodici allenatori** (3 alle Piagge, 4 nel Bosco, 5 sull'ultima salita, livelli 31-35), **Pokémon dell'erba alta** per zona (30-36: Favette, Camusci, Peccio, Lupitte, Tramonto, Sparpagghjo, Paguremo, Pulcidoro, Cucu, Totera, Geotrito, Caciara, Pito, Peto, Trecaciare), **sei strumenti**. Tutto mio: la tabella è `SELVATICI` in `tools/piceno/salita.py`.
   - **Il rifugio di Colle San Marco cura** ed è punto di ripartenza.
   - **I vigili di Porta Cartara spariscono con la quarta medaglia.**
+- **14/12, correzioni dalla partita di Jacopo (dall'inizio fino a Campo Squarcia).** Sue parole: «Rivedere gli sprite di un po di pokemon / anche gli sprite piccoli (schermata cambia pokemon) / A castel di lama sotto la ferrovia si intravedono le cime degli alberi / Nice-dice parlano come se fossero una coppia ma è solo un personaggio nell'overworld / Porto un po più grande e meno "grossolano" nei disegni a san benedetto / I saluti di fine demo vanno messi più avanti ora / fare interni stazione sbt». Commit `9944b7f865` di `pokemon-piceno`, **compilato ma senza ROM scaricabile: lo spazio degli Artifacts di GitHub è pieno** (39 compilazioni, 742 MB); finché non si libera (cancellare i vecchi o cambiare il workflow: lo decide Jacopo) niente prove in gioco. Controlli sulle mappe: 0 cose da guardare, tutti raggiungibili.
+  - **Sprite (grandi e piccoli): in attesa.** Non so quali: `tasks/sprite_da_rivedere.png` nel gioco ha tutte le specie numerate (fronte, retro, icona); Jacopo dice i numeri e rifà i fogli.
+  - **Castel di Lama:** muretto lungo la ferrovia (riga 4). Mia la soluzione. Lo stesso difetto c'è a Maltignano, Marino, Monticelli, Oasi, Porta Maggiore, Spinetoli: non toccati.
+  - **Nice e Dice, Lia e Mia:** due figure sulla mappa.
+  - **Porto di San Benedetto:** banchina, due moli, pontile, faro, scogliera, cinque pescherecci ridisegnati (rossi e blu), tre barche, bitte, cassette e reti. Disposizione e disegni miei.
+  - **Saluto di fine demo:** dopo Remigio (quinta medaglia), con «Cinque medaglie». Mio il punto scelto.
+  - **Stazione di San Benedetto:** interno con bigliettaio e tre viaggiatori. Battute mie.
 - **Mancano:** l'Ombra di San Giacomo (Parolisi) e l'interno del Panorama; allievi nella palestra di Remigio; una MT da Remigio; i fogli di Remigio; le cinque zone sulla cartina e nella guida (`cartina.py`, `documenta.py`); la neve.
 - La mappa intera ridisegnata: `pokemon-piceno/tasks/mappa_intera.png` (23 zone).
 
