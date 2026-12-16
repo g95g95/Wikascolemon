@@ -2505,6 +2505,85 @@
     "dex": "Dopo la pioggia si arrampica sui muretti di travertino, da cui è quasi indistinguibile. Se cade e si cappotta, impiega anche quaranta minuti a rigirarsi: senza fretta e senza vergogna.",
     "wiki": "../ciammarica.html"
   },
+  "cianghetta": {
+    "number": 137,
+    "name": "Cianghetta",
+    "types": [
+      "Buio"
+    ],
+    "base": [
+      55,
+      85,
+      50,
+      35,
+      55,
+      110
+    ],
+    "catchRate": 190,
+    "expYield": 110,
+    "growth": "medio-veloce",
+    "learnset": [
+      [
+        1,
+        "azione"
+      ],
+      [
+        1,
+        "colpocoda"
+      ],
+      [
+        5,
+        "turbosabbia"
+      ],
+      [
+        8,
+        "inseguimento"
+      ],
+      [
+        12,
+        "attacco_rapido"
+      ],
+      [
+        16,
+        "sgambetto"
+      ],
+      [
+        20,
+        "colpo_basso"
+      ],
+      [
+        24,
+        "ruzzolone"
+      ],
+      [
+        29,
+        "provocazione"
+      ],
+      [
+        34,
+        "agilita"
+      ],
+      [
+        39,
+        "sbigoattacco"
+      ],
+      [
+        45,
+        "sgranocchio"
+      ]
+    ],
+    "evolution": null,
+    "category": "Pokémon Sgambetto",
+    "abilities": [
+      "Zampa in Mezzo (prima)",
+      "Fugafacile (seconda)",
+      "Burla (speciale)"
+    ],
+    "height": "0,4 m",
+    "weight": "3,8 kg",
+    "dex": "Conosce ogni curva della salita di Maltignano. Allunga la gamba di dietro quando passa qualcuno, e ridacchia. I ciclisti danno la colpa alle buche.",
+    "wiki": "../cianghetta.html"
+  },
   "ciccharizard": {
     "number": 50,
     "name": "Ciccharizard",

@@ -2435,6 +2435,67 @@
     },
     "description": "Raffica d'insetti che può ridurre la Velocità."
   },
+  "inseguimento": {
+    "name": "Inseguimento",
+    "type": "Buio",
+    "category": "Fisico",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "effect": null,
+    "description": ""
+  },
+  "sgambetto": {
+    "name": "Sgambetto",
+    "type": "Buio",
+    "category": "Fisico",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "effect": null,
+    "description": ""
+  },
+  "colpo_basso": {
+    "name": "Colpo Basso",
+    "type": "Lotta",
+    "category": "Fisico",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "effect": null,
+    "description": "la potenza dipende dal peso del bersaglio."
+  },
+  "ruzzolone": {
+    "name": "Ruzzolone",
+    "type": "Buio",
+    "category": "Fisico",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "effect": null,
+    "description": "Buio, fisica, 50: la potenza raddoppia se la Velocità del bersaglio è stata ridotta."
+  },
+  "sgranocchio": {
+    "name": "Sgranocchio",
+    "type": "Buio",
+    "category": "Fisico",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "effect": {
+      "kind": "stat",
+      "target": "enemy",
+      "stat": "defense",
+      "stages": -1,
+      "chance": 20
+    },
+    "description": "Un morso che può abbassare la Difesa avversaria."
+  },
   "sgomento": {
     "name": "Sgomento",
     "type": "Spettro",
@@ -3264,23 +3325,6 @@
     "effect": null,
     "description": "Energia della terra scatenata in un'esplosione."
   },
-  "sgranocchio": {
-    "name": "Sgranocchio",
-    "type": "Buio",
-    "category": "Fisico",
-    "power": 80,
-    "accuracy": 100,
-    "pp": 15,
-    "priority": 0,
-    "effect": {
-      "kind": "stat",
-      "target": "enemy",
-      "stat": "defense",
-      "stages": -1,
-      "chance": 20
-    },
-    "description": "Un morso che può abbassare la Difesa avversaria."
-  },
   "occhioni_teneri": {
     "name": "Occhioni teneri",
     "type": "Folletto",
@@ -3801,17 +3845,6 @@
     "priority": 0,
     "effect": null,
     "description": "Buio, stato, suono: aumenta l'Attacco di un livello a tutti i Pokémon della squadra in campo; in doppio, l'alleato ottiene un livello aggiuntivo."
-  },
-  "inseguimento": {
-    "name": "Inseguimento",
-    "type": "Buio",
-    "category": "Fisico",
-    "power": 40,
-    "accuracy": 100,
-    "pp": 20,
-    "priority": 0,
-    "effect": null,
-    "description": ""
   },
   "attacco_notturno": {
     "name": "Attacco Notturno",

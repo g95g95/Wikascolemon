@@ -72,7 +72,7 @@ Determina il **numero di Pokédex**. Il dex è **uno solo — il Pokédex del Pi
 | #132-#133 | Camuscì → Ornàta ✅ — il camoscio appenninico reintrodotto sui Sibillini nel 2008 (Roccia → Roccia/Ghiaccio, evolve con la Pietra Gelo del Lago di Pilato; Scalaroccia della regione) |
 | #134-#135 | Geotritò → Sandrago ✅ — il geotritone senza polmoni dei castagneti di Acquasanta e il drago tollerato nella Grotta di Sant'Angelo sul Salinello (Drago → Drago/Roccia, evolve al 32) |
 | #136 | Saladì ✅ — Palazzo Saladini Pilastri di Ascoli, restaurato e «restituito alla città» (Roccia/Folletto, non si evolve: cambia forma allo scambio, Chiusa → Aperta; era #138 fino al 30/10/2026) |
-| #137 | Libero (Tamburlà, annunciato, non ancora arrivato) |
+| #137 | Cianghetta ✅ — lo sgambetto della salita di Maltignano (Buio, specie singola) |
 | #138 | Cocchia ✅ — la cocchia, la crosta del pane tenuta da parte (Fuoco, evolve in Lu Pà al livello 20 con affetto alto) |
 | #139 | Lu Pà ✅ — la pagnotta del forno «L'assalto ai forni» di via De Gasperi ad Ascoli, con il lenzuolo (Fuoco/Lotta, evoluzione di Cocchia) |
 | #140 | Tertùre ✅ — il bastone d'ulivo di Canala, quarto elemento della linea di Zurriò (Erba/Lotta, non si evolve) |
