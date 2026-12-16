@@ -4,10 +4,11 @@
   window.PokemonAscoliMaps.maltignano = {
     width: 57, height: 50, name: 'Maltignano', baseTile: 'erba', levelRange: [7, 10],
     encounterTable: [
-      { species: 'cignalo', minLevel: 7, maxLevel: 10, weight: 35 },
-      { species: 'pefna', minLevel: 7, maxLevel: 10, weight: 30 },
-      { species: 'sorci', minLevel: 7, maxLevel: 9, weight: 20 },
-      { species: 'zanzi', minLevel: 8, maxLevel: 10, weight: 15 }
+      { species: 'cignalo', minLevel: 7, maxLevel: 10, weight: 30 },
+      { species: 'pefna', minLevel: 7, maxLevel: 10, weight: 20 },
+      { species: 'sorci', minLevel: 7, maxLevel: 9, weight: 15 },
+      { species: 'zanzi', minLevel: 8, maxLevel: 10, weight: 15 },
+      { species: 'cianghetta', minLevel: 7, maxLevel: 10, weight: 20 }
     ],
     roads: [
       // base ovest/est sulla fascia obbligata (righe 54-57), da cui parte la salita

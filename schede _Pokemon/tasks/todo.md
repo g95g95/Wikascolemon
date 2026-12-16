@@ -1,4 +1,10 @@
-# ▶ A CHE PUNTO SIAMO (12/12/2026)
+# ▶ A CHE PUNTO SIAMO (16/12/2026)
+
+**16/12, Cianghetta #137 nella wiki e nella ROM (Jacopo: «Mettila nella rom»).** ROM del commit `e2c3963c07` di `pokemon-piceno` (compilazione 49833837780), **17 prove su 17** (la nuova è `prova_cianghetta.py`), installata in `pokemon-piceno.gba` e `rom-nuova.gba`; la precedente e il salvataggio sono in `_scarico/rom_prima_del_16_12/`. Il salvataggio di Jacopo si apre uguale (squadra, mosse, posizione).
+- Nell'erba di Maltignano al 7-10, 20% degli incontri (Cignalò dal 35 al 30, Pef'na dal 30 al 20, Sorcì dal 20 al 15). **Mie** le percentuali, il verso (Sneasel) e Sgambetto (60/100/20, solo danno), che era «Da decidere».
+- Zampa in Mezzo e Ruzzolone hanno il loro effetto nel motore.
+- [ ] Retro provvisorio, ridipinto da me dal fronte: manca il foglio fronte e retro di Jacopo.
+- [ ] **Il Pokédex nel salvataggio è pieno:** un'altra specie sposterebbe la struttura dei salvataggi (vedi il manuale). La guida al gioco non è aggiornata con Cianghetta.
 
 ROM: **`rom-nuova.gba`** del commit `9e323a5a88` di `pokemon-piceno` (compilazione 49059191947); `pokemon-piceno.gba` è al commit `79102f010e` (San Giacomo ancora nella prima versione: da sostituire a mGBA chiuso; la vecchia ROM e il salvataggio sono in `_scarico/rom_prima_del_13_12/`); 16 prove su 16 (la sedicesima è `prova_salita.py`): **quindici prove su quindici**, `controlli.py` e `raggiungibili.py` puliti. **Non è ancora al posto di `pokemon-piceno.gba`**, che Jacopo aveva aperta in mGBA (è ferma a `8176521407`): chiuso mGBA, copiare `rom-nuova.gba` e `rom-nuova.sym` su `pokemon-piceno.gba` e `.sym`.
 
@@ -1174,7 +1180,7 @@ ufficiali scritte con un nome che non è quello italiano.
 | Roccia tagliente (Bracignale) | **Pietrataglio** (wiki 10 PP, ufficiale 5) | idem, correggendo i PP |
 | Palla Ferro (Sammarò) | 130/100/5 Acciaio: i numeri di **Ferrorullo** (che però fallisce senza un campo attivo) | Da decidere |
 | Sfuriata (Mixaro) | Buio, speciale, 80/100/10: quasi **Neropulsar** (15 PP) | Da decidere |
-| Sgambetto (Maranzino, Coperto) | Buio, fisico, 60/100/20: nessuna uguale (Furto, MT46, ha 25 PP e ruba) | Da decidere |
+| Sgambetto (Maranzino, Coperto) | Buio, fisico, 60/100/20: nessuna uguale (Furto, MT46, ha 25 PP e ruba) | Creata nuova il 16/12, solo danno |
 | Coraggio (Vecciandò) | Lotta, fisico, 70/100/20: nessuna uguale (Breccia, MT31, è 75/100/15) | Da decidere |
 | Ognimossa (7 specie di vigna e orto) | Normale, fisico, 50/100/20: nessuna uguale | Da decidere |
 | Facilotto (Totera) | Normale, stato, 20 PP: non si capisce cosa sia | Da decidere |
