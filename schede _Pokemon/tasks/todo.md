@@ -4,7 +4,8 @@
 - Nell'erba di Maltignano al 7-10, 20% degli incontri (Cignalò dal 35 al 30, Pef'na dal 30 al 20, Sorcì dal 20 al 15). **Mie** le percentuali, il verso (Sneasel) e Sgambetto (60/100/20, solo danno), che era «Da decidere».
 - Zampa in Mezzo e Ruzzolone hanno il loro effetto nel motore.
 - [ ] Retro provvisorio, ridipinto da me dal fronte: manca il foglio fronte e retro di Jacopo.
-- [ ] **Il Pokédex nel salvataggio è pieno:** un'altra specie sposterebbe la struttura dei salvataggi (vedi il manuale). La guida al gioco non è aggiornata con Cianghetta.
+- [ ] **Il Pokédex nel salvataggio è pieno:** un'altra specie sposterebbe la struttura dei salvataggi (vedi il manuale).
+- [x] **16/12 sera, «Aggiorna tutto» (Jacopo):** guida e presentazione rigenerate (cinque medaglie, 23 zone, Cianghetta), PDF nella radice della wiki con le copie del 28/11 accanto; le cinque zone della salita sulla cartina del gioco, vista a schermo da San Giacomo e dalle Piagge. ROM del commit `4a870a352e` (compilazione 49842641409), **17 prove su 17**, installata in `pokemon-piceno.gba` e `rom-nuova.gba`; quella di prima e il salvataggio in `_scarico/rom_prima_del_16_12_sera/`.
 
 ROM: **`rom-nuova.gba`** del commit `9e323a5a88` di `pokemon-piceno` (compilazione 49059191947); `pokemon-piceno.gba` è al commit `79102f010e` (San Giacomo ancora nella prima versione: da sostituire a mGBA chiuso; la vecchia ROM e il salvataggio sono in `_scarico/rom_prima_del_13_12/`); 16 prove su 16 (la sedicesima è `prova_salita.py`): **quindici prove su quindici**, `controlli.py` e `raggiungibili.py` puliti. **Non è ancora al posto di `pokemon-piceno.gba`**, che Jacopo aveva aperta in mGBA (è ferma a `8176521407`): chiuso mGBA, copiare `rom-nuova.gba` e `rom-nuova.sym` su `pokemon-piceno.gba` e `.sym`.
 
@@ -26,7 +27,7 @@ ROM: **`rom-nuova.gba`** del commit `9e323a5a88` di `pokemon-piceno` (compilazio
   - **Porto di San Benedetto:** banchina, due moli, pontile, faro, scogliera, cinque pescherecci ridisegnati (rossi e blu), tre barche, bitte, cassette e reti. Disposizione e disegni miei.
   - **Saluto di fine demo:** dopo Remigio (quinta medaglia), con «Cinque medaglie». Mio il punto scelto.
   - **Stazione di San Benedetto:** interno con bigliettaio e tre viaggiatori. Battute mie.
-- **Mancano:** l'Ombra di San Giacomo (Parolisi) e l'interno del Panorama; allievi nella palestra di Remigio; una MT da Remigio; i fogli di Remigio; le cinque zone sulla cartina e nella guida (`cartina.py`, `documenta.py`); la neve.
+- **Mancano:** l'Ombra di San Giacomo (Parolisi) e l'interno del Panorama; allievi nella palestra di Remigio; una MT da Remigio; i fogli di Remigio; la neve.
 - La mappa intera ridisegnata: `pokemon-piceno/tasks/mappa_intera.png` (23 zone).
 
 **Confini sistemati il 12/12 (Jacopo: «un po' di problemi ai confini tra il centro e i due nuovi quartieri, tipo alberi tagliati»):** Porta Romana ora è alta come la Piazzarola (la siepe di fondo faceva uno scalino); le siepi di sopra e di sotto continuano da un quartiere all'altro senza tacca; chiusi l'angolo in alto a destra della Piazzarola e quello in basso a sinistra del Centro Storico, dove un albero di cornice restava senza tronco o senza punta. **Il fiume di Borgo Solestà ora continua nella Piazzarola** (Jacopo: «sistema il difetto del fiume e della siepe»): scende lungo il lato est, con un ponte di pietra sulla via alta; a est resta una striscia di prato con la Super Pozione. **Miei:** il tracciato, il ponte, due alberi tolti, due macchie d'erba più strette, la via bassa che si ferma prima del fiume.
