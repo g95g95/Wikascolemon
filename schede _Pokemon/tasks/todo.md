@@ -1,5 +1,25 @@
 # ▶ A CHE PUNTO SIAMO (16/12/2026)
 
+## ▶ 17/12: RITOCCHI DALLA PARTITA DI JACOPO, FATTI
+
+Segnalati il 16/12 sera giocando; «Vai avanti con le modifiche che ho chiesto» (17/12). ROM del commit `868b8356d4` di `pokemon-piceno` (compilazione 50058169011), **18 prove su 18** (la nuova è `prova_ritocchi.py`), installata in `pokemon-piceno.gba` e `rom-nuova.gba`; la precedente e i salvataggi sono in `_scarico/rom_prima_del_17_12/` (quella senza le ombre in `rom_prima_delle_ombre/`). Il salvataggio di Jacopo delle 11:43 si apre nello stesso punto. `prova_palestre.py` è fallita una volta sulla prima compilazione (dopo la lotta con Nando non entrava a Castel di Lama) e poi è passata cinque volte su cinque: causa non trovata.
+
+- [x] **Confine Borgo Solestà / Centro Storico.** Causa: venendo dalla Piazzarola vicino alla siepe, il gioco copiava nella mappa nuova anche le celle vuote di quella di prima e le disegnava come alberi sul fiume. Corretto in `src/fieldmap.c`. In più Borgo Solestà e Piazzarola ora confinano, così il fiume continua (con uno scalino: non cade sulle stesse colonne). **Mio** il confine nuovo. Il taglio netto fra prato e selciato è rimasto.
+- [x] **Il Moro:** Oliver ci passa dietro, Russell appare davanti in (18, 14). **Mio:** Oliver scende da solo di fronte a lui prima che appaia.
+- [x] **Panchine** e altri arredi sul terreno vero, in tutte le zone: `edifici.py` fa una copia del pezzo per ogni terreno chiesto in `fondi_arredi.json`. Se `porta_mappa.py` dice «terreno sbagliato», rilanciare `edifici.py` e poi la zona.
+- [x] **Tronchi del Ventidio Basso** ridisegnati (`catasta()` in `mobili.py`): in Smeraldo non ce n'erano di pronti.
+- [x] **Amicizia in lotta:** voce AMICIZIA nelle OPZIONI, spenta di partenza anche nei salvataggi di prima. Accesa valgono le regole di serie (da 180 resiste a 1 PS, da 220 guarisce dagli status e prende più esperienza, a 255 più brutti colpi). Le evoluzioni non cambiano. Le righe del menu sono alte 14 invece di 16.
+- [x] **Scena della Baracchetta:** con chiunque dei due si parli, dialogo fra Tintorini e Renato, test e crollo, lotta, discorso di Renato. **Mie** le battute del dialogo.
+- [x] **Perché i boscaioli abbattono gli alberi:** solo la prova; tolte le foglie dal discorso di Renato. Il rumore resta per Barbara d'Urso e Ossini.
+- [x] **Confine nord di Borgo Chiaro:** siepe continua, la strada si ferma prima. Tolto il cartello «Borgo Solestà», che indicava una zona che di là non c'è. **Scelte mie.**
+- [x] **Sprite del Moro:** tolto il pezzetto staccato (era la palla del mazzafrusto del retro, entrata nel ritaglio).
+
+- [x] **Ombra in lotta** (Jacopo: «abbassa l'ombra»): mancava a tutti i nostri Pokémon e cadeva a metà dello sprite. Ora altezza, centro e larghezza si ricavano da ogni sprite con `tools/piceno/ombre.py` (da rilanciare quando cambia un fronte; `porta_pokedex.py` lo usa da sé). Viste in lotta Moro, Lupa, Cavedòne e Zanzi.
+
+**Aperte**
+- [ ] **Pezzetti staccati al bordo** in altri fronti, trovati da un conto: Bovfint, Cometella, Dehor, Favalanciata, Felignoto, Lupitte, Tuffito; in lotta se ne vede uno accanto a Lupa. Alcuni possono essere voluti. Con la revisione a gruppi.
+- [ ] **Retro di Cavedòne:** guarda dalla parte opposta all'avversario. Con la revisione a gruppi.
+
 **16/12, Cianghetta #137 nella wiki e nella ROM (Jacopo: «Mettila nella rom»).** ROM del commit `e2c3963c07` di `pokemon-piceno` (compilazione 49833837780), **17 prove su 17** (la nuova è `prova_cianghetta.py`), installata in `pokemon-piceno.gba` e `rom-nuova.gba`; la precedente e il salvataggio sono in `_scarico/rom_prima_del_16_12/`. Il salvataggio di Jacopo si apre uguale (squadra, mosse, posizione).
 - Nell'erba di Maltignano al 7-10, 20% degli incontri (Cignalò dal 35 al 30, Pef'na dal 30 al 20, Sorcì dal 20 al 15). **Mie** le percentuali, il verso (Sneasel) e Sgambetto (60/100/20, solo danno), che era «Da decidere».
 - Zampa in Mezzo e Ruzzolone hanno il loro effetto nel motore.
@@ -1582,8 +1602,8 @@ funzioni, resta come banco di prova e come sorgente dei dati.
 **Dove sta tutto**
 - Repository privato: https://github.com/JacopoCiccoianni/pokemon-piceno (ramo `master`; Giulio,
   `g95g95`, invitato il 16/11 con permesso di scrittura: deve ancora accettare).
-- Copia locale: `C:\Users\39329\Coding\pokemon-piceno` (remoto `upstream` = expansion, `origin` = il nostro).
-- ROM dell'ultima compilazione: `C:\Users\39329\Coding\pokemon-piceno\pokeemerald.gba` (ignorata da git).
+- Copia locale: `C:\Users\39329\Desktop\Coding\pokemon-piceno` (remoto `upstream` = expansion, `origin` = il nostro).
+- ROM dell'ultima compilazione: `C:\Users\39329\Desktop\Coding\pokemon-piceno\pokeemerald.gba` (ignorata da git).
 - mGBA 0.10.5: `C:\Program Files\mGBA\mGBA.exe`. Tasti: frecce, X = A, Z = B, Invio = Start.
 - Porymap 6.3.1: `%LOCALAPPDATA%\Programs\porymap\porymap.exe` (mappa nel gruppo `gMapGroup_Piceno`).
 - Strumenti nostri, tutti in `tools/piceno/` del repo: `porta_pokedex.py` (specie, mosse, abilità),

@@ -79,6 +79,8 @@ da Remigio. Il discorso di Renato (inventato da me, come chiesto): odia il **rum
 simbolo; per questo vuole togliere gli alberi («pure le foglie fanno rumore»); di Ossini dice che «s'è andato a
 nascondere sotto terra, fra i santi, di là dal fiume». **Il movente del rumore è una mia proposta**: se a Jacopo
 non torna con quello che ha in mente per Renato, si riscrive solo il testo.
+**17/12, Jacopo: per gli alberi «andrebbe bene anche solo il test»**: il movente del rumore per il taglio va tolto
+(nel gioco è ancora da fare, vedi il piano).
 
 Ancora aperto: il posto di Offida nell'ordine, ora che Remigio è quinto.
 
