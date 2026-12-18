@@ -2,7 +2,7 @@
 
 ## ▶ 18/12: SALITA RIFATTA, ALBERGO IN TRE STANZE, TRE CACIARE
 
-Chiesto da Jacopo il 18/12. ROM del commit `252544063a` di `pokemon-piceno` (compilazione 50333267369), ****18 prove su 18** (`prova_salita.py` riscritta sul giro nuovo)**, `controlli.py` e `raggiungibili.py` puliti; installata in `pokemon-piceno.gba` e `rom-nuova.gba`; la precedente e il salvataggio delle 16:12 sono in `_scarico/rom_prima_del_18_12/`. Il dettaglio tecnico è nel manuale («La salita rifatta (18/12)»).
+Chiesto da Jacopo il 18/12. ROM del commit `962a485b53` di `pokemon-piceno` (compilazione 50351027732). **18 prove su 18** sulla compilazione di prima (`252544063a`, con `prova_salita.py` riscritta sul giro nuovo); poi sono cambiate solo le battute sul bando, e su quest'ultima ho rifatto `prova_salita.py` e `prova_base.py`; `controlli.py` e `raggiungibili.py` puliti; installata in `pokemon-piceno.gba` e `rom-nuova.gba`; la precedente e il salvataggio delle 16:12 sono in `_scarico/rom_prima_del_18_12/`. Il dettaglio tecnico è nel manuale («La salita rifatta (18/12)»).
 
 **Il salvataggio di Jacopo** (San Giacomo 38, 11) si apre e Oliver si muove, ma San Giacomo è cambiata sotto di lui: finché non entra in una porta vede la mappa di prima. Ora è sul prato accanto all'Hotel Panorama.
 
@@ -14,8 +14,8 @@ Chiesto da Jacopo il 18/12. ROM del commit `252544063a` di `pokemon-piceno` (com
 - [x] **Albergo Remigio in tre stanze**, sulle foto vere trovate in rete (sala rivestita di legno con le tovaglie bianche e il camino, bancone lungo con gli sgabelli, reception): hall, bar, sala ristorante, una dietro l'altra. **Mio** l'arredo.
 - [x] **Gli stagionali si affrontano dentro l'albergo:** Sara (portiera, nella hall), Mirko (barista), Loris (cameriere) e Ezio (cuoco) in sala; classe STAGIONALE. **Miei:** nomi, mestieri, squadre (livelli 33-34), battute, figure in lotta e sprite presi da Smeraldo.
 - [x] **La moglie di Remigio** in fondo alla sala: lotta (Camusci 34, Paguremo 35, Travertorre 35) e dice che Remigio è al Rifugio Tre Caciare. **Miei:** resta senza nome (in lotta «MOGLIE DI REMIGIO»), la squadra, le battute, la figura (la signora anziana di Smeraldo).
-- [x] **Tre Caciare** (Jacopo ha scelto «zona + interno»): zona nuova sopra San Giacomo, con le tre caciare di pietra, e il Rifugio Tre Caciare col bar. Finché la moglie non è battuta due stagionali chiudono la strada. Remigio, la Medaglia Vetta e il saluto di fine demo sono nel rifugio. **Miei:** la disposizione, i selvatici (Caciara 30%, Camusci 20, Trecaciare 15, Peto 15, Pito 10, Geotrito 10), un PS-Su, il pastore e l'escursionista, il motivo del guasto (stanotte ha gelato e s'è spaccato un tubo della macchina del caffè: Jacopo ha scritto «un problema con il banl», l'ho letto «bar»), il disegno della caciara.
-- [x] Sulla cartina del gioco le Tre Caciare sono una casella a est di San Giacomo.
+- [x] **Tre Caciare** (Jacopo ha scelto «zona + interno»): zona nuova sopra San Giacomo, con le tre caciare di pietra, e il Rifugio Tre Caciare col bar. Finché la moglie non è battuta due stagionali chiudono la strada. Remigio, la Medaglia Vetta e il saluto di fine demo sono nel rifugio. **Miei:** la disposizione, i selvatici (Caciara 30%, Camusci 20, Trecaciare 15, Peto 15, Pito 10, Geotrito 10), un PS-Su, il pastore e l'escursionista, che cosa non va nel bando (Jacopo: «banl = bando»; è il bando per la gestione del rifugio, scade oggi e manca un foglio), il disegno della caciara.
+- [x] Sulla cartina del gioco le Tre Caciare sono una casella a est di San Giacomo. `tasks/mappa_intera.png` rifatta (il commit è in locale: parte col prossimo push).
 
 **Aperte**
 - [ ] **Guida e presentazione non rigenerate** (`documenta.py` è già aggiornato: basta rilanciarle). I PDF nella radice della wiki sono quelli del 16/12.
