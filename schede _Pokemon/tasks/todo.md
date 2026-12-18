@@ -1,4 +1,31 @@
-# ▶ A CHE PUNTO SIAMO (16/12/2026)
+# ▶ A CHE PUNTO SIAMO (18/12/2026)
+
+## ▶ 18/12: SALITA RIFATTA, ALBERGO IN TRE STANZE, TRE CACIARE
+
+Chiesto da Jacopo il 18/12. ROM del commit `252544063a` di `pokemon-piceno` (compilazione 50333267369), ****18 prove su 18** (`prova_salita.py` riscritta sul giro nuovo)**, `controlli.py` e `raggiungibili.py` puliti; installata in `pokemon-piceno.gba` e `rom-nuova.gba`; la precedente e il salvataggio delle 16:12 sono in `_scarico/rom_prima_del_18_12/`. Il dettaglio tecnico è nel manuale («La salita rifatta (18/12)»).
+
+**Il salvataggio di Jacopo** (San Giacomo 38, 11) si apre e Oliver si muove, ma San Giacomo è cambiata sotto di lui: finché non entra in una porta vede la mappa di prima. Ora è sul prato accanto all'Hotel Panorama.
+
+- [x] **Riquadro rosa nel Bosco dell'Impero.** Era un masso a sei righe dal confine con Colle San Marco: arrivando a piedi quelle righe restano disegnate col set di tessere della zona di prima. Massi e abeti ora stanno più in basso. Nell'emulatore non l'ho potuto rivedere (compare solo arrivando a piedi da nord con quel masso in vista): **da guardare giocando**.
+- [x] **Bosco dell'Impero come il Bosco Petalo, di montagna:** sentieri stretti fra gli alberi, due rami, il torrente con due ponti di pietra, vicoli ciechi con gli strumenti; si entra da nord e si esce **a est, in fondo**. **Miei:** il disegno del labirinto, i posti dei quattro allenatori, un Elisir in più in un vicolo cieco.
+- [x] **Colle San Marco più piccolo** (radura 32×20 invece di tutta la zona): rifugio, Eremo e due case attorno al bivio. **Mia** la disposizione.
+- [x] **Scale che sembrano in discesa** (Jacopo ha scelto «ingresso di lato»): dal Bosco si esce a est e la Salita si percorre dal basso verso l'alto, sei gradoni stretti con le scale alternate a destra e a sinistra, erba alta nei passaggi. San Giacomo sta sopra. **Miei:** numero dei gradoni, posti dei cinque allenatori.
+- [x] **San Giacomo girata di mezzo giro** (si arriva dal basso; **scelta mia**, obbligata dal verso della salita): in alto una parete di roccia con la scala per le Tre Caciare.
+- [x] **Albergo Remigio in tre stanze**, sulle foto vere trovate in rete (sala rivestita di legno con le tovaglie bianche e il camino, bancone lungo con gli sgabelli, reception): hall, bar, sala ristorante, una dietro l'altra. **Mio** l'arredo.
+- [x] **Gli stagionali si affrontano dentro l'albergo:** Sara (portiera, nella hall), Mirko (barista), Loris (cameriere) e Ezio (cuoco) in sala; classe STAGIONALE. **Miei:** nomi, mestieri, squadre (livelli 33-34), battute, figure in lotta e sprite presi da Smeraldo.
+- [x] **La moglie di Remigio** in fondo alla sala: lotta (Camusci 34, Paguremo 35, Travertorre 35) e dice che Remigio è al Rifugio Tre Caciare. **Miei:** resta senza nome (in lotta «MOGLIE DI REMIGIO»), la squadra, le battute, la figura (la signora anziana di Smeraldo).
+- [x] **Tre Caciare** (Jacopo ha scelto «zona + interno»): zona nuova sopra San Giacomo, con le tre caciare di pietra, e il Rifugio Tre Caciare col bar. Finché la moglie non è battuta due stagionali chiudono la strada. Remigio, la Medaglia Vetta e il saluto di fine demo sono nel rifugio. **Miei:** la disposizione, i selvatici (Caciara 30%, Camusci 20, Trecaciare 15, Peto 15, Pito 10, Geotrito 10), un PS-Su, il pastore e l'escursionista, il motivo del guasto (stanotte ha gelato e s'è spaccato un tubo della macchina del caffè: Jacopo ha scritto «un problema con il banl», l'ho letto «bar»), il disegno della caciara.
+- [x] Sulla cartina del gioco le Tre Caciare sono una casella a est di San Giacomo.
+
+**Aperte**
+- [ ] **Guida e presentazione non rigenerate** (`documenta.py` è già aggiornato: basta rilanciarle). I PDF nella radice della wiki sono quelli del 16/12.
+- [ ] **La bibbia della trama** mette Remigio nell'albergo: da allineare se la storia della moglie e del rifugio resta.
+- [ ] **Numeri d'allenatore finiti:** i cinque liberi li ha presi l'albergo. Nel manuale gli altri otto mai usati.
+- [ ] Le zone senza porte (Bosco, Salita) nell'emulatore le ho viste solo nelle piante disegnate e percorse dalla prova, non schermata per schermata.
+
+---
+
+## ▶ Prima del 18/12
 
 ## ▶ 17/12: RITOCCHI DALLA PARTITA DI JACOPO, FATTI
 
