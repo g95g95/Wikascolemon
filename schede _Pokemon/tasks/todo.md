@@ -1,5 +1,27 @@
 # ▶ A CHE PUNTO SIAMO (18/12/2026)
 
+## ▶ TASK LIST A BREVE E MEDIO TERMINE (18/12 sera, chiesta da Jacopo; proposta mia, da confermare)
+
+Sostituisce quella del 6/12 più sotto. Jacopo sulla Salita: «Molto meglio, anche se non sono ancora soddisfatto».
+
+**Breve termine: chiudere la montagna fino a Remigio**
+1. [ ] **Salita, terzo giro.** Serve che Jacopo dica che cosa non lo convince ancora. Proposte mie: pareti che girano e fanno angoli come nel Percorso 119 (ora sono fasce dritte: mancano i blocchi d'angolo nello strumento), strada meno regolare, dislivelli anche di lato, una grotta o un belvedere.
+2. [ ] **La stessa cura al resto della montagna:** Le Piagge (sei tornanti nel bosco, senza roccia), le Tre Caciare e la parete di San Giacomo (una fascia dritta sola).
+3. [ ] **Jacopo gioca dalla quarta medaglia a Remigio** sulla ROM `ba4b48b199`: il punto del riquadro rosa nel Bosco, se nel labirinto ci si perde troppo o troppo poco, la difficoltà di stagionali, moglie e Remigio (le prove vincono truccando: non la misurano).
+4. [ ] **Le scelte mie del 18/12 da confermare o cambiare:** nomi, mestieri e squadre degli stagionali; la moglie senza nome; che cosa non va nel bando; selvatici e disposizione delle Tre Caciare; arredo delle tre stanze dell'albergo.
+5. [ ] **Figure proprie per stagionali e moglie** (ora sono di Smeraldo): prompt per i fogli di Jacopo.
+6. [ ] **Guida e presentazione rigenerate** (sono del 16/12) e **bibbia della trama allineata** (Remigio, la moglie, il bando, le Tre Caciare).
+7. [ ] **Numeri d'allenatore:** finiti. Liberarne altri (gli otto mai usati sono nel manuale) prima di aggiungere allenatori.
+
+**Medio termine**
+8. [ ] **Demo per gli amici fino alla quinta medaglia:** una partita intera di Jacopo dal treno a Remigio, poi decidere come consegnarla (ROM, istruzioni per l'emulatore, cosa chiedere).
+9. [ ] **Che cosa viene dopo Remigio** (decisione di Jacopo): la sesta palestra e la zona che serve. Agganci già nel gioco: l'Hotel Panorama chiuso con l'ombra dietro i vetri, la seggiovia ferma per Monte Piselli, la Salaria chiusa dalla frana a Porta Romana.
+10. [ ] **Pokédex nel salvataggio pieno:** decidere come fare spazio prima della prossima specie (cambia la struttura dei salvataggi).
+11. [ ] **Sprite dei Pokémon, revisione a gruppi:** pezzetti staccati (sette fronti), retro di Cavedòne, retro di Cianghetta, quelli dell'inizio «un po' confusi».
+12. [ ] **Testi:** le 220 descrizioni di mosse tagliate, le 62 abilità «ancora senza effetto», il dialetto riletto da un ascolano.
+13. [ ] **Città:** bordi (mura, case, recinzioni al posto degli alberi), interni da riguardare, nomi ai personaggi generici.
+14. [ ] **Più avanti:** la Lega collegata a Borgo Chiaro, giorno e notte, i versi dei Pokémon, le 15 evoluzioni rimaste.
+
 ## ▶ 18/12: SALITA RIFATTA, ALBERGO IN TRE STANZE, TRE CACIARE
 
 Chiesto da Jacopo il 18/12. ROM del commit `ba4b48b199` di `pokemon-piceno` (compilazione 50360670997), **18 prove su 18** (`prova_salita.py` riscritta sul giro nuovo), `controlli.py` e `raggiungibili.py` puliti; installata in `pokemon-piceno.gba` e `rom-nuova.gba`; la precedente e il salvataggio delle 16:12 sono in `_scarico/rom_prima_del_18_12/`. Il dettaglio tecnico è nel manuale («La salita rifatta (18/12)»).
@@ -148,6 +170,8 @@ pieno; **al seguito (passo F) per ora non si pensa: «rendiamo più solido quell
   Restano rimandati da Jacopo: Chioccidoro, Capultra, Morganti in lotta.
 
 ## ▶ TASK LIST A BREVE E MEDIO TERMINE (proposta mia del 6/12 sera, da far confermare a Jacopo)
+
+**Superata da quella del 18/12, in cima.**
 
 **Breve termine: rendere solido quello che c'è (Jacopo: «al seguito per ora non ci pensiamo»)**
 1. [ ] Jacopo rigioca il terzo capitolo su `prova-squarcia.gba` (ROM `ca060639e4`): difficoltà, battute, nomi.
