@@ -117,7 +117,7 @@ Registro unico dei Pokémon della regione. I numeri non ancora assegnati corrisp
 | #098 | [Shpare](shpare.html) | Pokémon Fuoco d'Artificio | Fuoco/Volante | Il Lungo Castellano ad Ascoli, solo la notte del 5 agosto |
 | #099 | [Gradino](gradino.html) | Pokémon Scalino | Roccia | Curve e settori popolari degli stadi del Piceno, dal Del Duca in giù |
 | #100 | [Seggiola](seggiola.html) | Pokémon Seggiolino | Roccia/Acciaio | Gli spalti ristrutturati del Del Duca, in file che nessuno rispetta |
-| #101 | [Gradinata](gradinata.html) | Pokémon Dodicesimo | Roccia/Lotta | La curva del Del Duca, la domenica |
+| #101 | [Gradinata](gradinata.html) | Pokémon Dodicesimo | Roccia/Lotta | La curva del Del Duca |
 | #102 | [Rotonda](rotonda.html) | Pokémon Rotatoria | Terra | Gli incroci di Ascoli, soprattutto Castagneti |
 | #103 | [Ciclabile](ciclabile.html) | Pokémon Mobilità Dolce | Terra/Erba | Monticelli e Porta Maggiore |
 | #104 | [Pontecurvo](pontecurvo.html) | Pokémon Raggio 127 | Terra/Acciaio | Il Tronto, tra Monticelli e Castagneti |
