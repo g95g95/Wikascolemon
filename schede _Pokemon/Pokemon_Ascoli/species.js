@@ -72,7 +72,7 @@
     "category": "Pokémon Pietra su Pietra",
     "abilities": [
       "Raccoglitore (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Rigenergia (speciale)"
     ],
     "height": "1,0 m",
@@ -531,7 +531,7 @@
     "category": "Pokémon Rocca",
     "abilities": [
       "Solidroccia (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Filtro (speciale)"
     ],
     "height": "1,1 m",
@@ -922,7 +922,7 @@
     },
     "category": "Pokémon Batteria",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Battaglione (speciale)"
     ],
     "height": "0,4 m",
@@ -1573,7 +1573,7 @@
     "category": "Pokémon Calanco",
     "abilities": [
       "Sabbiafiotto (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Grondaia (speciale)"
     ],
     "height": "0,6 m",
@@ -1655,7 +1655,7 @@
     "category": "Pokémon Parete",
     "abilities": [
       "Zoccoli Saldi (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Pellecruda (speciale)"
     ],
     "height": "0,8 m",
@@ -1727,7 +1727,7 @@
     "category": "Pokémon Ultima Parola",
     "abilities": [
       "Pressione (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Antisuono (speciale)"
     ],
     "height": "1,9 m",
@@ -1887,7 +1887,7 @@
     "evolution": null,
     "category": "Pokémon Ponteggio",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Grinta (speciale)"
     ],
     "height": "1,8 m",
@@ -2265,7 +2265,7 @@
     "evolution": null,
     "category": "Pokémon Quercia",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Ben Piantata (speciale)"
     ],
     "height": "2,6 m",
@@ -2351,7 +2351,7 @@
     "evolution": null,
     "category": "Pokémon Covata d'Oro",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Incantevole (seconda)",
       "Telaio d'Oro (speciale)"
     ],
@@ -2432,7 +2432,7 @@
     "abilities": [
       "Assorbacqua (prima)",
       "Idratazione (seconda)",
-      "Robustezza (speciale)"
+      "Vigore (speciale)"
     ],
     "height": "0,4 m",
     "weight": "2,5 kg",
@@ -2999,7 +2999,7 @@
     "category": "Pokémon Crosta",
     "abilities": [
       "Avanzo (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Voracità (speciale)"
     ],
     "height": "0,3 m",
@@ -3451,7 +3451,7 @@
     "category": "Pokémon Nascondino",
     "abilities": [
       "Cucù (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Levitazione (speciale)"
     ],
     "height": "0,5 m",
@@ -4530,8 +4530,7 @@
     },
     "category": "Pokémon Scalino",
     "abilities": [
-      "Robustezza (prima)",
-      "Vigore (seconda)",
+      "Vigore (prima)",
       "Pellearsa (speciale)"
     ],
     "height": "0,4 m",
@@ -4931,7 +4930,7 @@
     },
     "category": "Pokémon Ripieno",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Cuordeciso (seconda)",
       "Vitalspirito (speciale)"
     ],
@@ -5000,7 +4999,7 @@
     },
     "category": "Pokémon Tenera",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Agilfuga (seconda)",
       "Vitalspirito (speciale)"
     ],
@@ -5525,7 +5524,7 @@
     "evolution": null,
     "category": "Pokémon Saraceno",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Velostatico (speciale)"
     ],
     "height": "2,2 m",
@@ -5914,7 +5913,7 @@
     },
     "category": "Pokémon Ombra",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Zona d'Ombra (speciale)"
     ],
     "height": "2,2 m",
@@ -6009,7 +6008,7 @@
     "category": "Pokémon Livrea",
     "abilities": [
       "Livrea Invernale (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Mantelneve (speciale)"
     ],
     "height": "1,4 m",
@@ -6087,7 +6086,7 @@
     "evolution": null,
     "category": "Pokémon Anacoreta",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Pressione (seconda)",
       "Clausura (speciale)"
     ],
@@ -6528,7 +6527,7 @@
     "evolution": null,
     "category": "Pokémon Ritrovato",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Clorofilla (seconda)",
       "Rigenergia (speciale)"
     ],
@@ -6896,7 +6895,7 @@
     "evolution": null,
     "category": "Pokémon Raggio 127",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Pressione (seconda)",
       "Levitazione (speciale)"
     ],
@@ -7733,7 +7732,7 @@
     "category": "Pokémon Rotatoria",
     "abilities": [
       "Pressione (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Levitazione (speciale)"
     ],
     "height": "0,6 m",
@@ -7821,7 +7820,7 @@
     "category": "Pokémon Dimora",
     "abilities": [
       "Rivendicazione (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Magidifesa (speciale)"
     ],
     "height": "2,5 m",
@@ -8050,7 +8049,7 @@
     "abilities": [
       "Tollerato (prima)",
       "Idratazione (seconda)",
-      "Robustezza (speciale)"
+      "Vigore (speciale)"
     ],
     "height": "1,6 m",
     "weight": "95,0 kg",
@@ -8603,7 +8602,7 @@
     "evolution": null,
     "category": "Pokémon Boscaiolo",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Corazza (seconda)",
       "Ventose (speciale)"
     ],
@@ -8673,8 +8672,7 @@
     },
     "category": "Pokémon Seggiolino",
     "abilities": [
-      "Robustezza (prima)",
-      "Vigore (seconda)",
+      "Vigore (prima)",
       "Antisuono (speciale)"
     ],
     "height": "0,8 m",
@@ -9980,7 +9978,7 @@
     "category": "Pokémon Bastone",
     "abilities": [
       "Minaccia (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Agonismo (speciale)"
     ],
     "height": "1,0 m",
@@ -10279,7 +10277,7 @@
     },
     "category": "Pokémon Porta Aperta",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Levitazione (seconda)",
       "Telepatia (speciale)"
     ],
@@ -10422,7 +10420,7 @@
     "evolution": null,
     "category": "Pokémon Cento Torri",
     "abilities": [
-      "Robustezza (prima)",
+      "Vigore (prima)",
       "Solidroccia (seconda)",
       "Antisuono (speciale)"
     ],
@@ -10518,7 +10516,7 @@
     "category": "Pokémon Tholos",
     "abilities": [
       "Manto Nevoso (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Altoparlante (speciale)"
     ],
     "height": "1,8 m",
@@ -10668,7 +10666,7 @@
     "category": "Pokémon Arenaria",
     "abilities": [
       "Sabbiafiotto (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Riparo (speciale)"
     ],
     "height": "1,3 m",
@@ -11150,7 +11148,7 @@
     "category": "Pokémon Caratello",
     "abilities": [
       "Corpodifuoco (prima)",
-      "Robustezza (seconda)",
+      "Vigore (seconda)",
       "Rigenergia (speciale)"
     ],
     "height": "0,9 m",

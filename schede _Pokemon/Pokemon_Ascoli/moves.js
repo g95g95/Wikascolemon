@@ -4349,10 +4349,10 @@
     "category": "Stato",
     "power": 0,
     "accuracy": null,
-    "pp": 1,
+    "pp": 5,
     "priority": 0,
     "effect": null,
-    "description": "Spettro, stato, 1 PP: il 25 aprile cura tutta la squadra dai problemi di stato e ripristina un terzo dei PS massimi di ciascuno; negli altri giorni fallisce."
+    "description": "Spettro, stato: ripristina metà dei PS massimi di chi la usa."
   },
   "incubo": {
     "name": "Incubo",
