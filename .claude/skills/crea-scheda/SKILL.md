@@ -29,7 +29,7 @@ Determina il **numero di Pokédex**. Il dex è **uno solo — il Pokédex del Pi
 | #034-#036 | Bagnetto → Coperto → Mixaro ✅ *(placeholder artwork)* |
 | #037-#043 | Cozzetta → Scoglieràx · Alghetta → Mucillax · Pef'na → Ca'ità · Totera *(bozze)* |
 | #044 | Cerqua — evoluzione di Totera ✅ |
-| #045-#050 | Pito, Pozza, Umito, Segaccio, Venagrox, Ciccharizard ✅ |
+| #045-#050 | Pito, Pozza, Umito, Segaccio, Venagrox, Scazzacà ✅ — Scazzacà, il ghiro pigro del centro storico (Normale, Pigrone), dal 25/12/2026 al posto di Ciccharizard |
 | #051-#053 | Cignalò → Bracignale · Caciara ✅ |
 | #054 | Trecaciare ✅ — evoluzione di Caciara, le capanne di pietra della Montagna dei Fiori |
 | #055 | Pətò ✅ |

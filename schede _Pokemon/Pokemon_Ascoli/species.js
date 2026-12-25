@@ -2584,82 +2584,6 @@
     "dex": "Conosce ogni curva della salita di Maltignano. Allunga la gamba di dietro quando passa qualcuno, e ridacchia. I ciclisti danno la colpa alle buche.",
     "wiki": "../cianghetta.html"
   },
-  "ciccharizard": {
-    "number": 50,
-    "name": "Ciccharizard",
-    "types": [
-      "Buio",
-      "Spettro"
-    ],
-    "base": [
-      90,
-      70,
-      85,
-      115,
-      120,
-      60
-    ],
-    "catchRate": 45,
-    "expYield": 248,
-    "growth": "medio-lento",
-    "learnset": [
-      [
-        1,
-        "colpocoda"
-      ],
-      [
-        1,
-        "sgomento"
-      ],
-      [
-        7,
-        "ascolto"
-      ],
-      [
-        13,
-        "ombra_notturna"
-      ],
-      [
-        19,
-        "partecipazione"
-      ],
-      [
-        25,
-        "neropulsar"
-      ],
-      [
-        32,
-        "staffetta"
-      ],
-      [
-        39,
-        "difesa_del_forestiero"
-      ],
-      [
-        46,
-        "palla_ombra"
-      ],
-      [
-        54,
-        "calmamente"
-      ],
-      [
-        63,
-        "convito_degli_antichi"
-      ]
-    ],
-    "evolution": null,
-    "category": "Pokémon Maître",
-    "abilities": [
-      "Ascolto Attivo (prima)",
-      "Partecipazione (seconda)",
-      "Equità Selettiva (speciale)"
-    ],
-    "height": "1,7 m",
-    "weight": "67,4 kg",
-    "dex": "Gestisce locali che compaiono nel centro di Ascoli soltanto dopo il tramonto. Chi gli racconta un problema esce spesso con una soluzione che crede di aver trovato da solo.",
-    "wiki": "../ciccharizard.html"
-  },
   "ciclabile": {
     "number": 103,
     "name": "Ciclabile",
@@ -8302,6 +8226,83 @@
     "evoMoves": [
       "attacco_dala"
     ]
+  },
+  "scazzaca": {
+    "number": 50,
+    "name": "Scazzacà",
+    "types": [
+      "Normale"
+    ],
+    "base": [
+      140,
+      145,
+      90,
+      50,
+      80,
+      85
+    ],
+    "catchRate": 45,
+    "expYield": 230,
+    "growth": "lento",
+    "learnset": [
+      [
+        1,
+        "graffio"
+      ],
+      [
+        1,
+        "sbadiglio"
+      ],
+      [
+        7,
+        "ripeti"
+      ],
+      [
+        12,
+        "finta"
+      ],
+      [
+        17,
+        "pigro"
+      ],
+      [
+        22,
+        "riposo"
+      ],
+      [
+        22,
+        "russare"
+      ],
+      [
+        28,
+        "corposcontro"
+      ],
+      [
+        34,
+        "mo_vengo"
+      ],
+      [
+        41,
+        "flagello"
+      ],
+      [
+        48,
+        "martelpugno"
+      ],
+      [
+        57,
+        "gigaimpatto"
+      ]
+    ],
+    "evolution": null,
+    "category": "Pokémon Domani",
+    "abilities": [
+      "Pigrone (unica)"
+    ],
+    "height": "1,3 m",
+    "weight": "92,0 kg",
+    "dex": "Ha una ciabatta sola e una canottiera che è stata bianca. Dorme sulle panchine del centro e a chi lo chiama risponde che viene subito. Nessuno l'ha mai visto arrivare.",
+    "wiki": "../scazzaca.html"
   },
   "sciapezza": {
     "number": 141,

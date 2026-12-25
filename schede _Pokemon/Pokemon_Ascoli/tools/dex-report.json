@@ -273,14 +273,6 @@
       "ok": true
     },
     {
-      "id": "ciccharizard",
-      "number": 50,
-      "name": "Ciccharizard",
-      "statTotal": 540,
-      "statSum": 540,
-      "ok": true
-    },
-    {
       "id": "ciclabile",
       "number": 103,
       "name": "Ciclabile",
@@ -870,6 +862,14 @@
       "name": "Sbandiera",
       "statTotal": 400,
       "statSum": 400,
+      "ok": true
+    },
+    {
+      "id": "scazzaca",
+      "number": 50,
+      "name": "Scazzacà",
+      "statTotal": 590,
+      "statSum": 590,
       "ok": true
     },
     {

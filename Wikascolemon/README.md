@@ -66,7 +66,7 @@ Registro unico dei Pokémon della regione. I numeri non ancora assegnati corrisp
 | #047 | [Umito](umito.html) | Pokémon Cervosacro | Roccia/Erba | Acquasanta Terme (Laga) |
 | #048 | [Segaccio](segaccio.html) | Pokémon Boscaiolo | Erba/Acciaio | Offida |
 | #049 | [Venagrox](venagrox.html) | Pokémon Trattore | Acciaio/Terra | Campagne del Piceno |
-| #050 | [Ciccharizard](ciccharizard.html) | Pokémon Maître | Buio/Spettro | Ascoli Piceno, centro storico |
+| #050 | [Scazzacà](scazzaca.html) | Pokémon Domani | Normale | Ascoli Piceno, centro storico |
 | #051 | [Cignalò](cignalo.html) | Pokémon Cinghialetto | Normale/Terra | Monti della Laga (Acquasanta, Arquata, Montegallo) |
 | #052 | [Bracignale](bracignale.html) | Pokémon Carbonaia | Fuoco/Terra | Monti della Laga |
 | #053 | [Caciara](caciara.html) | Pokémon Frastuono | Ghiaccio | Monti Sibillini (Vettore, Forca di Presta, Castelluccio) |

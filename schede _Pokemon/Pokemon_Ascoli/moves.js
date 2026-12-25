@@ -1682,7 +1682,7 @@
       "stages": 1,
       "chance": 100
     },
-    "description": "per tre turni aumenta la Difesa di Ca'ità in proporzione al numero di turioni residui visibili sul suo corpo, come se il ricordo dell'unione lo rendesse ancora più solido."
+    "description": "aumenta di un livello la Difesa di Ca'ità, che chiama a raccolta i turioni rimasti sul suo corpo, come se il ricordo dell'unione lo rendesse ancora più solido."
   },
   "ringhio": {
     "name": "Ringhio",
@@ -2186,7 +2186,7 @@
     "name": "Chicco d'Oro",
     "type": "Erba",
     "category": "Fisico",
-    "power": 55,
+    "power": 20,
     "accuracy": 100,
     "pp": 20,
     "priority": 0,
@@ -2194,7 +2194,7 @@
       "kind": "custom",
       "id": "triple_hit_spread"
     },
-    "description": "lancia in sequenza tre chicchi di mais induriti, ciascuno dei quali può colpire un bersaglio diverso in doppio o in squadra — un piccolo tiro a raffica vegetale."
+    "description": "lancia in sequenza tre chicchi di mais induriti, ognuno con potenza 20 — un piccolo tiro a raffica vegetale."
   },
   "ghiannata": {
     "name": "Ghiannata",
@@ -2496,126 +2496,6 @@
     },
     "description": "Un morso che può abbassare la Difesa avversaria."
   },
-  "sgomento": {
-    "name": "Sgomento",
-    "type": "Spettro",
-    "category": "Fisico",
-    "power": 30,
-    "accuracy": 100,
-    "pp": 15,
-    "priority": 1,
-    "effect": null,
-    "description": "Colpisce per primo con un grido spaventoso."
-  },
-  "ascolto": {
-    "name": "Ascolto",
-    "type": "Psico",
-    "category": "Stato",
-    "power": 0,
-    "accuracy": null,
-    "pp": 20,
-    "priority": 0,
-    "effect": {
-      "kind": "heal",
-      "ratio": 0.5
-    },
-    "description": "cura confusione e metà dei PS di un alleato."
-  },
-  "ombra_notturna": {
-    "name": "Ombra Notturna",
-    "type": "Spettro",
-    "category": "Speciale",
-    "power": 0,
-    "accuracy": 100,
-    "pp": 15,
-    "priority": 0,
-    "effect": null,
-    "description": "Un colpo di puro tipo Spettro, danno fisso pari al livello."
-  },
-  "partecipazione": {
-    "name": "Partecipazione",
-    "type": "Normale",
-    "category": "Stato",
-    "power": 0,
-    "accuracy": null,
-    "pp": 15,
-    "priority": 0,
-    "effect": {
-      "kind": "custom",
-      "id": "partecipazione"
-    },
-    "description": "prolunga di un turno l'ultima mossa di stato usata da un alleato."
-  },
-  "neropulsar": {
-    "name": "Neropulsar",
-    "type": "Buio",
-    "category": "Speciale",
-    "power": 80,
-    "accuracy": 100,
-    "pp": 15,
-    "priority": 0,
-    "effect": {
-      "kind": "flinch",
-      "chance": 20
-    },
-    "description": "Un'onda oscura che può far tentennare."
-  },
-  "staffetta": {
-    "name": "Staffetta",
-    "type": "Normale",
-    "category": "Stato",
-    "power": 0,
-    "accuracy": null,
-    "pp": 40,
-    "priority": 0,
-    "effect": {
-      "kind": "custom",
-      "id": "baton_pass"
-    },
-    "description": "Passa il turno a un compagno mantenendo le modifiche alle statistiche."
-  },
-  "difesa_del_forestiero": {
-    "name": "Difesa del Forestiero",
-    "type": "Lotta",
-    "category": "Stato",
-    "power": 0,
-    "accuracy": null,
-    "pp": 10,
-    "priority": 0,
-    "effect": {
-      "kind": "custom",
-      "id": "difesa_del_forestiero"
-    },
-    "description": "intercetta la mossa diretta al membro della squadra con meno PS e ne riduce il danno del 75%."
-  },
-  "calmamente": {
-    "name": "Calmamente",
-    "type": "Psico",
-    "category": "Stato",
-    "power": 0,
-    "accuracy": null,
-    "pp": 20,
-    "priority": 0,
-    "effect": {
-      "kind": "stat",
-      "target": "self",
-      "stat": "spDefense",
-      "stages": 1,
-      "chance": 100
-    },
-    "description": "Si calma, aumentando la propria Difesa Speciale."
-  },
-  "convito_degli_antichi": {
-    "name": "Convito degli Antichi",
-    "type": "Spettro",
-    "category": "Speciale",
-    "power": 140,
-    "accuracy": 90,
-    "pp": 5,
-    "priority": 0,
-    "effect": null,
-    "description": "Un attacco spettrale devastante ma impreciso."
-  },
   "botta": {
     "name": "Botta",
     "type": "Normale",
@@ -2700,14 +2580,14 @@
     "type": "Normale",
     "category": "Stato",
     "power": 0,
-    "accuracy": 100,
+    "accuracy": null,
     "pp": 30,
     "priority": 0,
     "effect": {
       "kind": "heal",
       "ratio": 0.25
     },
-    "description": "ruba un boccone al bersaglio e cura Ciuciòne di una piccola percentuale dei suoi PS massimi — da capobranco, la usa non per fame ma per principio: quel boccone spettava a lui."
+    "description": "ruba un boccone al bersaglio e cura Ciuciòne di un ottavo dei suoi PS massimi — da capobranco, la usa non per fame ma per principio: quel boccone spettava a lui."
   },
   "raffica": {
     "name": "Raffica",
@@ -3069,6 +2949,17 @@
     "priority": 0,
     "effect": null,
     "description": ""
+  },
+  "sgomento": {
+    "name": "Sgomento",
+    "type": "Spettro",
+    "category": "Fisico",
+    "power": 30,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 1,
+    "effect": null,
+    "description": "Colpisce per primo con un grido spaventoso."
   },
   "incantavoce": {
     "name": "Incantavoce",
@@ -3692,6 +3583,23 @@
     },
     "description": "Fango che può abbassare la precisione avversaria."
   },
+  "calmamente": {
+    "name": "Calmamente",
+    "type": "Psico",
+    "category": "Stato",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "effect": {
+      "kind": "stat",
+      "target": "self",
+      "stat": "spDefense",
+      "stages": 1,
+      "chance": 100
+    },
+    "description": "Si calma, aumentando la propria Difesa Speciale."
+  },
   "extrasenso": {
     "name": "Extrasenso",
     "type": "Psico",
@@ -4173,6 +4081,20 @@
     "effect": null,
     "description": ""
   },
+  "neropulsar": {
+    "name": "Neropulsar",
+    "type": "Buio",
+    "category": "Speciale",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "effect": {
+      "kind": "flinch",
+      "chance": 20
+    },
+    "description": "Un'onda oscura che può far tentennare."
+  },
   "psicoshock": {
     "name": "Psicoshock",
     "type": "Psico",
@@ -4255,7 +4177,7 @@
       "status": "psn",
       "chance": 100
     },
-    "description": "spara ettolitri di banconote cosparse di veleno neurotossico. Avvelena sempre gravemente il bersaglio e ha il 30% di probabilità di paralizzarlo; dopo l'uso, l'Attacco Speciale di Notaiax scende di uno stadio — le banconote, in fondo, sono finite addosso a qualcun altro."
+    "description": "spara ettolitri di banconote cosparse di veleno neurotossico. Avvelena sempre gravemente il bersaglio; dopo l'uso, l'Attacco Speciale di Notaiax scende di uno stadio — le banconote, in fondo, sono finite addosso a qualcun altro."
   },
   "ombra_fresca": {
     "name": "Ombra Fresca",
@@ -4531,7 +4453,7 @@
       "stages": 1,
       "chance": 100
     },
-    "description": "per due turni aumenta la Difesa Speciale di tutti gli altri Pef'na presenti in squadra, come se il gruppo si stringesse per proteggersi a vicenda."
+    "description": "aumenta di un livello la Difesa Speciale di Pef'na e, nelle lotte in doppio, quella del compagno, come se il gruppo si stringesse per proteggersi a vicenda."
   },
   "stordiscappo": {
     "name": "Stordiscappo",
@@ -5132,6 +5054,39 @@
       "chance": 30
     },
     "description": "è la mossa caratteristica della specie: il drappo aperto colpisce di taglio e può far indietreggiare l'avversario."
+  },
+  "ripeti": {
+    "name": "Ripeti",
+    "type": "Normale",
+    "category": "Stato",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "effect": null,
+    "description": ""
+  },
+  "pigro": {
+    "name": "Pigro",
+    "type": "Normale",
+    "category": "Stato",
+    "power": 0,
+    "accuracy": null,
+    "pp": 5,
+    "priority": 0,
+    "effect": null,
+    "description": ""
+  },
+  "mo_vengo": {
+    "name": "Mo' Vengo",
+    "type": "Normale",
+    "category": "Fisico",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "effect": null,
+    "description": "Normale, fisico, 120 di potenza: il colpo non arriva subito, ma due turni dopo, come Divinazione. Colpisce anche se nel frattempo l'avversario è cambiato."
   },
   "posto_fisso": {
     "name": "Posto Fisso",
@@ -5781,7 +5736,7 @@
       "kind": "custom",
       "id": "solo_piombo"
     },
-    "description": "respinge chi attacca a contatto."
+    "description": "respinge chi attacca a contatto: se in quel turno il bersaglio ha toccato Venagrox, torna in squadra."
   },
   "ruspa": {
     "name": "Ruspa",
