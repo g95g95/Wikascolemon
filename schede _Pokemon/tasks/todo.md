@@ -2422,7 +2422,7 @@ usa `zanzi` al posto del secondo Mucillax) e le tabelle incontri di Marino/Oasi/
 - [x] F5. Aggiornare `CLAUDE.md`, README del gioco, brief.
 
 ### G. Roadmap oltre la demo (non in questo piano)
-Palestre 3-8, sottotrama San Giacomo, Polesio e Di Silvestro, Lega, leggendario (picchio/Sibilla/Pretalien), porting a pokeemerald-expansion.
+Palestre 3-8, sottotrama San Giacomo, Renato di Polesio, Lega, leggendario (picchio/Sibilla/Pretalien), porting a pokeemerald-expansion.
 
 ## Ordine
 F3 → D0 → D1-D2 (flottiglia, 10 agenti) → D-verifica → D4 → B1 (flottiglia, 5 agenti) → E → F1-F2 → F4-F5.

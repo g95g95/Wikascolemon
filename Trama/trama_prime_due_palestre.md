@@ -18,7 +18,7 @@
 
 ## Antagonisti
 
-- **Capo del team rocket:** Renato di Silvestro
+- **Capo del team rocket:** Renato di Polesio
 - **Altri cattivi:** parolisi (sottotrama a San Giacomo / *Twin Peaks*, mentre si sale per sfidare Remigio)
 
 ## Capipalestra

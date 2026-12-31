@@ -14,7 +14,7 @@ wiki. Le voci marcate **[proposta]** sono scelte mie da confermare; il resto vie
 | da decidere (era la 5) | **Offida**, Teatro Serpente Aureo | Neri Marcorè → **Nero Marcoré** | Erba | L32 | Segaccio, Cerqua, Ca'ità. [proposta] |
 | 5 (Jacopo, 12/12/2026; qui era la 6) | **Valle Castellana / San Giacomo** («Twin Peaks») | Remigio → **Remigio** | Roccia | L36 | Ci si arriva salendo; sottotrama "Twin Peaks" con l'Ombra di San Giacomo (Parolisi). [proposta tipo] |
 | 7 | **Acquasanta Terme** | Claver Gold → **Clavio Oro** | Buio | L40 | Felignoto, Notaiax, Mixaro. [proposta] |
-| 8 | **Polesio, sul Monte dell'Ascensione**, grotta di Santa Polisia | Santa Polisia → **Polisia** | Folletto/Psico | L44 | "In là nel gioco"; la grotta della santa è a Polesio, dove villeggia Di Silvestro: l'ottava palestra e l'antagonista condividono il luogo. [proposta] |
+| 8 | **Polesio, sul Monte dell'Ascensione**, grotta di Santa Polisia | Santa Polisia → **Polisia** | Folletto/Psico | L44 | "In là nel gioco"; la grotta della santa è a Polesio, dove villeggia Renato: l'ottava palestra e l'antagonista condividono il luogo. [proposta] |
 
 ## 1 bis. Dopo la seconda medaglia: il treno e lo Squarcia (Jacopo, 6/12/2026)
 
@@ -109,7 +109,7 @@ Sempre il 29/11: uno dei piani di Renato è l'abolizione di Offida.
 | Elena Maranzini | Elena | Happy Coffee = Centro Pokémon (Campo Parignano) |
 | Ivan Grieco, Matteo Hallissey | **Ivo e Teo**, "i congressisti" | Duo comico che tenta l'agguato a Riccio |
 | Fifa Security | Bro della Security | Classe allenatore (Jonathan) |
-| Renato Di Silvestro | **Il Villeggiante** (nome rivelato più avanti) | Capo antagonista, Polesio |
+| Renato di Polesio | **Il Villeggiante** (nome rivelato più avanti) | Capo antagonista, Polesio |
 | Parolisi | **L'Ombra di San Giacomo** | Antagonista secondario, fuori demo |
 | **Rivale [proposta]** | **Nando** | Nipote del barista che ha "vinto" la rissa con Bobby; stesso obiettivo di Oliver, dalla parte opposta. Starter: quello debole contro il tuo, come in Gen 3. |
 
