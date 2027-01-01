@@ -52,7 +52,7 @@ const scrivi=async(chiave,v)=>{const m=await magazzino('readwrite');return new P
 let gioco;
 // Il gioco è in questa cartella, ma chiuso a chiave (compresso, poi AES-GCM): la chiave è nel link, dopo il #, e ce l'ha solo chi riceve il link.
 // Senza chiave si sceglie il file a mano. La riga ONLINE la scrive tools/piceno/pagina_gioco.mjs, nel repo del gioco.
-const ONLINE={versione:'31/12/2026',peso:18210436};
+const ONLINE={versione:'1/1/2027',peso:18253215};
 async function scarica(chiave){
   const byte=Uint8Array.from(atob(chiave),x=>x.charCodeAt(0)), k=await crypto.subtle.importKey('raw',byte,'AES-GCM',false,['decrypt']);
   const r=await fetch('gioco.bin?v='+encodeURIComponent(ONLINE.versione)); if(!r.ok) throw new Error(r.status);
