@@ -50,23 +50,37 @@ const magazzino=modo=>new Promise((si,no)=>{const r=indexedDB.open('pokemon-pice
 const leggi=async chiave=>{const m=await magazzino('readonly');return new Promise((si,no)=>{const r=m.get(chiave);r.onsuccess=()=>si(r.result);r.onerror=()=>no(r.error)})};
 const scrivi=async(chiave,v)=>{const m=await magazzino('readwrite');return new Promise((si,no)=>{const r=m.put(v,chiave);r.onsuccess=()=>si();r.onerror=()=>no(r.error)})};
 let gioco;
+// Il gioco è in questa cartella, ma chiuso a chiave (compresso, poi AES-GCM): la chiave è nel link, dopo il #, e ce l'ha solo chi riceve il link.
+// Senza chiave si sceglie il file a mano. La riga ONLINE la scrive tools/piceno/pagina_gioco.mjs, nel repo del gioco.
+const ONLINE={versione:'31/12/2026',peso:18210436};
+async function scarica(chiave){
+  const byte=Uint8Array.from(atob(chiave),x=>x.charCodeAt(0)), k=await crypto.subtle.importKey('raw',byte,'AES-GCM',false,['decrypt']);
+  const r=await fetch('gioco.bin?v='+encodeURIComponent(ONLINE.versione)); if(!r.ok) throw new Error(r.status);
+  const pezzi=[], l=r.body.getReader(); let presi=0;
+  for(;;){ const {done,value}=await l.read(); if(done) break; pezzi.push(value); presi+=value.length; $('messaggio').textContent='Scarico il gioco: '+Math.floor(presi/ONLINE.peso*100)+'%' }
+  const b=await new Blob(pezzi).arrayBuffer(), z=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(b,0,12)},k,new Uint8Array(b,12));
+  return new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+}
 $('iphone').hidden=!(navigator.standalone===false&&navigator.maxTouchPoints>1);   // iPhone e iPad, quando la pagina è aperta in Safari
 $('tasti').hidden=matchMedia('(pointer:coarse)').matches;
 function mostra(){
   $('scegli').hidden=!!gioco; $('gioca').hidden=!gioco; $('sotto').hidden=!gioco;
   if(gioco){
     $('messaggio').textContent='Il gioco è pronto. La partita si salva dal menu del gioco, come sempre, e resta in questo browser.';
-    $('sotto').innerHTML='File: <span></span> · <button id="cambia">cambia file</button>'; $('sotto').firstElementChild.textContent=gioco.nome; $('cambia').onclick=()=>$('file').click();
+    if(gioco.versione) $('sotto').textContent='Versione del '+gioco.versione;
+    else{ $('sotto').innerHTML='File: <span></span> · <button id="cambia">cambia file</button>'; $('sotto').firstElementChild.textContent=gioco.nome; $('cambia').onclick=()=>$('file').click() }
   }else $('messaggio').textContent='Per giocare serve il file del gioco, quello che finisce con «.gba». Lo scegli una volta sola: poi la pagina se lo ricorda.';
 }
 $('file').onchange=async e=>{
   const f=e.target.files[0]; if(!f) return;
   const dati=await f.arrayBuffer(), codice=new TextDecoder('ascii').decode(new Uint8Array(dati,0xA0,16));
   if(!codice.startsWith('POKEMON EMER')){ $('messaggio').textContent='Questo file non è il gioco. Cerca quello che finisce con «.gba».'; return }
-  gioco={nome:f.name,dati}; mostra();
-  try{ await scrivi('gioco',gioco); if(navigator.storage&&navigator.storage.persist) navigator.storage.persist() }
-  catch{ $('messaggio').textContent='Puoi giocare, ma in questo browser non c’è spazio per ricordare il file: la prossima volta va scelto di nuovo.' }
+  gioco={nome:f.name,dati}; mostra(); ricorda();
 };
+async function ricorda(){
+  try{ await scrivi('gioco',gioco); if(navigator.storage&&navigator.storage.persist) navigator.storage.persist() }
+  catch{ $('messaggio').textContent='Puoi giocare, ma in questo browser non c’è spazio per ricordare il gioco: la prossima volta va caricato di nuovo.' }
+}
 // La partita la tiene questa pagina. EmulatorJS 4.2.3 la scriverebbe solo ogni cinque minuti e, chiudendo, può cancellarla:
 // smonta la sua cartella dei salvataggi mentre c'è ancora una scrittura in coda. Quindi la cartella si smonta subito.
 let partita;
@@ -88,7 +102,13 @@ $('gioca').onclick=()=>{
     EJS_defaultControls:{0:{0:{value:'z',value2:'BUTTON_1'},8:{value:'x',value2:'BUTTON_2'},2:{value:'backspace',value2:'SELECT'},3:{value:'enter',value2:'START'},4:{value:'up arrow',value2:'DPAD_UP'},5:{value:'down arrow',value2:'DPAD_DOWN'},6:{value:'left arrow',value2:'DPAD_LEFT'},7:{value:'right arrow',value2:'DPAD_RIGHT'},10:{value:'a',value2:'LEFT_TOP_SHOULDER'},11:{value:'s',value2:'RIGHT_TOP_SHOULDER'}},1:{},2:{},3:{}}});
   const s=document.createElement('script'); s.src='emulatore/loader.js'; document.body.append(s);
 };
-leggi('gioco').then(v=>{gioco=v},()=>{}).then(mostra);
+addEventListener('hashchange',()=>location.reload());        // il link con la chiave, aperto sopra alla pagina senza
+leggi('gioco').then(v=>{gioco=v},()=>{}).then(async()=>{
+  const chiave=location.hash.slice(1)||(gioco&&gioco.chiave);
+  if(!chiave||(gioco&&gioco.versione===ONLINE.versione)) return mostra();
+  try{ gioco={dati:await scarica(chiave),versione:ONLINE.versione,chiave}; mostra(); ricorda() }
+  catch{ mostra(); if(!gioco) $('messaggio').textContent='Il gioco non si è scaricato. Controlla la connessione e riapri il link. Se non basta fattelo rimandare: forse non è intero.' }
+});
 </script>
 </body>
 </html>
